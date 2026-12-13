@@ -3588,6 +3588,247 @@ Core principles: Evidence over confidence · Simplicity over unnecessary complex
         ],
         "tags": ["lintmaxxing", "custom-lints", "oxlint", "pr-comments", "decision-model", "harness-engineering"]
     },
+    # =========================================================================
+    # 2026-12-13 SCHEDULED 3-DAY OSINT HUNT (+10 NET-NEW LOOPS -> 179 TOTAL)
+    # =========================================================================
+    {
+        "id": "shopify-90day-rust-storefront-factory",
+        "title": "Shopify's 90-Day Closed-Loop Software Factory (Ruby → Rust Storefront Renderer)",
+        "tagline": "Took a fleet of AI agents from 20 passing specs to 80 billion requests/day in 90 days via Prism-imported JSON parity specs, out-of-band shadow-traffic diff discovery, and a cross-machine Usenet claim board.",
+        "category": "06-shipping-and-ci-loops",
+        "ambition": "delusional",
+        "runtimes": ["Any Agent", "Cloud Fleet", "CI Loop"],
+        "channels": ["company-blog"],
+        "author": "Logan Martel / Shopify Engineering",
+        "source_url": "https://shopify.engineering/rust",
+        "prompt": """Build the closed-loop software factory FIRST before rewriting a live multi-tenant production system into a new language/runtime:
+1. Shared Language-Agnostic Spec Format: AST-parse existing integration tests (e.g., via Prism), record each test's exact request/state fixtures against the unchanged legacy implementation, fold in white-box assertions, and reduce to a minimal JSON spec suite that can judge BOTH old and new runtimes behind thin adapters in milliseconds locally.
+2. Strict `known_failure` xfail Ledger: Mark every unimplemented spec as `known_failure`. Configure the runner so any marked spec that starts passing FAILS the build until the mark is removed in the same PR.
+3. Out-of-Band Shadow-Traffic Verifier: Run differential testing between deployed old and new builds behind an Envoy Strangler Fig router; have agents distill every real production discrepancy into a new JSON spec — keeping ONLY candidates that pass locally in the legacy runtime and fail in the new one.
+4. Cross-Machine "Usenet" Claim Board: Before touching any file, each agent posts the specs it will close and file paths it expects to edit; claims auto-expire unless refreshed so hundreds of parallel agents avoid merge collisions.
+5. Multi-Phase Deterministic + Classifier PR Gate: Run deterministic lints over every diff, plus a small classifier model answering binary yes/no architectural checks (e.g., "did this PR re-implement an existing shared utility?").""",
+        "verifier": "Shared JSON parity spec suite + strict `known_failure` xfail enforcement + out-of-band shadow-traffic differential verifier + independent agent PR review + deterministic & classifier diff checker.",
+        "outcome": "Merged nearly 20,000 PRs in 90 days (averaging 1.4M lines changed/week, median merge time ~1 hour), scaling from 20 passing specs to 80 billion daily requests on Black Friday at half the CPU utilization, half the median response time, and up to 3× faster page loads for top merchants.",
+        "receipts": [
+            "https://shopify.engineering/rust"
+        ],
+        "tags": ["software-factory", "rust-rewrite", "shadow-traffic", "strangler-fig", "parity-specs", "shopify", "multi-agent-coordination"]
+    },
+    {
+        "id": "ramp-harness-opt-browser-code-optimization",
+        "title": "Ramp `harness-opt` — Browser Automation as an Offline Code Optimization Loop",
+        "tagline": "Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.",
+        "category": "02-performance-swarms",
+        "ambition": "production",
+        "runtimes": ["Any Agent", "Codex", "Claude Code", "CI Loop"],
+        "channels": ["company-blog"],
+        "author": "Arun Patro, Jalen Xing, Junho Choi & Jeff Zheng / Ramp Builders",
+        "source_url": "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
+        "prompt": """Turn slow, brittle browser-clicking agents into an offline code-optimization loop:
+1. Replace granular browser-click tools (click/type/wait/extract) with a single `RunCode` tool that executes short Playwright/Node scripts directly against the browser so retries, waits, and DOM parsing stay out of the LLM context window.
+2. Persist successful site interactions as inspectable, versioned code playbooks/functions.
+3. Run an offline `harness-opt` campaign loop outside live user sessions:
+   - First measure baseline variance on the real target site with ZERO code changes to establish the noise floor.
+   - Let an optimization agent propose cleaner/faster playbook code targeting latency, token cost, and reliability.
+   - Evaluate candidate vs. incumbent playbooks in alternating sequences (up to 6× each) and promote a change ONLY when it clears the strict RRSI statistical noise threshold (preventing lucky single-run overfitting and slop).
+4. Package the verified browser workflow as a clean subagent-as-a-tool returning structured outcomes.""",
+        "verifier": "Zero-change baseline variance measurement + alternating candidate-vs-incumbent execution (up to 6× each) + RRSI statistical noise threshold gate before promoting playbook code.",
+        "outcome": "Replacing 13 clicking tools with `RunCode` more than doubled eval pass rate; offline `harness-opt` campaigns cut median latency by 41% and median model cost by 65% across production vendor portals.",
+        "receipts": [
+            "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem"
+        ],
+        "tags": ["browser-automation", "code-optimization", "harness-opt", "ramp", "rrsi", "playwright", "anti-overfitting"]
+    },
+    {
+        "id": "defuse-fourfold-property-security-audit",
+        "title": "Fourfold — Property-Driven Unattended Security Audit Harness (Found Zcash Orchard Bug)",
+        "tagline": "Name one critical security invariant (e.g., 'no ZEC is created outside intended issuance') and let 12 specialized Claude Code agents expand sub-properties, audit code/designs, hunt blindspots, and validate findings unattended.",
+        "category": "04-verification-and-security",
+        "ambition": "moonshot",
+        "runtimes": ["Claude Code", "Any Agent"],
+        "channels": ["x-grok", "github-dork"],
+        "author": "Taylor Hornby (`@DefuseSec` · funded by Shielded Labs)",
+        "source_url": "https://github.com/defuse/fourfold",
+        "prompt": """/audit <SECURITY_PROPERTY_INVARIANT>
+(e.g., "No ZEC is created outside the intended issuance" or "The verifier never accepts a proof of a false statement")
+
+Unattended property-driven audit pipeline (`defuse/fourfold`):
+1. Scope & Seed: Derive a kebab-case slug, formal property paragraph with explicit out-of-scope exclusions (preventing drift into test/bench code unless it reaches production builds), and 5 concrete pattern-level attack seed examples.
+2. Exhaustive Enumeration: Dispatch specialized enumerator agents (`properties-enumerator`, `spec-statements-enumerator`, `code-locations-enumerator`, `failure-modes-enumerator`) to expand the single invariant into every sub-property, spec claim, code path, and failure mode required for it to hold.
+3. Multi-Angle Auditing: Run `sub-property-auditor`, `code-auditor`, `design-auditor`, and `failure-mode-auditor` systematically across the expanded tree.
+4. Blindspot & Variant Sweeps: Invoke `blindspot-hunter` to surface unchecked assumptions, `issue-validator` to eliminate false positives and confirm exploitability, and `/audit-variant-sweep` to check the codebase for sibling bugs.""",
+        "verifier": "Explicit invariant decomposition tree + `blindspot-hunter` coverage audit + independent `issue-validator` exploitability verification + `/audit-variant-sweep`.",
+        "outcome": "An earlier Zcash-focused version of Fourfold discovered the critical Zcash Orchard unlimited counterfeiting/inflation vulnerability (May 29, 2026; emergency ecosystem fix June 2); generalized and open-sourced Dec 13, 2026 with 12 Claude Code agents and 11 `/audit*` commands.",
+        "receipts": [
+            "https://github.com/defuse/fourfold",
+            "https://x.com/DefuseSec/status/2132127545139355847",
+            "https://shieldedlabs.net/the-orchard-counterfeiting-vulnerability/"
+        ],
+        "tags": ["security-audit", "invariant-testing", "cryptography", "zcash", "claude-code", "multi-agent", "fourfold"]
+    },
+    {
+        "id": "weco-performance-without-slop-merge-oracle",
+        "title": "Weco \"Performance without Slop\" — Maintainer-Mergeability Oracle for Autoresearch PRs",
+        "tagline": "Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.",
+        "category": "02-performance-swarms",
+        "ambition": "production",
+        "runtimes": ["Any Agent", "Codex", "Claude Code", "Autoresearch"],
+        "channels": ["x-grok", "company-blog"],
+        "author": "Zhengyao Jiang / Weco AI (`@zhengyaojiang`)",
+        "source_url": "https://www.weco.ai/blog/performance-without-slop",
+        "prompt": """Optimize an open-source repository for performance WITHOUT generating unmergeable slop:
+1. Bottleneck & Eval Synthesis: Profile the repository to find a real performance bottleneck, then build a reproducible benchmark & correctness eval from scratch.
+2. Keep-or-Revert Optimization: Iteratively optimize the hot path while keeping every test green and verifying measurable speedup.
+3. Maintainer-Mergeability Gate (Anti-Slop Oracle): Before opening a PR, run TWO independent LLM judges scoring the diff on four maintainer-focused criteria (readability, architectural/design fit, minimality/proportionality of complexity to gain, and idiomatic style), then combine ratings via a calibrated logistic-regression acceptance predictor.
+4. Simplify or Reject: If the predicted merge probability falls below threshold (even with a big benchmark gain), strip out marginal complexity and re-verify until the patch keeps the bulk of the speedup in a form human maintainers actually want to merge.""",
+        "verifier": "Reproducible speedup benchmark + passing test suite + dual-LLM-judge & logistic-regression maintainer-mergeability oracle calibrated on real OSS merge/close decisions.",
+        "outcome": "Across 522 autonomous performance PRs opened on 274 OSS projects, human maintainers merged 286 PRs across 129 projects; on held-out repos, the acceptance predictor ranks merged PRs above closed ones 86% of the time (beating direct frontier-model judgment).",
+        "receipts": [
+            "https://www.weco.ai/blog/performance-without-slop",
+            "https://x.com/zhengyaojiang/status/2130733047108567192"
+        ],
+        "tags": ["autoresearch", "performance", "anti-slop", "merge-oracle", "open-source-prs", "weco", "benchmark"]
+    },
+    {
+        "id": "cinna-davis-astra-persistent-erdos-math-swarm",
+        "title": "GPT-6.3 Astra Persistent Conjecture Swarm (8 Erdős Problems Overnight & 160+ Solved Conjectures)",
+        "tagline": "Point a persistent multi-hour reasoning swarm at open combinatorics and number-theory conjectures with a 3-layer verification ledger: adversarial written audit (`REVIEW.md`), Python finite checks, and Lean 4 formalizations.",
+        "category": "05-autoresearch-and-science",
+        "ambition": "delusional",
+        "runtimes": ["GPT-6.3 Astra Persistent", "Codex", "Any Agent"],
+        "channels": ["x-grok", "github-dork"],
+        "author": "Cinna Davis (`@1337isnot1337` · `1337isnot1337/solved-conjectures`)",
+        "source_url": "https://github.com/1337isnot1337/solved-conjectures",
+        "prompt": """Run an overnight persistent-mode mathematical conjecture swarm across open problems in combinatorics, number theory, graph theory, and discrete geometry:
+1. Problem Dispatch: Assign candidate open conjectures (e.g., Erdős problem list) to parallel persistent search threads that explore both proof strategies and finite counterexamples.
+2. Computational Verification Scripts: For every analytic step, identity, inequality, or finite cutoff, emit a standalone standard-library Python checker (`check_*.py`) that verifies the concrete identities and edge bounds reproducibly from repo root.
+3. Adversarial Proof Audit (`REVIEW.md`): Spawn an independent auditor pass separating verified finite computations from analytic steps, flagging exact scope, gaps, and hidden assumptions before accepting any solution.
+4. Lean 4 Formalization Queue: Promote audited written proofs into a tracked Lean 4 formalization ledger (`docs/lean-status.md`) distinguishing audited written arguments from machine-checked Lean proofs.""",
+        "verifier": "Reproducible standard-library Python identity/bound checkers (`check_*.py`) + adversarial scope audit (`REVIEW.md`) + tracked Lean 4 formalization verification ledger.",
+        "outcome": "Overnight GPT-6.3 Astra Persistent swarm solved 8 open Erdős problems (#66, #584, #611, #791, #819, #840, #1033, #1035) plus dozens of other open problems (519 likes on X); public repo `1337isnot1337/solved-conjectures` catalogs 160+ solved conjectures with verification scripts and Lean 4 statuses.",
+        "receipts": [
+            "https://x.com/1337isnot1337/status/2131797120118116416",
+            "https://github.com/1337isnot1337/solved-conjectures"
+        ],
+        "tags": ["erdos", "math-proving", "lean4", "gpt-6-3-astra", "persistent-mode", "conjectures", "scientific-discovery"]
+    },
+    {
+        "id": "sensengao-fast-h3-vae-neon-100x-autoresearch",
+        "title": "Fast-H3 VAE v2 Neon 100× AutoResearch — Strictly-Once Blind-Sealed 2K Video Decoder Loop",
+        "tagline": "Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.",
+        "category": "05-autoresearch-and-science",
+        "ambition": "moonshot",
+        "runtimes": ["Neon Swarm", "Autoresearch", "Any Agent"],
+        "channels": ["github-dork"],
+        "author": "Sensen Gao (`SensenGao`)",
+        "source_url": "https://github.com/SensenGao/fast-h3-vae-autoresearch",
+        "prompt": """Run a strictly training-free, zero-leakage GPU inference autoresearch loop with a sealed blind evaluation contract:
+1. Freeze Harness First: Tag the immutable benchmark & visual eval files (`git tag harness-frozen`) and assert 0-byte diff before every promotion.
+2. Automated Static Invariant Auditor (`verify_static_invariants.py`): Run AST/regex checks across all candidate method files verifying ZERO sealed-split references, ZERO training/gradient ops (`.backward(`, `torch.optim`, `requires_grad_(True)`), ZERO multi-GPU ops, and strict calibration-split isolation.
+3. Multi-Wave Exploration & Pareto Tracking: Iterate across algorithmic/kernel waves on dev clips, profiling CUDA waterfalls and per-layer sensitivity while logging both latency and peak VRAM.
+4. Mirrored ABBA Thermal Stability & Strictly-Once Blind Seal: Freeze champion commits (`git tag champions-frozen`), run mirrored 6-pass ABBA timing sweeps to eliminate GPU clock/thermal drift (<1% drift), and evaluate strictly ONCE on unseen blind test clips with 1:1 blind visual inspection.""",
+        "verifier": "Frozen harness 0-byte git diff + AST static anti-leakage/training-free verifier (`18/18` CPU unit checks + 100% PASS `AUDIT_REPORT.md`) + mirrored 6-pass ABBA timing sweeps + strictly-once blind evaluation on 24 unseen 2K clips.",
+        "outcome": "Accelerated Open-H3-IC `Fast-H3 VAE v2` (24-layer 3D Video-Swin ViT, 2560×1440 @ 24fps) on 1× NVIDIA GB200 from 1.617s → 0.582s (2.78×, 12/12 blind 1:1 spotless), 0.518s (3.12×), and 0.461s (3.51×) while slashing peak VRAM by -23.5 to -30.9 GiB.",
+        "receipts": [
+            "https://github.com/SensenGao/fast-h3-vae-autoresearch",
+            "https://github.com/SensenGao/fast-h3-vae-autoresearch/blob/main/audits/AUDIT_REPORT.md"
+        ],
+        "tags": ["autoresearch", "video-vae", "gpu-optimization", "blind-eval", "anti-leakage", "gb200", "abba-benchmark"]
+    },
+    {
+        "id": "outerloop-nyu-independent-kernel-autoresearch",
+        "title": "Outerloop (NYU) — Independent Kernel Re-Measurement & PR-Gated Autoresearch",
+        "tagline": "Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.",
+        "category": "05-autoresearch-and-science",
+        "ambition": "production",
+        "runtimes": ["Claude Code", "Autoresearch", "Any Agent"],
+        "channels": ["github-dork"],
+        "author": "Agentic Learning AI Lab, NYU (`outerloop-science/outerloop`)",
+        "source_url": "https://github.com/outerloop-science/outerloop",
+        "prompt": """pip install outerloop-science
+outerloop init --forge local --compute local --no-image
+
+Run an independent-referee autoresearch loop on your own research repository and GPU cluster:
+1. Hypothesis & Patch: An agent proposes a code change and runs its experiment on your compute cluster under an enforced time/GPU budget.
+2. Trusted Kernel Re-Measurement: Do NOT trust the agent's self-reported score — a separate trusted kernel independently re-measures the candidate branch against the base branch cleanly.
+3. Judge Claim Review & PR Gate: Judge agents review the diff and measurement claim; open a pull request with a structured written report ONLY when the benchmark genuinely improves.
+4. Failure Memory Without Pollution: When an attempt fails to beat base, close the attempt with a concise written failure report (no PR spam) and immediately launch the next hypothesis informed by prior reports; after a PR opens, wait until it is merged or closed before branching the next attempt.""",
+        "verifier": "Separate trusted kernel re-measurement against base + enforced compute budgets + judge claim review + mandatory written report for both winning PRs and failed attempts.",
+        "outcome": "Open-sourced (Apache-2.0, PyPI `outerloop-science`, ★49) and used daily in production by NYU's Agentic Learning AI Lab to co-develop active ML research codebases.",
+        "receipts": [
+            "https://github.com/outerloop-science/outerloop",
+            "https://outerloop.science"
+        ],
+        "tags": ["autoresearch", "independent-eval", "anti-reward-hacking", "nyu", "pull-requests", "gpu-cluster"]
+    },
+    {
+        "id": "mikamikasuki-forest-editable-research-graph",
+        "title": "FOREST — Editable Research-Graph Agent for Long-Horizon Science",
+        "tagline": "Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.",
+        "category": "05-autoresearch-and-science",
+        "ambition": "moonshot",
+        "runtimes": ["Any Agent", "Autoresearch", "Research Graph"],
+        "channels": ["github-dork"],
+        "author": "`mikamikasuki` (`mikamikasuki/forest`)",
+        "source_url": "https://github.com/mikamikasuki/forest",
+        "prompt": """Carry a scientific question from initial direction to finished manuscript inside an editable research graph (instead of a single drifting chat transcript):
+1. Graph-Backed Discovery Pipeline:
+   Idea discovery → literature review → hypothesis formation → experiment design → real execution on your compute → result analysis → research-path revision → baselines & ablations → figures & tables → full-paper generation.
+2. Evidence-Linked Nodes: Store every idea, hypothesis, code run, metric table, decision, and paper section as connected graph nodes so every claim and figure traces back to the exact experiment artifact that produced it.
+3. Branch, Prune & Redirect Without Restarting: When an experiment falsifies a direction or uncovers a stronger signal, prune the weak branch and fork from an earlier graph node while preserving all verified baselines and literature nodes.""",
+        "verifier": "Real compute execution outputs + baseline/ablation nodes + strict claim-to-evidence graph edges linking manuscript prose and figures to raw experiment logs.",
+        "outcome": "★361 on GitHub; open-source end-to-end long-horizon science harness preventing context loss, compounding errors, and goal drift across multi-day autonomous research runs.",
+        "receipts": [
+            "https://github.com/mikamikasuki/forest"
+        ],
+        "tags": ["research-graph", "long-horizon-science", "evidence-lineage", "autoresearch", "paper-generation", "branching"]
+    },
+    {
+        "id": "r3drun3-loop-k8s-gvisor-redteam",
+        "title": "R3DRUN3/loop — Kubernetes & gVisor Sandboxed Autonomous Red-Team Graph Loop",
+        "tagline": "Hand a Kubernetes cluster an authorized offensive-security goal: a Planner fans out parallel gVisor-sandboxed workers that write observations into a shared attack graph while treating all target output as untrusted data.",
+        "category": "04-verification-and-security",
+        "ambition": "moonshot",
+        "runtimes": ["Kubernetes", "kagent", "Any Agent"],
+        "channels": ["x-grok", "github-dork"],
+        "author": "`R3DRUN3` (`R3DRUN3/loop`)",
+        "source_url": "https://github.com/R3DRUN3/loop",
+        "prompt": """Run an autonomous, Kubernetes-native offensive security loop against an authorized target:
+1. Goal & Budget Contract: Hand the Planner agent a bounded security-testing goal and a hard token budget.
+2. Parallel gVisor-Sandboxed Workers: Fan out exploration and verification tasks to parallel LLM worker pods running on `kagent` + gVisor isolation so every agent touching external targets stays strictly sandboxed.
+3. Shared Attack Graph & Untrusted-Data Boundary: Write every observation, discovered surface, and verified finding back to a shared graph while treating all external target responses as untrusted data to contain prompt injection.
+4. Self-Driving Termination: Planner re-evaluates the shared graph after each worker wave, spawns follow-up exploitation/verification tasks, and halts cleanly when the security goal is satisfied or the token budget is exhausted.""",
+        "verifier": "Shared evidence/finding graph + gVisor sandbox containment + reproducible security verification outputs + hard goal-or-token-budget stop condition.",
+        "outcome": "Open-sourced Dec 10, 2026 (★90 within 48 hours, 109 likes on X, passing E2E CI & releases) as a cluster-native autonomous red-team framework on Kubernetes + gVisor.",
+        "receipts": [
+            "https://github.com/R3DRUN3/loop",
+            "https://x.com/dyp2006dp/status/2131623999130186053"
+        ],
+        "tags": ["red-team", "offensive-security", "kubernetes", "gvisor", "kagent", "shared-graph", "prompt-injection-containment"]
+    },
+    {
+        "id": "sairahul1-slack-dual-claude-agency-loop",
+        "title": "Dual-Claude Slack Room Agency Loop ($13K/mo X Ghostwriting via Switch)",
+        "tagline": "Run 13 paying founder clients at $1K/mo each inside isolated Slack channels using open-source `switch`: Claude Code #1 hunts viral signals & drafts, Claude Code #2 critiques, and the founder approves live.",
+        "category": "07-growth-ops-and-personal",
+        "ambition": "production",
+        "runtimes": ["Claude Code", "Slack", "Switch"],
+        "channels": ["x-grok"],
+        "author": "Rahul (`@sairahul1`)",
+        "source_url": "https://x.com/sairahul1/status/2130604405867311142",
+        "prompt": """Deploy a multi-client content/growth agency loop directly inside client Slack rooms using open-source `github.com/sandbox-quantum/switch` + Claude Code:
+1. Per-Client Room Isolation: Spin up one private Slack channel per paying client containing the founder, your Claude Code writer agent, and your Claude Code reviewer agent (running locally on your machine/plan via `switch`).
+2. Signal-to-Draft Loop: Writer Claude Code scans current viral topics & domain signals on X and drafts posts tailored to that founder's voice/history directly in the Slack thread.
+3. Adversarial Second-Agent Review: A second Claude Code instance automatically critiques, tightens, and removes AI-isms from every draft before presenting it.
+4. Hard Human Approval Gate: Nothing publishes automatically — the founder replies "approve" or "change this" right in Slack, watching the agent iterate live until signed off.""",
+        "verifier": "Second Claude Code adversarial editorial review + mandatory explicit founder approval word in Slack before any post ships + real recurring client retention ($1K/mo per room).",
+        "outcome": "Generates $13,000/month ($1K/mo × 13 AI founders) operated completely from Slack without logging into 13 separate X accounts (556 likes, 177K views on X).",
+        "receipts": [
+            "https://x.com/sairahul1/status/2130604405867311142",
+            "https://github.com/sandbox-quantum/switch"
+        ],
+        "tags": ["agency-loop", "slack", "revenue", "dual-agent-review", "claude-code", "switch", "growth-ops"]
+    },
 ]
 
 def main():
@@ -3603,7 +3844,7 @@ def main():
     catalog = {
         "name": "awesome-loops",
         "repository": "https://github.com/parsakhaz/awesome-loops",
-        "updated_at": "2026-12-10",
+        "updated_at": "2026-12-13",
         "total_loops": len(LOOPS),
         "categories": [
             {"id": cid, "title": ctitle, "description": cdesc}

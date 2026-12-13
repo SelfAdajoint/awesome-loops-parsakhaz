@@ -2,7 +2,7 @@
 
 > Loops beyond standard CRUD: autonomous SEO, stackable deal radars, machine hygiene, 3D visual critique, and hardware firmware/PCB loops.
 
-**20 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
+**21 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
 ## Quick Index
 
@@ -26,6 +26,7 @@
 - [Microduck Sim2Real Robotics RL Loop (`mjlab` MuJoCo Warp → Real Bipedal Hardware)](#pollen-microduck-sim2real-rl-loop) — Train bipedal robot policies at 50 Hz in GPU-accelerated MuJoCo Warp with actuator physics & domain randomization, export ONNX, and deploy straight to physical hardware.
 - [Marketing Copy & Claude Skill Autoresearch — 56% → 92% Pass Rate Overnight](#ole-lehmann-marketing-skill-autoresearch) — Apply Karpathy's keep-or-revert loop outside code to landing-page copy, ad campaigns, and non-engineering Claude skills using binary rubric evals.
 - [PostHog Built-In `products/autoresearch` — Holdout-AUC Predictive Modeling Inside SaaS Analytics](#posthog-builtin-autoresearch-product) — Karpathy's keep-or-revert loop shipped natively inside PostHog (41.5k★): user picks target event, population, and horizon; sandboxed agent iterates feature sets + model specs against holdout AUC and scores live users.
+- [Dual-Claude Slack Room Agency Loop ($13K/mo X Ghostwriting via Switch)](#sairahul1-slack-dual-claude-agency-loop) — Run 13 paying founder clients at $1K/mo each inside isolated Slack channels using open-source `switch`: Claude Code #1 hunts viral signals & drafts, Claude Code #2 critiques, and the founder approves live.
 
 ---
 
@@ -441,5 +442,27 @@ Embed Karpathy's keep-or-revert loop directly into a product analytics data mode
 - **Verifier / Stop Signal:** Frozen holdout AUC on labeled historical population inside isolated Tasks sandbox + strict `champion` / `challenger` promotion gate before live scoring.
 - **Observed Outcome / Receipts:** Shipped directly in `PostHog/posthog` (41,476★, `products/autoresearch/`, PR #88464) by PostHog's `team-self-driving` — turning Karpathy's single-file `autoresearch` loop into a production multi-tenant predictive analytics product.
 - **Primary Links:** [receipt 1](https://github.com/PostHog/posthog/tree/master/products/autoresearch) · [receipt 2](https://github.com/PostHog/posthog/pull/88464)
+
+---
+
+<a id="sairahul1-slack-dual-claude-agency-loop"></a>
+## Dual-Claude Slack Room Agency Loop ($13K/mo X Ghostwriting via Switch)
+
+*Run 13 paying founder clients at $1K/mo each inside isolated Slack channels using open-source `switch`: Claude Code #1 hunts viral signals & drafts, Claude Code #2 critiques, and the founder approves live.*
+
+- **Author / Source:** Rahul (`@sairahul1`) — [https://x.com/sairahul1/status/2130604405867311142](https://x.com/sairahul1/status/2130604405867311142)
+- **Ambition:** `production` · **Runtimes:** `Claude Code`, `Slack`, `Switch` · **Discovery Channels:** `x-grok`
+
+```text
+Deploy a multi-client content/growth agency loop directly inside client Slack rooms using open-source `github.com/sandbox-quantum/switch` + Claude Code:
+1. Per-Client Room Isolation: Spin up one private Slack channel per paying client containing the founder, your Claude Code writer agent, and your Claude Code reviewer agent (running locally on your machine/plan via `switch`).
+2. Signal-to-Draft Loop: Writer Claude Code scans current viral topics & domain signals on X and drafts posts tailored to that founder's voice/history directly in the Slack thread.
+3. Adversarial Second-Agent Review: A second Claude Code instance automatically critiques, tightens, and removes AI-isms from every draft before presenting it.
+4. Hard Human Approval Gate: Nothing publishes automatically — the founder replies "approve" or "change this" right in Slack, watching the agent iterate live until signed off.
+```
+
+- **Verifier / Stop Signal:** Second Claude Code adversarial editorial review + mandatory explicit founder approval word in Slack before any post ships + real recurring client retention ($1K/mo per room).
+- **Observed Outcome / Receipts:** Generates $13,000/month ($1K/mo × 13 AI founders) operated completely from Slack without logging into 13 separate X accounts (556 likes, 177K views on X).
+- **Primary Links:** [receipt 1](https://x.com/sairahul1/status/2130604405867311142) · [receipt 2](https://github.com/sandbox-quantum/switch)
 
 ---

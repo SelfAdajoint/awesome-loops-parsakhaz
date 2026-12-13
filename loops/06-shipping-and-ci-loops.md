@@ -2,7 +2,7 @@
 
 > Production-tested /goal, /loop, /schedule, Ralph, context-ablation, and unattended PR shipping/babysitting workflows.
 
-**39 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
+**40 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
 ## Quick Index
 
@@ -45,6 +45,7 @@
 - [5-Day Codex `/goal` Skill-Backlog Marathon (`5d 13h 40m`)](#doodlestein-5-day-codex-goal-marathon) — The secret to multi-day autonomous runs isn't a clever prompt — it's equipping the agent with a deep laundry list of always-useful repo skills.
 - [Anthropic Cloud Routines + Stepping Out of the Loop (2,500 → 30,000+ Changes/Day)](#anthropic-claude-code-routines-and-pruned-claudemd) — Move from interactive local babysitting to unattended Cloud Routines (schedule, GitHub webhook, API), prune stale CLAUDE.md bloat, and enforce `exit 2` verification hooks.
 - [Adaptive 6-Phase `/swarm` Prompt — Complexity Gate, Isolated Investigators & Zero-Trust Verification](#jumperz-adaptive-6-phase-neon-swarm) — Screenshot-only `/swarm` contract for Antigravity + Gemini 4 Neon: smallest effective swarm, facts-not-conclusions parallel investigators, adversarial synthesis, fresh zero-trust verifiers, and untracked `SWARM_STATE.md`.
+- [Shopify's 90-Day Closed-Loop Software Factory (Ruby → Rust Storefront Renderer)](#shopify-90day-rust-storefront-factory) — Took a fleet of AI agents from 20 passing specs to 80 billion requests/day in 90 days via Prism-imported JSON parity specs, out-of-band shadow-traffic diff discovery, and a cross-machine Usenet claim board.
 
 ---
 
@@ -898,5 +899,28 @@ Core principles: Evidence over confidence · Simplicity over unnecessary complex
 - **Verifier / Stop Signal:** Fresh zero-trust verifiers running actual diffs/tests/builds + 2-failure revert rule + 3-failed-approach hard stop + untracked `SWARM_STATE.md` compaction survival.
 - **Observed Outcome / Receipts:** Extracted verbatim via vision OCR from a Dec 8, 2026 screenshot-only X post (`filter:images` dork) tailored for Antigravity `/swarm` + Gemini 4 Neon — preventing groupthink when parallel agents make identical mistakes.
 - **Primary Links:** [receipt 1](https://x.com/jumperz/status/2130252443195711657)
+
+---
+
+<a id="shopify-90day-rust-storefront-factory"></a>
+## Shopify's 90-Day Closed-Loop Software Factory (Ruby → Rust Storefront Renderer)
+
+*Took a fleet of AI agents from 20 passing specs to 80 billion requests/day in 90 days via Prism-imported JSON parity specs, out-of-band shadow-traffic diff discovery, and a cross-machine Usenet claim board.*
+
+- **Author / Source:** Logan Martel / Shopify Engineering — [https://shopify.engineering/rust](https://shopify.engineering/rust)
+- **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Cloud Fleet`, `CI Loop` · **Discovery Channels:** `company-blog`
+
+```text
+Build the closed-loop software factory FIRST before rewriting a live multi-tenant production system into a new language/runtime:
+1. Shared Language-Agnostic Spec Format: AST-parse existing integration tests (e.g., via Prism), record each test's exact request/state fixtures against the unchanged legacy implementation, fold in white-box assertions, and reduce to a minimal JSON spec suite that can judge BOTH old and new runtimes behind thin adapters in milliseconds locally.
+2. Strict `known_failure` xfail Ledger: Mark every unimplemented spec as `known_failure`. Configure the runner so any marked spec that starts passing FAILS the build until the mark is removed in the same PR.
+3. Out-of-Band Shadow-Traffic Verifier: Run differential testing between deployed old and new builds behind an Envoy Strangler Fig router; have agents distill every real production discrepancy into a new JSON spec — keeping ONLY candidates that pass locally in the legacy runtime and fail in the new one.
+4. Cross-Machine "Usenet" Claim Board: Before touching any file, each agent posts the specs it will close and file paths it expects to edit; claims auto-expire unless refreshed so hundreds of parallel agents avoid merge collisions.
+5. Multi-Phase Deterministic + Classifier PR Gate: Run deterministic lints over every diff, plus a small classifier model answering binary yes/no architectural checks (e.g., "did this PR re-implement an existing shared utility?").
+```
+
+- **Verifier / Stop Signal:** Shared JSON parity spec suite + strict `known_failure` xfail enforcement + out-of-band shadow-traffic differential verifier + independent agent PR review + deterministic & classifier diff checker.
+- **Observed Outcome / Receipts:** Merged nearly 20,000 PRs in 90 days (averaging 1.4M lines changed/week, median merge time ~1 hour), scaling from 20 passing specs to 80 billion daily requests on Black Friday at half the CPU utilization, half the median response time, and up to 3× faster page loads for top merchants.
+- **Primary Links:** [receipt 1](https://shopify.engineering/rust)
 
 ---

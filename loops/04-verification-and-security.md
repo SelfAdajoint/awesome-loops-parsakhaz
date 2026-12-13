@@ -2,7 +2,7 @@
 
 > Adversarial review loops, formal TLA+ golden-path locks, 24/7 security scanners, autonomous red-teaming, and stabilitymaxxing.
 
-**27 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
+**29 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
 ## Quick Index
 
@@ -33,6 +33,8 @@
 - [Cloudflare `security-audit-skill` v2 — 'A Harness Pretending to Be a Skill' (84k★)](#cloudflare-security-audit-skill-v2) — Unit-partitioned parallel security audit (~12 files/unit) with `advise.cjs --second-pass`, independent 1-per-10 FP verification, cross-unit pass, baseline-tracked CI diff review, and 6-phase sandboxed reproduction.
 - [Anomaly `tear` — Agent-Native Deterministic Simulation & Model-Based Bug Hunting](#anomalyco-tear-deterministic-simulation) — Point your agent at `anomalyco/tear` to drive your real app across thousands of async interleavings & fault conditions, shrink failing traces, and emit exact `tpbt1_...` replay tokens.
 - [Lintmaxxing — Mine Historical PR Review Comments Into Two-Tier AST & Decision-Model Lints](#blacklight-lintmaxxing-pr-comments-to-lints) — Escape the doom loop of adversarial PR review re-catching the same mistakes a hundred times: compile recurring PR comments into deterministic AST lints plus fast system-1 decision-model lints.
+- [Fourfold — Property-Driven Unattended Security Audit Harness (Found Zcash Orchard Bug)](#defuse-fourfold-property-security-audit) — Name one critical security invariant (e.g., 'no ZEC is created outside intended issuance') and let 12 specialized Claude Code agents expand sub-properties, audit code/designs, hunt blindspots, and validate findings unattended.
+- [R3DRUN3/loop — Kubernetes & gVisor Sandboxed Autonomous Red-Team Graph Loop](#r3drun3-loop-k8s-gvisor-redteam) — Hand a Kubernetes cluster an authorized offensive-security goal: a Planner fans out parallel gVisor-sandboxed workers that write observations into a shared attack graph while treating all target output as untrusted data.
 
 ---
 
@@ -620,5 +622,52 @@ Escape the adversarial-review doom loop by lintmaxxing your codebase from histor
 - **Verifier / Stop Signal:** Historical PR review-comment cluster coverage + blocking Tier-1 custom lint rules passing CI + narrow Tier-2 decision-model lint specs.
 - **Observed Outcome / Receipts:** Popularized by `@0xblacklight` & `@rankintweets` ('It needs to be impossible for subagents to write bad code'); upgrades one-off cleanup gardening into systematic two-tier PR-comment compilation.
 - **Primary Links:** [receipt 1](https://x.com/0xblacklight/status/2131000988819505276) · [receipt 2](https://x.com/rankintweets/status/2130992841728176360)
+
+---
+
+<a id="defuse-fourfold-property-security-audit"></a>
+## Fourfold — Property-Driven Unattended Security Audit Harness (Found Zcash Orchard Bug)
+
+*Name one critical security invariant (e.g., 'no ZEC is created outside intended issuance') and let 12 specialized Claude Code agents expand sub-properties, audit code/designs, hunt blindspots, and validate findings unattended.*
+
+- **Author / Source:** Taylor Hornby (`@DefuseSec` · funded by Shielded Labs) — [https://github.com/defuse/fourfold](https://github.com/defuse/fourfold)
+- **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `x-grok`, `github-dork`
+
+```text
+/audit <SECURITY_PROPERTY_INVARIANT>
+(e.g., "No ZEC is created outside the intended issuance" or "The verifier never accepts a proof of a false statement")
+
+Unattended property-driven audit pipeline (`defuse/fourfold`):
+1. Scope & Seed: Derive a kebab-case slug, formal property paragraph with explicit out-of-scope exclusions (preventing drift into test/bench code unless it reaches production builds), and 5 concrete pattern-level attack seed examples.
+2. Exhaustive Enumeration: Dispatch specialized enumerator agents (`properties-enumerator`, `spec-statements-enumerator`, `code-locations-enumerator`, `failure-modes-enumerator`) to expand the single invariant into every sub-property, spec claim, code path, and failure mode required for it to hold.
+3. Multi-Angle Auditing: Run `sub-property-auditor`, `code-auditor`, `design-auditor`, and `failure-mode-auditor` systematically across the expanded tree.
+4. Blindspot & Variant Sweeps: Invoke `blindspot-hunter` to surface unchecked assumptions, `issue-validator` to eliminate false positives and confirm exploitability, and `/audit-variant-sweep` to check the codebase for sibling bugs.
+```
+
+- **Verifier / Stop Signal:** Explicit invariant decomposition tree + `blindspot-hunter` coverage audit + independent `issue-validator` exploitability verification + `/audit-variant-sweep`.
+- **Observed Outcome / Receipts:** An earlier Zcash-focused version of Fourfold discovered the critical Zcash Orchard unlimited counterfeiting/inflation vulnerability (May 29, 2026; emergency ecosystem fix June 2); generalized and open-sourced Dec 13, 2026 with 12 Claude Code agents and 11 `/audit*` commands.
+- **Primary Links:** [receipt 1](https://github.com/defuse/fourfold) · [receipt 2](https://x.com/DefuseSec/status/2132127545139355847) · [receipt 3](https://shieldedlabs.net/the-orchard-counterfeiting-vulnerability/)
+
+---
+
+<a id="r3drun3-loop-k8s-gvisor-redteam"></a>
+## R3DRUN3/loop — Kubernetes & gVisor Sandboxed Autonomous Red-Team Graph Loop
+
+*Hand a Kubernetes cluster an authorized offensive-security goal: a Planner fans out parallel gVisor-sandboxed workers that write observations into a shared attack graph while treating all target output as untrusted data.*
+
+- **Author / Source:** `R3DRUN3` (`R3DRUN3/loop`) — [https://github.com/R3DRUN3/loop](https://github.com/R3DRUN3/loop)
+- **Ambition:** `moonshot` · **Runtimes:** `Kubernetes`, `kagent`, `Any Agent` · **Discovery Channels:** `x-grok`, `github-dork`
+
+```text
+Run an autonomous, Kubernetes-native offensive security loop against an authorized target:
+1. Goal & Budget Contract: Hand the Planner agent a bounded security-testing goal and a hard token budget.
+2. Parallel gVisor-Sandboxed Workers: Fan out exploration and verification tasks to parallel LLM worker pods running on `kagent` + gVisor isolation so every agent touching external targets stays strictly sandboxed.
+3. Shared Attack Graph & Untrusted-Data Boundary: Write every observation, discovered surface, and verified finding back to a shared graph while treating all external target responses as untrusted data to contain prompt injection.
+4. Self-Driving Termination: Planner re-evaluates the shared graph after each worker wave, spawns follow-up exploitation/verification tasks, and halts cleanly when the security goal is satisfied or the token budget is exhausted.
+```
+
+- **Verifier / Stop Signal:** Shared evidence/finding graph + gVisor sandbox containment + reproducible security verification outputs + hard goal-or-token-budget stop condition.
+- **Observed Outcome / Receipts:** Open-sourced Dec 10, 2026 (★90 within 48 hours, 109 likes on X, passing E2E CI & releases) as a cluster-native autonomous red-team framework on Kubernetes + gVisor.
+- **Primary Links:** [receipt 1](https://github.com/R3DRUN3/loop) · [receipt 2](https://x.com/dyp2006dp/status/2131623999130186053)
 
 ---
