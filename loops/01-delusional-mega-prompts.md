@@ -7,7 +7,7 @@
 ## Quick Index
 
 - [Loop Hunter — OSINT & Search-Expert Strategy for Finding Great Loops](#meta-loop-hunter) — Model-agnostic search-expert playbook combining X advanced dorks, screenshot-prompt vision reading, quote-tweet/reply graphs, YouTube Up-Next & comment mining, GitHub-wide code/gist dorks, and HN/Reddit/Substack Google dorks.
-- [The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine](#crossfall-faithful-game-recreation-loop) — Drop in just a game title (zero starting codebase needed) to build and hill-climb a faithful spiritual recreation using physical feel, DSP audio, 200k-pose camera, 2,000-match AI simulation, and WebRTC fault-injection oracles.
+- [The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine](#crossfall-faithful-game-recreation-loop) — Drop in just a game title (zero starting codebase needed) — watches YouTube gameplay footage to study feel & pacing, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.
 - [Your Prompts Should Feel a Little Delusional](#delusional-prompts-manifesto) — Four one-line 'delusional' catalysts that unlock non-linear leaps in speed, simplicity, and correctness.
 - [The Master Prompt (Fix Any Vibecoded Project)](#master-prompt-fix-vibecoded) — Read every raw prompt & transcript ever written for a project, infer the real 10% intent, and ruthlessly rebuild simplicity.
 - [MVP → $100M Production Finish-Line Orchestrator](#mvp-100m-finish-line-orchestrator) — Hand a prototype to an orchestrator whose /goal is to boil the ocean and beat real-world competitors.
@@ -64,7 +64,7 @@ Full OSINT playbook & examples: meta/loop-hunter.md
 <a id="crossfall-faithful-game-recreation-loop"></a>
 ## The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine
 
-*Drop in just a game title (zero starting codebase needed) to build and hill-climb a faithful spiritual recreation using physical feel, DSP audio, 200k-pose camera, 2,000-match AI simulation, and WebRTC fault-injection oracles.*
+*Drop in just a game title (zero starting codebase needed) — watches YouTube gameplay footage to study feel & pacing, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.*
 
 - **Author / Source:** parsakhaz (reverse-engineered from 6.5h Crossfall Codex run) — [https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md](https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md)
 - **Ambition:** `delusional` · **Runtimes:** `Codex`, `Claude Code`, `Neon Swarm`, `Any Agent` · **Discovery Channels:** `meta`, `oss-forensics`
@@ -82,11 +82,12 @@ OPERATING DISCIPLINE
 - Work in narrow, single-concern, verified commits (baseline → measure → implement → prove → commit). If an experiment regresses visuals, feel, or frame time, REVERT IT and log why.
 - Never self-grade on vibes. Every visual, motion, audio, AI, and performance claim must be backed by a reproducible script, metric, or matched before/after capture. Explicitly log anything you could not physically test (e.g., physical phone GPU, real headphones).
 
-PHASE 0 — DECONSTRUCT, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
-1. If starting from just a game title (empty directory): write a crisp 1-page `GAME_SPEC.md` distilling the 5–7 exact pillars that made <GAME_TITLE(S)> unforgettable (movement physics & feel numbers, camera/FOV, level/sightline archetypes, core loop, signature modes, audio cues, instant onboarding), mapped to 100% original names, art, and sound. Pick the cleanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio) and ship a clean, playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit.
-2. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.
-3. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
-4. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
+PHASE 0 — GAMEPLAY FOOTAGE STUDY, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
+1. Watch Real Gameplay First (YouTube / Longplay Forensics): Before writing game code, search YouTube for raw gameplay longplays, movement/tech breakdowns, and clean-audio clips of <GAME_TITLE(S)> (via browser, video understanding, or `yt-dlp` + sampled keyframes/audio; fall back to mechanics wikis/guides only if offline). Study the footage strictly as a tactile, atmospheric, and mechanical reference — never copying assets, audio clips, or level layouts — measuring camera FOV, lighting/color temperature, silhouette readability, HUD density, movement/jump/TTK cadence, and soundscape immediacy.
+2. Deconstruct & Ship Baseline Vertical Slice: If starting from just a game title (empty directory), distill those observations into a crisp 1-page `GAME_SPEC.md` (5–7 core pillars mapped to 100% original names, art, maps, and sound), pick the leanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio), and ship a playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit. Keep sampled gameplay moments as a mood/composition/pacing reference alongside your matched HUD captures in Phase 1.
+3. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.
+4. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
+5. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
 
 PHASE 1 — CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)
 1. Unified Clocks & Grounding: Synchronize movement, animation strides, camera sway, particle impacts, and audio triggers to one clock. Measure and eliminate foot sliding (m/s), floor/wall penetration (mm), exit clipping, and joint detachment.

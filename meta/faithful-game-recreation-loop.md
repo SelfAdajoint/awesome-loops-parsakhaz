@@ -4,7 +4,7 @@
 >
 > Reverse-engineered directly from an unattended **6.5-hour Codex marathon** (`1,856` tool calls · `226` iterations · `11` compactions · `49` verified commits) refining [**Crossfall**](https://crossfall-spillway.parsakhaz.chatgpt.site/) — a browser FPS capturing the immediacy and atmosphere of classic *Nplay BeGone* and tactical arena shooters.
 >
-> **Model- & Genre-Agnostic · Zero Starting Codebase Needed:** Drop in just a game title (or a blend of titles like *"Nplay BeGone + CS Gun Game"*, *"Quake III Arena"*, *"Super Mario 64"*, *"Advance Wars"*) in an empty folder — or run it against an existing prototype/handoff — in Codex, Claude Code, Gemini 4 Neon `/goal`, or Pane.
+> **Model- & Genre-Agnostic · Zero Starting Codebase Needed:** Drop in just a game title (or a blend of titles like *"Nplay BeGone + CS Gun Game"*, *"Quake III Arena"*, *"Super Mario 64"*, *"Advance Wars"*) in an empty folder — the agent first **watches real YouTube gameplay footage** to study pacing, FOV, lighting, HUD rhythm, and soundscape before building and hill-climbing against physical/sensory oracles (or run it against an existing prototype/handoff) in Codex, Claude Code, Gemini 4 Neon `/goal`, or Pane.
 
 [← Back to README](../README.md) · [Category 01 Loops](../loops/01-delusional-mega-prompts.md#crossfall-faithful-game-recreation-loop) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/) · [Live Reference Game (Crossfall)](https://crossfall-spillway.parsakhaz.chatgpt.site/)
 
@@ -25,11 +25,15 @@ OPERATING DISCIPLINE
 - Work in narrow, single-concern, verified commits (baseline → measure → implement → prove → commit). If an experiment regresses visuals, feel, or frame time, REVERT IT and log why.
 - Never self-grade on vibes. Every visual, motion, audio, AI, and performance claim must be backed by a reproducible script, metric, or matched before/after capture. Explicitly log anything you could not physically test (e.g., physical phone GPU, real headphones).
 
-PHASE 0 — DECONSTRUCT, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
-1. If starting from just a game title (empty directory): write a crisp 1-page `GAME_SPEC.md` distilling the 5–7 exact pillars that made <GAME_TITLE(S)> unforgettable (movement physics & feel numbers, camera/FOV, level/sightline archetypes, core loop, signature modes, audio cues, instant onboarding), mapped to 100% original names, art, and sound. Pick the cleanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio) and ship a clean, playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit.
-2. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.
-3. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
-4. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
+PHASE 0 — GAMEPLAY FOOTAGE STUDY, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
+1. Watch Real Gameplay First (YouTube / Longplay Forensics): Before writing game code, search YouTube for raw gameplay longplays, movement/tech breakdowns, and clean-audio clips of <GAME_TITLE(S)> (via browser, video understanding, or `yt-dlp` + sampled keyframes/audio; fall back to mechanics wikis/guides only if offline). Study the footage strictly as a tactile, atmospheric, and mechanical reference — never copying assets, audio clips, or level layouts — and measure:
+   - Visuals & framing: camera FOV, lighting/color temperature, silhouette readability, HUD density, and opening sightlines.
+   - Pacing & physics: movement speed, jump arc/hang-time, strafe/acceleration feel, hit-stop/recoil/TTK cadence, and round/respawn tempo.
+   - Soundscape: footstep/impact immediacy, ambient bed texture, UI/promotion cues, and silence-vs-action contrast.
+2. Deconstruct & Ship Baseline Vertical Slice: If starting from just a game title (empty directory), distill those observations into a crisp 1-page `GAME_SPEC.md` (5–7 core pillars mapped to 100% original names, art, maps, and sound), pick the leanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio), and ship a playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit. Keep sampled gameplay moments as a mood/composition/pacing reference (never a copy target) alongside your matched HUD captures in Phase 1.
+3. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.
+4. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
+5. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
 
 PHASE 1 — CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)
 Convert every subjective "game feel" dimension into a measurable invariant and hill-climb each one:
@@ -64,15 +68,16 @@ Do NOT stop after "it compiles and looks cool." Keep looping until every phase's
 
 ---
 
-## Why This Loop Converges (7 Mechanisms Observed in the Logs)
+## Why This Loop Converges (8 Mechanisms)
 
-1. **Spirit-Over-Clone Framing Prevents Refusals & Unlocks Craft:** Asking an agent to literally clone copyrighted maps (e.g. Dust II / Mirage / Nuke) triggers IP refusals, whereas framing around *tactile physics, sightline rhythm, mode grammar, and original art/identity* unlocks relentless architectural craft.
-2. **Physical Oracles Beat Screenshot Vibes:** An agent that grades its own screenshots converges on superficial CSS polish; an agent that measures boot slide in `m/s`, samples `217,728` camera poses for reticle occlusion, and replays `4,437` baseline frames bit-for-bit reaches native-game quality.
-3. **Headless DSP Catches Audio Bugs Screenshots Never See:** True-peak clipping, L/R bias, audio-thread callback stalls, and idle looping audio while muted are invisible to visual critics — and trivial to verify deterministically via offline audio renders.
-4. **Honest Benchmarking & Willingness to Revert:** Measuring cold start, shader hitches, heap retention, and single-render-per-frame GPU time exposes fake wins immediately. Reverting non-winning experiments keeps complexity low.
-5. **Mass Simulation + Real-Input Playthroughs Catch Invisible Geometry Bugs:** Camera eye-height visibility checks passed `100%` of spawns — until a live browser playtest walked straight into a waist-high log pile, inspiring a 2-second knee-height forward-walk test across all 208 spawns (`38 → 0` blocked).
-6. **Isolated Preview Server + Feature Worktrees:** Keeping the human's playable dev server untouched on its own port while running WebGL restarts, 250-room isolation tests, and new modes on separate loopback ports lets the human playtest continuously mid-marathon.
-7. **Radical Epistemic Honesty:** Every report distinguishes verified measurements from unverified hardware paths (*"Physical phone performance unverified"*, *"Scripted player reaction speed is too fast to judge human difficulty"*).
+1. **YouTube Gameplay Forensics Ground Feel Before Line 1:** Watching raw longplays and movement breakdowns (sampling keyframes and audio cadence) anchors camera FOV, lighting temperature, HUD rhythm, jump hang-time, TTK, and sound immediacy in reality instead of fuzzy memory — while staying strictly a feel/atmosphere study with 100% original assets.
+2. **Spirit-Over-Clone Framing Prevents Refusals & Unlocks Craft:** Asking an agent to literally clone copyrighted maps (e.g. Dust II / Mirage / Nuke) triggers IP refusals, whereas framing around *tactile physics, sightline rhythm, mode grammar, and original art/identity* unlocks relentless architectural craft.
+3. **Physical Oracles Beat Screenshot Vibes:** An agent that grades its own screenshots converges on superficial CSS polish; an agent that measures boot slide in `m/s`, samples `217,728` camera poses for reticle occlusion, and replays `4,437` baseline frames bit-for-bit reaches native-game quality.
+4. **Headless DSP Catches Audio Bugs Screenshots Never See:** True-peak clipping, L/R bias, audio-thread callback stalls, and idle looping audio while muted are invisible to visual critics — and trivial to verify deterministically via offline audio renders.
+5. **Honest Benchmarking & Willingness to Revert:** Measuring cold start, shader hitches, heap retention, and single-render-per-frame GPU time exposes fake wins immediately. Reverting non-winning experiments keeps complexity low.
+6. **Mass Simulation + Real-Input Playthroughs Catch Invisible Geometry Bugs:** Camera eye-height visibility checks passed `100%` of spawns — until a live browser playtest walked straight into a waist-high log pile, inspiring a 2-second knee-height forward-walk test across all 208 spawns (`38 → 0` blocked).
+7. **Isolated Preview Server + Feature Worktrees:** Keeping the human's playable dev server untouched on its own port while running WebGL restarts, 250-room isolation tests, and new modes on separate loopback ports lets the human playtest continuously mid-marathon.
+8. **Radical Epistemic Honesty:** Every report distinguishes verified measurements from unverified hardware paths (*"Physical phone performance unverified"*, *"Scripted player reaction speed is too fast to judge human difficulty"*).
 
 ---
 
