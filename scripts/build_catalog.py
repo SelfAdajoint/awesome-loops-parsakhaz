@@ -67,17 +67,17 @@ Full OSINT playbook & examples: meta/loop-hunter.md""",
     {
         "id": "crossfall-faithful-game-recreation-loop",
         "title": "The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine",
-        "tagline": "Multi-hour autonomous game-building & polish loop replacing 'screenshot vibes' with physical feel, DSP audio, 200k-pose camera, 2,000-match AI simulation, and WebRTC fault-injection oracles.",
+        "tagline": "Drop in just a game title (zero starting codebase needed) to build and hill-climb a faithful spiritual recreation using physical feel, DSP audio, 200k-pose camera, 2,000-match AI simulation, and WebRTC fault-injection oracles.",
         "category": "01-delusional-mega-prompts",
         "ambition": "delusional",
         "runtimes": ["Codex", "Claude Code", "Neon Swarm", "Any Agent"],
         "channels": ["meta", "oss-forensics"],
         "author": "parsakhaz (reverse-engineered from 6.5h Crossfall Codex run)",
         "source_url": "https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md",
-        "prompt": """/goal Build (or elevate) a breathtaking, ultra-polished, faithful spiritual recreation of <CLASSIC_GAME_OR_GENRE> in <REPO_OR_DIR> (read HANDOFF.md / existing repo first if present).
+        "prompt": """/goal Create a breathtaking, ultra-polished, faithful spiritual recreation of <GAME_TITLE(S)> (e.g., "Nplay BeGone", "CS 1.6 + Gun Game", "Quake III Arena", "Super Mario 64", "Advance Wars") from scratch in this folder — or, if run inside an existing prototype/repo, read it first and elevate it to the same bar.
 
 SPIRIT & IDENTITY CONTRACT (ZERO REFUSALS, MAXIMUM SOUL)
-- Capture the exact tactile soul of <CLASSIC_GAME>: movement physics, input timing, camera feel, sightline/level rhythm, audio immediacy, signature modes, and instant zero-friction link-to-play.
+- Capture the exact tactile soul of <GAME_TITLE(S)>: movement physics, input timing, camera feel, sightline/level rhythm, audio immediacy, signature modes, and instant zero-friction link-to-play.
 - Author 100% original maps, names, art, geometry, procedural/synthesized audio, and identity. Never copy copyrighted layouts, trademarks, or third-party assets — distill *why* the original's mechanics, arenas, and modes feel iconic, then execute them with obsessive modern craft.
 - Aim for an unmistakable "WOW" reaction in the first 15 seconds on both desktop and mobile. Own the entire codebase: refactor weak abstractions, delete dead weight, and never bolt hacks onto broken foundations.
 
@@ -86,10 +86,11 @@ OPERATING DISCIPLINE
 - Work in narrow, single-concern, verified commits (baseline → measure → implement → prove → commit). If an experiment regresses visuals, feel, or frame time, REVERT IT and log why.
 - Never self-grade on vibes. Every visual, motion, audio, AI, and performance claim must be backed by a reproducible script, metric, or matched before/after capture. Explicitly log anything you could not physically test (e.g., physical phone GPU, real headphones).
 
-PHASE 0 — BASELINE & DETERMINISTIC HARNESS (BUILD THE SCOREBOARD FIRST)
-1. Establish a clean baseline (or minimal playable core if greenfield) and keep it runnable side-by-side for A/B comparisons.
-2. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
-3. Build a real hardware-accelerated browser harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
+PHASE 0 — DECONSTRUCT, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
+1. If starting from just a game title (empty directory): write a crisp 1-page `GAME_SPEC.md` distilling the 5–7 exact pillars that made <GAME_TITLE(S)> unforgettable (movement physics & feel numbers, camera/FOV, level/sightline archetypes, core loop, signature modes, audio cues, instant onboarding), mapped to 100% original names, art, and sound. Pick the cleanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio) and ship a clean, playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit.
+2. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.
+3. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
+4. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
 
 PHASE 1 — CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)
 1. Unified Clocks & Grounding: Synchronize movement, animation strides, camera sway, particle impacts, and audio triggers to one clock. Measure and eliminate foot sliding (m/s), floor/wall penetration (mm), exit clipping, and joint detachment.
