@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Interactive Site](https://img.shields.io/badge/Interactive_Directory-GitHub_Pages-4ee1b3?style=flat-square)](https://parsakhaz.github.io/awesome-loops/)
-[![Loops](https://img.shields.io/badge/Curated_Loops-179-7c9cff?style=flat-square)](catalog.json)
+[![Loops](https://img.shields.io/badge/Curated_Loops-180-7c9cff?style=flat-square)](catalog.json)
 [![Auto-Updated](https://img.shields.io/badge/Pane_Loop-Every_3_Days-f5b963?style=flat-square)](meta/pane-loop-prompt.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-9aa6be?style=flat-square)](LICENSE)
 
@@ -53,11 +53,11 @@ runpane loops create \
 
 ---
 
-## Directory Map (179 Curated Loops)
+## Directory Map (180 Curated Loops)
 
 | Category | Count | Highlights |
 |---|---:|---|
-| [**01 · Delusional & God-Tier Mega-Prompts**](loops/01-delusional-mega-prompts.md) | 12 | **`loop-hunter` OSINT Search-Expert Meta-Loop**, **`The Crossfall Loop` (Faithful Game Recreation & Sensory Oracles)**, `@poteto` delusional manifesto, `@gabriel1` Master Prompt, `@hvnsen` $100M Finish-Line Orchestrator, `@infinterenders` Minimal Semantic Model, `@hooeem` Delusional Maxxing, Anthropic Fable 5.2 Ownership Unlock, `@alexalbert__`, `@anthonyriera`, Boris Cherny's elegance pass |
+| [**01 · Delusional & God-Tier Mega-Prompts**](loops/01-delusional-mega-prompts.md) | 13 | **`loop-hunter` OSINT Search-Expert Meta-Loop**, **`The Crossfall Loop` (Faithful Game Recreation & Sensory Oracles)**, **`@mattshumer_` 1000× Game Blind-Judge Gauntlet Loop**, `@poteto` delusional manifesto, `@gabriel1` Master Prompt, `@hvnsen` $100M Finish-Line Orchestrator, `@infinterenders` Minimal Semantic Model, `@hooeem` Delusional Maxxing, Anthropic Fable 5.2 Ownership Unlock, `@alexalbert__`, `@anthonyriera`, Boris Cherny's elegance pass |
 | [**02 · Performance & Optimization Swarms**](loops/02-performance-swarms.md) | 26 | **Ramp `harness-opt` Browser Code Optimization (-41% lat / -65% cost)**, **Weco "Performance without Slop" (286/522 OSS PRs merged)**, **Agentic Algorithm Engineering (`$aae`)**, **`@arvidkahl` SSH GPU-VPS 4.37×**, **Tobi Lütke's DGX Station (500 tok/s)**, **50ms Polymarket HFT**, **M2 Ultra 7× Metal Kernels**, **AutoKernel Triton**, **Evo**, **Depyler**, `[NBR]` (-69% to -77%), Cloudflare `vinext`, Theo 12h Swarm (-86%), `ts-rust`, Shopify Liquid `#2056` |
 | [**03 · Architecture, Simplification & Codebase Purges**](loops/03-architecture-and-purges.md) | 19 | **Microsoft `Freehand` 200-Word Single-Bash Harness (9.6k★)**, **Anthropic `harness-audit` & `prompt-audit` Unhobbling**, **Amp Trestle Graph Migration Loop**, **Weekly Codebase Gardener**, `@steveruizok` Implicit State Machines + TLA+, Theo Thanos Snap v1 & v2 (-258k & -424k LOC), Boris Cherny 80% Prompt Wipe, NVIDIA `nanolize`, `@mattpocockuk` Comment Ratchet, `@pontusab` Dead-Weight Purge |
 | [**04 · Verification, Formal Methods & Security Loops**](loops/04-verification-and-security.md) | 29 | **`defuse/fourfold` Property Security Audit (Found Zcash Orchard Bug)**, **`R3DRUN3/loop` K8s+gVisor Red-Team Graph**, **Anomaly `tear` Deterministic Simulation**, **`@0xblacklight` Lintmaxxing**, **Cloudflare `security-audit-skill` v2 (84k★)**, **Tom Osman 183-Story QA**, **Ratchet**, **RELAI `verdict`**, **`find-cve-agent`**, StrongDM Dark Factory, LangChain Middleware (+13.7%), `obra/superpowers`, Simon Willison TDD, Anthropic Shadow-Traffic, Firefox & Glasswing (10k+ vulns) |

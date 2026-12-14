@@ -3829,6 +3829,27 @@ Run an independent-referee autoresearch loop on your own research repository and
         ],
         "tags": ["agency-loop", "slack", "revenue", "dual-agent-review", "claude-code", "switch", "growth-ops"]
     },
+    {
+        "id": "mattshumer-1000x-game-gauntlet-loop",
+        "title": "1000× Your Game — Blind-Judge Footage-Comparison Gauntlet Loop",
+        "tagline": "Orchestrate GPT-6.3 Astra Persistent Codex sub-agents with visual playtesting, real web footage baselines, an independent blind judge, and per-subcomponent gauntlet fan-out (\"make me cry happy tears\").",
+        "category": "01-delusional-mega-prompts",
+        "ambition": "delusional",
+        "runtimes": ["Neon Swarm", "Claude Code", "Codex", "GPT-6.3 Astra Persistent"],
+        "channels": ["x-grok"],
+        "author": "Matt Shumer (`@mattshumer_`, with `@PalmerLuckey` Carmack variant)",
+        "source_url": "https://x.com/mattshumer_/status/2132208873868292126",
+        "prompt": """your job is to orchestrate codex (gpt-6.3 astra) agents to 1000x this game, in all directions (i'm serious, this is not hyperbole, this is the bar). to do this, launch these agents i'm about to tell you about as codex sessions (6.3 in persistent mode) and give them the visual understanding tool/encoder so they can play this, and compare it to real, relevant footage you pull from the web and hand them. have an agent improve the game, another agent blind judge the two, repeat until ours is better. if we have the tokens, fan out so we have this process running on each individual subcomponent of the game (this is a gauntlet loop, please look it up, ingest the original claude of duty prompt and learn to emulate the process so we win this). ship fast and often, even small changes so i can see it all improve live. make me cry happy tears.
+
+(Orchestrator note from @mattshumer_: Neon or Opus are great fits to orchestrate the GPT-6.3 Astra Persistent Codex sessions, or Astra can orchestrate itself. @PalmerLuckey's variant: additionally force the agents to read the entire public body of work by John Carmack and act as him.)""",
+        "verifier": "Visual-understanding encoder playtesting + side-by-side comparison against real web gameplay footage + independent blind judge repeating per game subcomponent until ours beats the reference.",
+        "outcome": "1,427 likes & 2,733 bookmarks within hours on X (Dec 13, 2026); Palmer Luckey replied (1,224 likes) confirming he runs a near-identical loop seeded with the entire public body of work by John Carmack.",
+        "receipts": [
+            "https://x.com/mattshumer_/status/2132208873868292126",
+            "https://x.com/PalmerLuckey/status/2132238789695402457"
+        ],
+        "tags": ["gauntlet-loop", "blind-judge", "game-dev", "gpt-6-3-astra", "persistent-mode", "cross-model-orchestration", "visual-oracle", "delusional"]
+    },
 ]
 
 def main():
