@@ -6,41 +6,41 @@
 
 ## Quick Index
 
-- [NBR — Minimize Over-the-Wire Bytes Swarm (-50% to -77%)](#nbr-neon-byte-reduction) — Unleash a swarm across transport, WebSocket framing, HTTP compression, payload diffs, and prefetching to slash wire bytes.
-- [12-Hour 'Anything Over 20ms Dies' Performance Swarm (-86% Latency)](#theo-12h-mobile-perf-loop) — Force the agent to build a measurement harness first, then relentlessly hunt every operation above a hard millisecond budget.
-- [Compiler Port + 10-Hour Binary Size & Warm-Start Swarm](#theo-ts-rust-binary-speed-swarm) — Port a compiler (tsc → Rust) and then unleash a swarm to shrink the binary 6× and accelerate warm starts 20×.
-- [The 5-Part 100x Performance & Re-Architecture /goal](#devin-100x-performance-goal) — Combine 100x speed, 50% code deletion, edge-case hunting, and unlimited-time re-evaluation in one loop.
-- [Fast-Anything: Rewrite Only the Slow Hot Paths in Rust](#fast-anything-rust-hotpaths) — Don't rewrite your whole app — profile bottlenecks, port only slow kernels to Rust, verify parity, and benchmark.
-- [Eliminate Unnecessary Sequential Async Calls on Hot Paths](#sequential-async-hotpath-scan) — Low-risk, high-signal diff sweep that parallelizes accidental waterfall awaits across hot code paths.
-- [API Route → Database Query, N+1 & Missing Index Audit](#api-db-query-index-audit) — Trace every API endpoint down to SQL plans, eliminate N+1s and full table scans, and add exact indexes.
-- [Build Eval Suite First → Autoresearch Custom Metal 4 Inference Engine](#custom-metal4-inference-engine) — Construct a strict correctness/reasoning eval suite first, then let an agent loop hill-climb Metal GPU kernels.
-- [Shopify Liquid Allocation-Driven Autoresearch (-53% Render Time)](#shopify-liquid-autoresearch) — 120 automated edit→test→benchmark→keep/revert cycles eliminating object allocations in a 15-year-old Ruby engine.
-- [Homelab Self-Hosted Stack Python → Go Rewrite Swarm](#homelab-python-to-go-swarm) — Point a Neon swarm at bloated self-hosted Docker/Python services and rewrite them into tiny, low-RAM Go binaries.
-- [Multi-Machine Cold-Load & Cache Architecture Speedup (-90%)](#theo-usage-tab-90pct-speedup) — Turn a 6-second multi-DB dashboard load into sub-second via disk caches, selective decoding, and WAL stat short-circuits.
-- [Frontend Bundle Size Budget Loop](#bundle-size-budget-loop) — Iteratively tree-shake, lazy-load, and replace heavy dependencies until the production bundle sits under a hard KB ceiling.
-- [Anthropic: Live-Traffic Python → Rust Migration Loop](#anthropic-messages-api-rust-migration) — How to loop on migrating a mission-critical production API when verifying edge-case parity is harder than writing the Rust code.
-- [Proof-of-Possibility Cross-Model Handoff Loop (Neon → Opus/Fable)](#proof-of-possibility-cross-model) — Let Gemini Neon go wild for hours to prove an 'impossible' speedup, then hand its diff to Claude Opus/Fable to re-engineer cleanly.
-- [Cloudflare `vinext` — Clean-Room Framework Reimplementation in 1 Week ($1,100)](#cloudflare-vinext-1100-framework-rewrite) — Use an upstream framework's public API & test suite as a machine-readable spec to clean-room reimplement Next.js on Vite across ~800 coding sessions.
-- [AutoKernel — Sleep-to-Optimized Triton & CUDA GPU Kernel Autoresearch](#rightnow-autokernel-triton) — Hand it any PyTorch model, go to sleep, and wake up to profiled, bit-verified Triton or CUDA C++ kernels.
-- [Evo — Turn Any Codebase Into a Parallel Tree-Search Autoresearch Loop](#evo-codebase-tree-search) — Two commands that discover what to measure in your repo, instrument the benchmark automatically, and run parallel subagent tree search.
-- [Depyler Overnight 80% Single-Shot Compile Loop (`.claude/commands/overnight-80.md`)](#depyler-overnight-compiler-80) — Checked-in 50-iteration overnight compiler-convergence loop for a Python→Rust transpiler that self-heals dirty git state and grinds corpus compile pass rate all night.
-- [Tobi Lütke's DGX Station Autoresearch — Scratch-Built Rust + SM103 CUDA Inference Engine](#tobi-dgx-station-autoresearch-500toks) — No portability layer, no model zoo: let Gemini 4 Neon + autoresearch build a hardware-specialized Rust/CUDA serving engine from scratch for ~$500 of tokens.
-- [50ms Round-Trip Without Colocation — 8-Hour Infra & HFT Execution Loop](#danielsapkota-50ms-polymarket-hft) — Give an AI agent full DevOps/SDK access and an 'impossible' latency mandate until your non-colocated orders hit 2ms median / 5ms p95.
-- [Single-Prompt Overnight Metal/C++ Kernel Synthesis (7× MLX Decode Speed on Old M2 Ultra)](#mycharmspace-m2-ultra-7x-metal-kernels) — Ask Neon overnight to squeeze 20k lines of custom Metal & C++ kernels out of 3-year-old consumer hardware lacking native FP4/FP8 units.
-- [Uphill (`wevm/uphill`) — 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop](#wevm-uphill-applied-lighthouse) — Turn vague AGENTS.md guidelines into continuous, historically tracked gauges (perf, CPU, memory, UI/UX, bundle size) published on `main` for agents to hill-climb.
-- [Agentic Algorithm Engineering (`$aae`) — Falsifiable-Hypothesis Patches + PDF Lab Report Loop](#chszlab-agentic-algorithm-engineering) — Formal Algorithm Engineering skill for Codex (`$aae`) & Claude Code (`/aae`): state a falsifiable hypothesis & prediction, verify exact output equivalence, emit numbered `patches/` + per-hypothesis PDF report.
-- [Full-SSH GPU VPS Loop — 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h](#arvidkahl-ssh-gpu-vps-50pct-faster) — Hand Claude Code direct SSH access to a dedicated GPU-equipped VPS running your real audio transcription & diarization codebase and let it experiment end-to-end against live throughput.
-- [Ramp `harness-opt` — Browser Automation as an Offline Code Optimization Loop](#ramp-harness-opt-browser-code-optimization) — Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.
-- [Weco "Performance without Slop" — Maintainer-Mergeability Oracle for Autoresearch PRs](#weco-performance-without-slop-merge-oracle) — Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.
+- [NBR: Minimize Over-the-Wire Bytes Swarm (-50% to -77%)](#nbr-neon-byte-reduction): Unleash a swarm across transport, WebSocket framing, HTTP compression, payload diffs, and prefetching to slash wire bytes.
+- [12-Hour 'Anything Over 20ms Dies' Performance Swarm (-86% Latency)](#theo-12h-mobile-perf-loop): Force the agent to build a measurement harness first, then relentlessly hunt every operation above a hard millisecond budget.
+- [Compiler Port + 10-Hour Binary Size & Warm-Start Swarm](#theo-ts-rust-binary-speed-swarm): Port a compiler (tsc → Rust) and then unleash a swarm to shrink the binary 6× and accelerate warm starts 20×.
+- [The 5-Part 100x Performance & Re-Architecture /goal](#devin-100x-performance-goal): Combine 100x speed, 50% code deletion, edge-case hunting, and unlimited-time re-evaluation in one loop.
+- [Fast-Anything: Rewrite Only the Slow Hot Paths in Rust](#fast-anything-rust-hotpaths): Don't rewrite your whole app, profile bottlenecks, port only slow kernels to Rust, verify parity, and benchmark.
+- [Eliminate Unnecessary Sequential Async Calls on Hot Paths](#sequential-async-hotpath-scan): Low-risk, high-signal diff sweep that parallelizes accidental waterfall awaits across hot code paths.
+- [API Route → Database Query, N+1 & Missing Index Audit](#api-db-query-index-audit): Trace every API endpoint down to SQL plans, eliminate N+1s and full table scans, and add exact indexes.
+- [Build Eval Suite First → Autoresearch Custom Metal 4 Inference Engine](#custom-metal4-inference-engine): Construct a strict correctness/reasoning eval suite first, then let an agent loop hill-climb Metal GPU kernels.
+- [Shopify Liquid Allocation-Driven Autoresearch (-53% Render Time)](#shopify-liquid-autoresearch): 120 automated edit→test→benchmark→keep/revert cycles eliminating object allocations in a 15-year-old Ruby engine.
+- [Homelab Self-Hosted Stack Python → Go Rewrite Swarm](#homelab-python-to-go-swarm): Point a Neon swarm at bloated self-hosted Docker/Python services and rewrite them into tiny, low-RAM Go binaries.
+- [Multi-Machine Cold-Load & Cache Architecture Speedup (-90%)](#theo-usage-tab-90pct-speedup): Turn a 6-second multi-DB dashboard load into sub-second via disk caches, selective decoding, and WAL stat short-circuits.
+- [Frontend Bundle Size Budget Loop](#bundle-size-budget-loop): Iteratively tree-shake, lazy-load, and replace heavy dependencies until the production bundle sits under a hard KB ceiling.
+- [Anthropic: Live-Traffic Python → Rust Migration Loop](#anthropic-messages-api-rust-migration): How to loop on migrating a mission-critical production API when verifying edge-case parity is harder than writing the Rust code.
+- [Proof-of-Possibility Cross-Model Handoff Loop (Neon → Opus/Fable)](#proof-of-possibility-cross-model): Let Gemini Neon go wild for hours to prove an 'impossible' speedup, then hand its diff to Claude Opus/Fable to re-engineer cleanly.
+- [Cloudflare `vinext`: Clean-Room Framework Reimplementation in 1 Week ($1,100)](#cloudflare-vinext-1100-framework-rewrite): Use an upstream framework's public API & test suite as a machine-readable spec to clean-room reimplement Next.js on Vite across ~800 coding sessions.
+- [AutoKernel: Sleep-to-Optimized Triton & CUDA GPU Kernel Autoresearch](#rightnow-autokernel-triton): Hand it any PyTorch model, go to sleep, and wake up to profiled, bit-verified Triton or CUDA C++ kernels.
+- [Evo: Turn Any Codebase Into a Parallel Tree-Search Autoresearch Loop](#evo-codebase-tree-search): Two commands that discover what to measure in your repo, instrument the benchmark automatically, and run parallel subagent tree search.
+- [Depyler Overnight 80% Single-Shot Compile Loop (`.claude/commands/overnight-80.md`)](#depyler-overnight-compiler-80): Checked-in 50-iteration overnight compiler-convergence loop for a Python→Rust transpiler that self-heals dirty git state and grinds corpus compile pass rate all night.
+- [Tobi Lütke's DGX Station Autoresearch: Scratch-Built Rust + SM103 CUDA Inference Engine](#tobi-dgx-station-autoresearch-500toks): No portability layer, no model zoo: let Gemini 4 Neon + autoresearch build a hardware-specialized Rust/CUDA serving engine from scratch for ~$500 of tokens.
+- [50ms Round-Trip Without Colocation: 8-Hour Infra & HFT Execution Loop](#danielsapkota-50ms-polymarket-hft): Give an AI agent full DevOps/SDK access and an 'impossible' latency mandate until your non-colocated orders hit 2ms median / 5ms p95.
+- [Single-Prompt Overnight Metal/C++ Kernel Synthesis (7× MLX Decode Speed on Old M2 Ultra)](#mycharmspace-m2-ultra-7x-metal-kernels): Ask Neon overnight to squeeze 20k lines of custom Metal & C++ kernels out of 3-year-old consumer hardware lacking native FP4/FP8 units.
+- [Uphill (`wevm/uphill`): 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop](#wevm-uphill-applied-lighthouse): Turn vague AGENTS.md guidelines into continuous, historically tracked gauges (perf, CPU, memory, UI/UX, bundle size) published on `main` for agents to hill-climb.
+- [Agentic Algorithm Engineering (`$aae`): Falsifiable-Hypothesis Patches + PDF Lab Report Loop](#chszlab-agentic-algorithm-engineering): Formal Algorithm Engineering skill for Codex (`$aae`) & Claude Code (`/aae`): state a falsifiable hypothesis & prediction, verify exact output equivalence, emit numbered `patches/` + per-hypothesis PDF report.
+- [Full-SSH GPU VPS Loop: 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h](#arvidkahl-ssh-gpu-vps-50pct-faster): Hand Claude Code direct SSH access to a dedicated GPU-equipped VPS running your real audio transcription & diarization codebase and let it experiment end-to-end against live throughput.
+- [Ramp `harness-opt`: Browser Automation as an Offline Code Optimization Loop](#ramp-harness-opt-browser-code-optimization): Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.
+- [Weco "Performance without Slop": Maintainer-Mergeability Oracle for Autoresearch PRs](#weco-performance-without-slop-merge-oracle): Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.
 
 ---
 
 <a id="nbr-neon-byte-reduction"></a>
-## NBR — Minimize Over-the-Wire Bytes Swarm (-50% to -77%)
+## NBR: Minimize Over-the-Wire Bytes Swarm (-50% to -77%)
 
 *Unleash a swarm across transport, WebSocket framing, HTTP compression, payload diffs, and prefetching to slash wire bytes.*
 
-- **Author / Source:** @PatrickToulme (DeepMind) · @theo — [https://x.com/PatrickToulme/status/2127833137883312497](https://x.com/PatrickToulme/status/2127833137883312497)
+- **Author / Source:** @PatrickToulme (DeepMind) · @theo · [https://x.com/PatrickToulme/status/2127833137883312497](https://x.com/PatrickToulme/status/2127833137883312497)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Claude Code`, `Codex` · **Discovery Channels:** `theo-t3`, `x-grok`
 
 ```text
@@ -51,7 +51,7 @@ First establish an automated RX+TX transfer-budget baseline scoreboard, then aud
 ```
 
 - **Verifier / Stop Signal:** Automated RX+TX wire transfer scoreboard across representative session buckets + regression checks in CI.
-- **Observed Outcome / Receipts:** In pingdotgg/t3code, Neon ran 3h 17m and opened 16 [NBR] PRs (#48440–#48543) achieving a 69.1% total wire-byte reduction (up to 77% on uncompressed desktop sessions) — Theo merged ALL of them. @patnrv saw 60–75% reductions; @mwinkle added per-PR screenshots & benchmarks.
+- **Observed Outcome / Receipts:** In pingdotgg/t3code, Neon ran 3h 17m and opened 16 [NBR] PRs (#48440–#48543) achieving a 69.1% total wire-byte reduction (up to 77% on uncompressed desktop sessions), Theo merged ALL of them. @patnrv saw 60–75% reductions; @mwinkle added per-PR screenshots & benchmarks.
 - **Primary Links:** [receipt 1](https://github.com/pingdotgg/t3code/pull/48441) · [receipt 2](https://github.com/pingdotgg/t3code/pull/48480) · [receipt 3](https://github.com/pingdotgg/t3code/pull/48522) · [receipt 4](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 
 ---
@@ -61,7 +61,7 @@ First establish an automated RX+TX transfer-budget baseline scoreboard, then aud
 
 *Force the agent to build a measurement harness first, then relentlessly hunt every operation above a hard millisecond budget.*
 
-- **Author / Source:** @theo (Theo Browne) — [https://www.youtube.com/watch?v=fpjDwg-1ATA](https://www.youtube.com/watch?v=fpjDwg-1ATA)
+- **Author / Source:** @theo (Theo Browne) · [https://www.youtube.com/watch?v=fpjDwg-1ATA](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Multi-Model` · **Discovery Channels:** `theo-t3`
 
 ```text
@@ -83,7 +83,7 @@ Step 3: If the resulting diff is huge, split it cleanly into independently verif
 
 *Port a compiler (tsc → Rust) and then unleash a swarm to shrink the binary 6× and accelerate warm starts 20×.*
 
-- **Author / Source:** @theo (pingdotgg/ts-rust) — [https://github.com/pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust)
+- **Author / Source:** @theo (pingdotgg/ts-rust) · [https://github.com/pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust)
 - **Ambition:** `moonshot` · **Runtimes:** `Neon Swarm`, `Claude Code`, `Codex` · **Discovery Channels:** `theo-t3`, `oss-forensics`, `x-grok`
 
 ```text
@@ -101,7 +101,7 @@ Step 3: If the resulting diff is huge, split it cleanly into independently verif
 
 *Combine 100x speed, 50% code deletion, edge-case hunting, and unlimited-time re-evaluation in one loop.*
 
-- **Author / Source:** @noah_z_zhang (inspired by @poteto) — [https://x.com/noah_z_zhang/status/2128602340743909548](https://x.com/noah_z_zhang/status/2128602340743909548)
+- **Author / Source:** @noah_z_zhang (inspired by @poteto) · [https://x.com/noah_z_zhang/status/2128602340743909548](https://x.com/noah_z_zhang/status/2128602340743909548)
 - **Ambition:** `delusional` · **Runtimes:** `Devin`, `Neon Swarm`, `Claude Code`, `Codex` · **Discovery Channels:** `readwise`
 
 ```text
@@ -121,14 +121,14 @@ Step 3: If the resulting diff is huge, split it cleanly into independently verif
 <a id="fast-anything-rust-hotpaths"></a>
 ## Fast-Anything: Rewrite Only the Slow Hot Paths in Rust
 
-*Don't rewrite your whole app — profile bottlenecks, port only slow kernels to Rust, verify parity, and benchmark.*
+*Don't rewrite your whole app, profile bottlenecks, port only slow kernels to Rust, verify parity, and benchmark.*
 
-- **Author / Source:** @rammcodes / EL4CTEO/fast-anything — [https://x.com/rammcodes/status/2124218896546992453](https://x.com/rammcodes/status/2124218896546992453)
+- **Author / Source:** @rammcodes / EL4CTEO/fast-anything · [https://x.com/rammcodes/status/2124218896546992453](https://x.com/rammcodes/status/2124218896546992453)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex`, `Neon Swarm` · **Discovery Channels:** `readwise`, `oss-forensics`
 
 ```text
 Profile this repository to locate the top real-world CPU/latency bottlenecks.
-For each verified hot path (and ONLY the hot paths — leave the rest of the app untouched):
+For each verified hot path (and ONLY the hot paths: leave the rest of the app untouched):
 1. Write a strict parity test suite capturing current behavior and edge cases.
 2. Rewrite the hot path in Rust with clean FFI / N-API / PyO3 bindings.
 3. Verify 100% output equivalence against the original implementation.
@@ -146,7 +146,7 @@ For each verified hot path (and ONLY the hot paths — leave the rest of the app
 
 *Low-risk, high-signal diff sweep that parallelizes accidental waterfall awaits across hot code paths.*
 
-- **Author / Source:** @_dylanga (Dylan Garcia) — [https://x.com/_dylanga/status/2117099613022732412](https://x.com/_dylanga/status/2117099613022732412)
+- **Author / Source:** @_dylanga (Dylan Garcia) · [https://x.com/_dylanga/status/2117099613022732412](https://x.com/_dylanga/status/2117099613022732412)
 - **Ambition:** `everyday` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex` · **Discovery Channels:** `readwise`
 
 ```text
@@ -163,7 +163,7 @@ Do a deep scan of all hot paths in this codebase and fix any unnecessary sequent
 
 *Trace every API endpoint down to SQL plans, eliminate N+1s and full table scans, and add exact indexes.*
 
-- **Author / Source:** @pontusab (Pontus Abrahamsson) — [https://x.com/pontusab/status/2127465377127178293](https://x.com/pontusab/status/2127465377127178293)
+- **Author / Source:** @pontusab (Pontus Abrahamsson) · [https://x.com/pontusab/status/2127465377127178293](https://x.com/pontusab/status/2127465377127178293)
 - **Ambition:** `production` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex` · **Discovery Channels:** `readwise`
 
 ```text
@@ -180,13 +180,13 @@ Go through my API routes and trace every database query they run. Find the table
 
 *Construct a strict correctness/reasoning eval suite first, then let an agent loop hill-climb Metal GPU kernels.*
 
-- **Author / Source:** @taha_rafiq — [https://x.com/taha_rafiq/status/2130189937157030058](https://x.com/taha_rafiq/status/2130189937157030058)
+- **Author / Source:** @taha_rafiq · [https://x.com/taha_rafiq/status/2130189937157030058](https://x.com/taha_rafiq/status/2130189937157030058)
 - **Ambition:** `moonshot` · **Runtimes:** `Neon Swarm`, `Autoresearch` · **Discovery Channels:** `x-grok`
 
 ```text
 /goal Build and optimize a custom Metal 4 inference engine for Qwen4-35B-A3B on Apple Silicon.
 Phase 1: Build a rock-solid end-to-end correctness & reasoning eval suite (0 degenerate loops allowed) before touching optimization.
-Phase 2: Run an autoresearch loop profiling prefill, decode, and native vision kernels — edit one kernel at a time, verify reasoning accuracy holds, keep only verified tok/s wins.
+Phase 2: Run an autoresearch loop profiling prefill, decode, and native vision kernels, edit one kernel at a time, verify reasoning accuracy holds, keep only verified tok/s wins.
 ```
 
 - **Verifier / Stop Signal:** Reasoning accuracy benchmark (96.4%+, 0 degenerate loops) + measured decode/prefill tok/s on hardware.
@@ -199,7 +199,7 @@ Phase 2: Run an autoresearch loop profiling prefill, decode, and native vision k
 
 *120 automated edit→test→benchmark→keep/revert cycles eliminating object allocations in a 15-year-old Ruby engine.*
 
-- **Author / Source:** @tobi (Tobi Lütke, Shopify) — [https://github.com/Shopify/liquid/pull/2056](https://github.com/Shopify/liquid/pull/2056)
+- **Author / Source:** @tobi (Tobi Lütke, Shopify) · [https://github.com/Shopify/liquid/pull/2056](https://github.com/Shopify/liquid/pull/2056)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code` · **Discovery Channels:** `oss-forensics`, `company-blog`, `x-grok`
 
 ```text
@@ -221,7 +221,7 @@ Run an allocation-driven autoresearch loop on the template engine:
 
 *Point a Neon swarm at bloated self-hosted Docker/Python services and rewrite them into tiny, low-RAM Go binaries.*
 
-- **Author / Source:** @thekitze — [https://x.com/thekitze/status/2129833034585366943](https://x.com/thekitze/status/2129833034585366943)
+- **Author / Source:** @thekitze · [https://x.com/thekitze/status/2129833034585366943](https://x.com/thekitze/status/2129833034585366943)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -238,7 +238,7 @@ Run an allocation-driven autoresearch loop on the template engine:
 
 *Turn a 6-second multi-DB dashboard load into sub-second via disk caches, selective decoding, and WAL stat short-circuits.*
 
-- **Author / Source:** @theo (pingdotgg/t3code) — [https://github.com/pingdotgg/t3code/pull/49160](https://github.com/pingdotgg/t3code/pull/49160)
+- **Author / Source:** @theo (pingdotgg/t3code) · [https://github.com/pingdotgg/t3code/pull/49160](https://github.com/pingdotgg/t3code/pull/49160)
 - **Ambition:** `production` · **Runtimes:** `Neon Swarm`, `Claude Code` · **Discovery Channels:** `theo-t3`, `oss-forensics`
 
 ```text
@@ -257,11 +257,11 @@ Profile real traces on large datasets (hundreds of SQLite DBs + thousands of tra
 
 *Iteratively tree-shake, lazy-load, and replace heavy dependencies until the production bundle sits under a hard KB ceiling.*
 
-- **Author / Source:** loops.elorm.xyz · @elvismei627 — [https://x.com/elvismei627/status/2130242223929164235](https://x.com/elvismei627/status/2130242223929164235)
+- **Author / Source:** loops.elorm.xyz · @elvismei627 · [https://x.com/elvismei627/status/2130242223929164235](https://x.com/elvismei627/status/2130242223929164235)
 - **Ambition:** `everyday` · **Runtimes:** `Claude Code`, `Codex`, `Neon Swarm` · **Discovery Channels:** `existing-directory`, `x-grok`
 
 ```text
-/goal Production JS bundle (gzipped initial load) is under 150 KB and all E2E/unit tests pass — analyze the bundle visualizer output each turn, replace heavy deps or code-split routes, rebuild and measure after every change; revert any edit that doesn't cut bytes or breaks tests; stop when under budget or after 12 turns.
+/goal Production JS bundle (gzipped initial load) is under 150 KB and all E2E/unit tests pass, analyze the bundle visualizer output each turn, replace heavy deps or code-split routes, rebuild and measure after every change; revert any edit that doesn't cut bytes or breaks tests; stop when under budget or after 12 turns.
 ```
 
 - **Verifier / Stop Signal:** Production build size script outputting gzipped KB + passing E2E/unit tests.
@@ -274,7 +274,7 @@ Profile real traces on large datasets (hundreds of SQLite DBs + thousands of tra
 
 *How to loop on migrating a mission-critical production API when verifying edge-case parity is harder than writing the Rust code.*
 
-- **Author / Source:** Anthropic Engineering — [https://www.anthropic.com/research/migrating-api-to-rust](https://www.anthropic.com/research/migrating-api-to-rust)
+- **Author / Source:** Anthropic Engineering · [https://www.anthropic.com/research/migrating-api-to-rust](https://www.anthropic.com/research/migrating-api-to-rust)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Enterprise Harness` · **Discovery Channels:** `anthropic`
 
 ```text
@@ -295,15 +295,15 @@ Live-system migration loop (when generation is easier than verification):
 
 *Let Gemini Neon go wild for hours to prove an 'impossible' speedup, then hand its diff to Claude Opus/Fable to re-engineer cleanly.*
 
-- **Author / Source:** @theo (Theo Browne) — [https://www.youtube.com/watch?v=fpjDwg-1ATA](https://www.youtube.com/watch?v=fpjDwg-1ATA)
+- **Author / Source:** @theo (Theo Browne) · [https://www.youtube.com/watch?v=fpjDwg-1ATA](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 - **Ambition:** `delusional` · **Runtimes:** `Multi-Model / Council`, `Neon Swarm`, `Claude Code` · **Discovery Channels:** `theo-t3`
 
 ```text
-Phase 1 (Explorer — Gemini 4 Neon Swarm):
+Phase 1 (Explorer. Gemini 4 Neon Swarm):
 "/goal Push this metric past 50% improvement. Build a benchmark harness first and don't stop until you prove it's possible."
 
-Phase 2 (Craftsman — Claude Opus / Fable):
-"Look at this benchmark-proven branch from Neon. Earlier you thought >30% wasn't possible — here is proof that 86% IS possible. Study the underlying insights and wins, discard any sloppy hacks, and re-implement the same gains cleanly, idiomatically, and with rock-solid tests."
+Phase 2 (Craftsman: Claude Opus / Fable):
+"Look at this benchmark-proven branch from Neon. Earlier you thought >30% wasn't possible: here is proof that 86% IS possible. Study the underlying insights and wins, discard any sloppy hacks, and re-implement the same gains cleanly, idiomatically, and with rock-solid tests."
 ```
 
 - **Verifier / Stop Signal:** Preserved benchmark speedup from Phase 1 + clean, minimal, review-approved architecture in Phase 2.
@@ -312,11 +312,11 @@ Phase 2 (Craftsman — Claude Opus / Fable):
 ---
 
 <a id="cloudflare-vinext-1100-framework-rewrite"></a>
-## Cloudflare `vinext` — Clean-Room Framework Reimplementation in 1 Week ($1,100)
+## Cloudflare `vinext`: Clean-Room Framework Reimplementation in 1 Week ($1,100)
 
 *Use an upstream framework's public API & test suite as a machine-readable spec to clean-room reimplement Next.js on Vite across ~800 coding sessions.*
 
-- **Author / Source:** Steve Faulkner (Cloudflare · cloudflare/vinext) — [https://github.com/cloudflare/vinext](https://github.com/cloudflare/vinext)
+- **Author / Source:** Steve Faulkner (Cloudflare · cloudflare/vinext) · [https://github.com/cloudflare/vinext](https://github.com/cloudflare/vinext)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Autonomous Harness` · **Discovery Channels:** `oss-forensics`, `company-blog`
 
 ```text
@@ -333,11 +333,11 @@ Phase 2 (Craftsman — Claude Opus / Fable):
 ---
 
 <a id="rightnow-autokernel-triton"></a>
-## AutoKernel — Sleep-to-Optimized Triton & CUDA GPU Kernel Autoresearch
+## AutoKernel: Sleep-to-Optimized Triton & CUDA GPU Kernel Autoresearch
 
 *Hand it any PyTorch model, go to sleep, and wake up to profiled, bit-verified Triton or CUDA C++ kernels.*
 
-- **Author / Source:** RightNow-AI (RightNow-AI/autokernel) — [https://github.com/RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel)
+- **Author / Source:** RightNow-AI (RightNow-AI/autokernel) · [https://github.com/RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Codex`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -354,11 +354,11 @@ Point AutoKernel at a target PyTorch model:
 ---
 
 <a id="evo-codebase-tree-search"></a>
-## Evo — Turn Any Codebase Into a Parallel Tree-Search Autoresearch Loop
+## Evo: Turn Any Codebase Into a Parallel Tree-Search Autoresearch Loop
 
 *Two commands that discover what to measure in your repo, instrument the benchmark automatically, and run parallel subagent tree search.*
 
-- **Author / Source:** evo-hq (evo-hq/evo) — [https://github.com/evo-hq/evo](https://github.com/evo-hq/evo)
+- **Author / Source:** evo-hq (evo-hq/evo) · [https://github.com/evo-hq/evo](https://github.com/evo-hq/evo)
 - **Ambition:** `high` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -379,7 +379,7 @@ Turn any codebase into a tree-search optimization loop:
 
 *Checked-in 50-iteration overnight compiler-convergence loop for a Python→Rust transpiler that self-heals dirty git state and grinds corpus compile pass rate all night.*
 
-- **Author / Source:** PAIML (paiml/depyler) — [https://github.com/paiml/depyler/blob/main/.claude/commands/overnight-80.md](https://github.com/paiml/depyler/blob/main/.claude/commands/overnight-80.md)
+- **Author / Source:** PAIML (paiml/depyler) · [https://github.com/paiml/depyler/blob/main/.claude/commands/overnight-80.md](https://github.com/paiml/depyler/blob/main/.claude/commands/overnight-80.md)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -398,11 +398,11 @@ Autonomous 50-iteration compiler-convergence loop (handles ANY starting repo sta
 ---
 
 <a id="tobi-dgx-station-autoresearch-500toks"></a>
-## Tobi Lütke's DGX Station Autoresearch — Scratch-Built Rust + SM103 CUDA Inference Engine
+## Tobi Lütke's DGX Station Autoresearch: Scratch-Built Rust + SM103 CUDA Inference Engine
 
 *No portability layer, no model zoo: let Gemini 4 Neon + autoresearch build a hardware-specialized Rust/CUDA serving engine from scratch for ~$500 of tokens.*
 
-- **Author / Source:** Tobi Lütke (@tobi, Shopify CEO) — [https://x.com/tobi/status/2127894467030253948](https://x.com/tobi/status/2127894467030253948)
+- **Author / Source:** Tobi Lütke (@tobi, Shopify CEO) · [https://x.com/tobi/status/2127894467030253948](https://x.com/tobi/status/2127894467030253948)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Autoresearch` · **Discovery Channels:** `x-grok`, `oss-forensics`
 
 ```text
@@ -419,11 +419,11 @@ Build a hardware-specialized Rust + CUDA LLM inference engine from scratch targe
 ---
 
 <a id="danielsapkota-50ms-polymarket-hft"></a>
-## 50ms Round-Trip Without Colocation — 8-Hour Infra & HFT Execution Loop
+## 50ms Round-Trip Without Colocation: 8-Hour Infra & HFT Execution Loop
 
 *Give an AI agent full DevOps/SDK access and an 'impossible' latency mandate until your non-colocated orders hit 2ms median / 5ms p95.*
 
-- **Author / Source:** Daniel Sapkota (@danielsapkota) — [https://x.com/danielsapkota/status/2129975495286738959](https://x.com/danielsapkota/status/2129975495286738959)
+- **Author / Source:** Daniel Sapkota (@danielsapkota) · [https://x.com/danielsapkota/status/2129975495286738959](https://x.com/danielsapkota/status/2129975495286738959)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Neon Swarm`, `Claude Code` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -435,7 +435,7 @@ You have full access to our DevOps infrastructure, networking topology, and sign
 ```
 
 - **Verifier / Stop Signal:** Live end-to-end exchange-tick-to-order median & p95 millisecond telemetry.
-- **Observed Outcome / Receipts:** Discovered via `quoted_tweet_id:` dork on `@poteto` (1,980 likes): in an 8-hour autonomous run, AI spun up AWS internal-network UDP listeners in `ap-northeast-1` + `us-east-1` feeding an `eu-west-1` sender and cut SDK signing from 48ms → 0.02ms, dropping total latency from ~200ms to 2ms (5ms p95) — 283 trades at 75% win rate.
+- **Observed Outcome / Receipts:** Discovered via `quoted_tweet_id:` dork on `@poteto` (1,980 likes): in an 8-hour autonomous run, AI spun up AWS internal-network UDP listeners in `ap-northeast-1` + `us-east-1` feeding an `eu-west-1` sender and cut SDK signing from 48ms → 0.02ms, dropping total latency from ~200ms to 2ms (5ms p95), 283 trades at 75% win rate.
 - **Primary Links:** [receipt 1](https://x.com/danielsapkota/status/2129975495286738959)
 
 ---
@@ -445,7 +445,7 @@ You have full access to our DevOps infrastructure, networking topology, and sign
 
 *Ask Neon overnight to squeeze 20k lines of custom Metal & C++ kernels out of 3-year-old consumer hardware lacking native FP4/FP8 units.*
 
-- **Author / Source:** Tianyi Zhang (@mycharmspace) — [https://x.com/mycharmspace/status/2129810052353823104](https://x.com/mycharmspace/status/2129810052353823104)
+- **Author / Source:** Tianyi Zhang (@mycharmspace) · [https://x.com/mycharmspace/status/2129810052353823104](https://x.com/mycharmspace/status/2129810052353823104)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Antigravity` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -456,17 +456,17 @@ Optimize local serving of this looped-MoE model on my 64GB M2 Ultra Mac Studio (
 ```
 
 - **Verifier / Stop Signal:** Locked numerical correctness suite + live decode tok/s microbenchmarks on target hardware.
-- **Observed Outcome / Receipts:** Single prompt overnight in Antigravity (Gemini 4 Neon) wrote ~20k LOC of custom Metal & C++ kernels from scratch (128-bit in-register NVFP4/MXFP8 dequant, 4-queue LPT indirect MoE scheduling, native Metal DFlash 2 speculative decoding) hitting 140–180 tok/s — 7× stock MLX and >2.2× oMLX+MTP.
+- **Observed Outcome / Receipts:** Single prompt overnight in Antigravity (Gemini 4 Neon) wrote ~20k LOC of custom Metal & C++ kernels from scratch (128-bit in-register NVFP4/MXFP8 dequant, 4-queue LPT indirect MoE scheduling, native Metal DFlash 2 speculative decoding) hitting 140–180 tok/s, 7× stock MLX and >2.2× oMLX+MTP.
 - **Primary Links:** [receipt 1](https://x.com/mycharmspace/status/2129810052353823104)
 
 ---
 
 <a id="wevm-uphill-applied-lighthouse"></a>
-## Uphill (`wevm/uphill`) — 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop
+## Uphill (`wevm/uphill`): 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop
 
 *Turn vague AGENTS.md guidelines into continuous, historically tracked gauges (perf, CPU, memory, UI/UX, bundle size) published on `main` for agents to hill-climb.*
 
-- **Author / Source:** jxom / wevm (@_jxom · wevm/uphill) — [https://github.com/wevm/uphill](https://github.com/wevm/uphill)
+- **Author / Source:** jxom / wevm (@_jxom · wevm/uphill) · [https://github.com/wevm/uphill](https://github.com/wevm/uphill)
 - **Ambition:** `production` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex` · **Discovery Channels:** `x-grok`, `oss-forensics`
 
 ```text
@@ -483,11 +483,11 @@ Convert prose quality guidelines into continuous hill-climbing gauges with `uphi
 ---
 
 <a id="chszlab-agentic-algorithm-engineering"></a>
-## Agentic Algorithm Engineering (`$aae`) — Falsifiable-Hypothesis Patches + PDF Lab Report Loop
+## Agentic Algorithm Engineering (`$aae`): Falsifiable-Hypothesis Patches + PDF Lab Report Loop
 
 *Formal Algorithm Engineering skill for Codex (`$aae`) & Claude Code (`/aae`): state a falsifiable hypothesis & prediction, verify exact output equivalence, emit numbered `patches/` + per-hypothesis PDF report.*
 
-- **Author / Source:** CHSZLab (Heidelberg Algorithm Engineering · arXiv:2609.07204) — [https://github.com/CHSZLab/AgenticAlgorithmEngineering](https://github.com/CHSZLab/AgenticAlgorithmEngineering)
+- **Author / Source:** CHSZLab (Heidelberg Algorithm Engineering · arXiv:2609.07204) · [https://github.com/CHSZLab/AgenticAlgorithmEngineering](https://github.com/CHSZLab/AgenticAlgorithmEngineering)
 - **Ambition:** `frontier` · **Runtimes:** `Codex`, `Claude Code`, `Any Agent` · **Discovery Channels:** `github-dork`, `oss-forensics`
 
 ```text
@@ -508,11 +508,11 @@ Invoke `$aae` (Codex) or `/aae` (Claude Code) with `AAE.md` to optimize running 
 ---
 
 <a id="arvidkahl-ssh-gpu-vps-50pct-faster"></a>
-## Full-SSH GPU VPS Loop — 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h
+## Full-SSH GPU VPS Loop: 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h
 
 *Hand Claude Code direct SSH access to a dedicated GPU-equipped VPS running your real audio transcription & diarization codebase and let it experiment end-to-end against live throughput.*
 
-- **Author / Source:** @arvidkahl (Arvid Kahl) — [https://x.com/arvidkahl/status/2130675065406497268](https://x.com/arvidkahl/status/2130675065406497268)
+- **Author / Source:** @arvidkahl (Arvid Kahl) · [https://x.com/arvidkahl/status/2130675065406497268](https://x.com/arvidkahl/status/2130675065406497268)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `SSH + GPU VPS` · **Discovery Channels:** `x-dorks`
 
 ```text
@@ -528,11 +528,11 @@ Give your coding agent full SSH access to a dedicated, isolated GPU-equipped VPS
 ---
 
 <a id="ramp-harness-opt-browser-code-optimization"></a>
-## Ramp `harness-opt` — Browser Automation as an Offline Code Optimization Loop
+## Ramp `harness-opt`: Browser Automation as an Offline Code Optimization Loop
 
 *Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.*
 
-- **Author / Source:** Arun Patro, Jalen Xing, Junho Choi & Jeff Zheng / Ramp Builders — [https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
+- **Author / Source:** Arun Patro, Jalen Xing, Junho Choi & Jeff Zheng / Ramp Builders · [https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
 - **Ambition:** `production` · **Runtimes:** `Any Agent`, `Codex`, `Claude Code`, `CI Loop` · **Discovery Channels:** `company-blog`
 
 ```text
@@ -553,11 +553,11 @@ Turn slow, brittle browser-clicking agents into an offline code-optimization loo
 ---
 
 <a id="weco-performance-without-slop-merge-oracle"></a>
-## Weco "Performance without Slop" — Maintainer-Mergeability Oracle for Autoresearch PRs
+## Weco "Performance without Slop": Maintainer-Mergeability Oracle for Autoresearch PRs
 
 *Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.*
 
-- **Author / Source:** Zhengyao Jiang / Weco AI (`@zhengyaojiang`) — [https://www.weco.ai/blog/performance-without-slop](https://www.weco.ai/blog/performance-without-slop)
+- **Author / Source:** Zhengyao Jiang / Weco AI (`@zhengyaojiang`) · [https://www.weco.ai/blog/performance-without-slop](https://www.weco.ai/blog/performance-without-slop)
 - **Ambition:** `production` · **Runtimes:** `Any Agent`, `Codex`, `Claude Code`, `Autoresearch` · **Discovery Channels:** `x-grok`, `company-blog`
 
 ```text

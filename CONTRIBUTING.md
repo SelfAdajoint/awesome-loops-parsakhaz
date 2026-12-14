@@ -1,14 +1,14 @@
 # Contributing to `awesome-loops`
 
-We welcome pull requests adding genuinely high-leverage, battle-tested AI loops — especially **ambitious, kick-off-and-walk-away `/goal` swarms, delusional mega-prompts, autoresearch loops, and real production/OSS receipts**.
+We welcome pull requests adding genuinely high-leverage, battle-tested AI loops, especially **ambitious, kick-off-and-walk-away `/goal` swarms, delusional mega-prompts, autoresearch loops, and real production/OSS receipts**.
 
 ## What Belongs Here
 
 Every loop entry in [`catalog.json`](catalog.json) should have:
 
 1. **A runnable, copy-paste prompt or contract** (exact wording where public, not vague summaries).
-2. **A concrete verifier or stop signal** — how the agent (or an external harness/judge) proves completion without vibes.
-3. **A primary source URL & real outcome/receipt** — a GitHub PR, X thread, engineering blog post, or measured benchmark result.
+2. **A concrete verifier or stop signal**: how the agent (or an external harness/judge) proves completion without vibes.
+3. **A primary source URL & real outcome/receipt**: a GitHub PR, X thread, engineering blog post, or measured benchmark result.
 
 Skip generic one-liners like `"fix lint"` unless they demonstrate a distinctive verification, multi-agent, or swarm mechanism.
 

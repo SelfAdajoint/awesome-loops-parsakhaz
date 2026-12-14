@@ -6,36 +6,36 @@
 
 ## Quick Index
 
-- [18-Hour Multi-Model UI 'Council' Hill-Climb Loop](#theo-ui-council-hillclimb) — Stop trusting one model's taste — run Claude + Codex + Gemini/Muse in a visual review-compare-iterate loop until every council member scores >=9/10.
-- [Overnight 3D / Three.js Visual Review-Compare-Return Loop](#threejs-overnight-visual-critique) — Leave a Neon swarm running 4 hours overnight taking screenshots of a 3D shader/scene, critiquing, and refining until ethereal.
-- [Brian Lovin's 'Cockroaches in the Walls' Machine & Agent Hygiene Audit](#brian-lovin-machine-hygiene-audit) — Clean stale worktrees/agent sessions, hunt suspicious background processes, and audit skills/MCPs for exposed credentials or rot.
-- [12 Autonomous AI SEO & Content Refresh Loops (seo-skills)](#illyism-autonomous-seo-growth-loops) — Connect your coding agent to Search Console & your repo for daily technical SEO, striking-distance blog refreshes, and CTR title optimization.
-- [Hourly Stackable Deal & Cashback Radar Loop](#hourly-deal-radar-stackable-discounts) — Mine 6 months of purchase emails for favorite brands, then monitor hourly across Rakuten, card offers, and promo codes.
-- [Physical Hardware Firmware Flash /goal Loop (J-Link)](#hardware-jlink-firmware-goal) — Write embedded firmware, flash it to a real board via J-Link, read hardware telemetry, and loop until the physical LED pattern matches.
-- [Anthropic × Diode Computers: Prompt-to-Manufactured Hardware Loop](#anthropic-diode-electronics-pcb) — Go from a short brief to schematics, PCB layout, BOM, firmware, and 3D enclosure that manufactures without manual schematic fixes.
-- [Self-Improving Quantitative / Alpha & Growth A/B Autoresearch](#atlas-trading-sharpe-autoresearch) — Apply Karpathy's keep-or-revert loop to rolling Sharpe ratio (trading) or landing-page conversion analytics.
-- [Proof-Grade Research-to-Public-Artifact & Competitor Delta Loops](#research-to-public-artifact-loop) — Turn bounded web/market research into claim-checked, source-mapped public artifacts with an explicit no-auto-post approval gate.
-- [Agent Cost Budget Watch & Mesh Health Loop](#cost-budget-and-mesh-health-loop) — Monitor runaway token spend, provider outages, and stuck agent fleets — turning quota chaos into crisp human decisions.
-- [Overnight Prompt/Skill Self-Optimization & Hallucination-Cut Loop](#self-improving-client-delivery-loop) — Replay failed delivery traces overnight to evolve skills, cut hallucinations, and shrink token spend.
-- [Loop-Me: Relentless Interview to Turn Recurring Life/Work Patterns Into Specs](#matt-pocock-loop-me-life-workflows) — Use a 'loop lens' to grill yourself on repeatable daily/weekly activities and compile them into concrete delegable `workflows/*.md` specs.
-- [24×/Day Cold-Email & Ad-Creative Autoresearch Loop](#nick-saraev-cold-email-ad-autoresearch) — Adapt Karpathy's keep-or-revert loop (`orchestrator.py`) to live outbound & ad APIs so an agent tests new copy/campaigns hourly and hill-climbs reply & conversion rates.
-- [Token-Billionaire Operational Loops: PII Log Sweep, Runbooks → Code & Vibes Triage](#openai-beyond-code-ops-loops) — Once coding is delegated, point autonomous loops at the 'squishy' half of engineering: hunting PII leaks in prod logs, triaging pages, and turning ops runbooks into permanent code fixes.
-- [The '$100 Budget → Real Revenue' Autonomous Business Loop](#openclaw-100-dollar-autonomous-business) — Give an autonomous agent $100, market research tools, and a hard validation gate ($10 paid pre-orders before building) to stand up a profitable business.
-- [OpenROAD Autoresearch — Physical RTL-to-GDSII ASIC PPA Loop (Ibex RISC-V)](#openroad-autoresearch-ibex-asic) — Karpathy-style physical chip design loop optimizing SkyWater 130nm ASIC Power-Performance-Area with a scout-promote Global Routing filter.
-- [Nunchi Auto-ResearchTrading — 103-Experiment Autonomous Quant Backtest Loop](#nunchi-hyperliquid-autoresearch) — Apply Karpathy's single-file autoresearch loop to Hyperliquid perpetual futures strategies with locked historical data and zero human intervention.
-- [Microduck Sim2Real Robotics RL Loop (`mjlab` MuJoCo Warp → Real Bipedal Hardware)](#pollen-microduck-sim2real-rl-loop) — Train bipedal robot policies at 50 Hz in GPU-accelerated MuJoCo Warp with actuator physics & domain randomization, export ONNX, and deploy straight to physical hardware.
-- [Marketing Copy & Claude Skill Autoresearch — 56% → 92% Pass Rate Overnight](#ole-lehmann-marketing-skill-autoresearch) — Apply Karpathy's keep-or-revert loop outside code to landing-page copy, ad campaigns, and non-engineering Claude skills using binary rubric evals.
-- [PostHog Built-In `products/autoresearch` — Holdout-AUC Predictive Modeling Inside SaaS Analytics](#posthog-builtin-autoresearch-product) — Karpathy's keep-or-revert loop shipped natively inside PostHog (41.5k★): user picks target event, population, and horizon; sandboxed agent iterates feature sets + model specs against holdout AUC and scores live users.
-- [Dual-Claude Slack Room Agency Loop ($13K/mo X Ghostwriting via Switch)](#sairahul1-slack-dual-claude-agency-loop) — Run 13 paying founder clients at $1K/mo each inside isolated Slack channels using open-source `switch`: Claude Code #1 hunts viral signals & drafts, Claude Code #2 critiques, and the founder approves live.
+- [18-Hour Multi-Model UI 'Council' Hill-Climb Loop](#theo-ui-council-hillclimb): Stop trusting one model's taste, run Claude + Codex + Gemini/Muse in a visual review-compare-iterate loop until every council member scores >=9/10.
+- [Overnight 3D / Three.js Visual Review-Compare-Return Loop](#threejs-overnight-visual-critique): Leave a Neon swarm running 4 hours overnight taking screenshots of a 3D shader/scene, critiquing, and refining until ethereal.
+- [Brian Lovin's 'Cockroaches in the Walls' Machine & Agent Hygiene Audit](#brian-lovin-machine-hygiene-audit): Clean stale worktrees/agent sessions, hunt suspicious background processes, and audit skills/MCPs for exposed credentials or rot.
+- [12 Autonomous AI SEO & Content Refresh Loops (seo-skills)](#illyism-autonomous-seo-growth-loops): Connect your coding agent to Search Console & your repo for daily technical SEO, striking-distance blog refreshes, and CTR title optimization.
+- [Hourly Stackable Deal & Cashback Radar Loop](#hourly-deal-radar-stackable-discounts): Mine 6 months of purchase emails for favorite brands, then monitor hourly across Rakuten, card offers, and promo codes.
+- [Physical Hardware Firmware Flash /goal Loop (J-Link)](#hardware-jlink-firmware-goal): Write embedded firmware, flash it to a real board via J-Link, read hardware telemetry, and loop until the physical LED pattern matches.
+- [Anthropic × Diode Computers: Prompt-to-Manufactured Hardware Loop](#anthropic-diode-electronics-pcb): Go from a short brief to schematics, PCB layout, BOM, firmware, and 3D enclosure that manufactures without manual schematic fixes.
+- [Self-Improving Quantitative / Alpha & Growth A/B Autoresearch](#atlas-trading-sharpe-autoresearch): Apply Karpathy's keep-or-revert loop to rolling Sharpe ratio (trading) or landing-page conversion analytics.
+- [Proof-Grade Research-to-Public-Artifact & Competitor Delta Loops](#research-to-public-artifact-loop): Turn bounded web/market research into claim-checked, source-mapped public artifacts with an explicit no-auto-post approval gate.
+- [Agent Cost Budget Watch & Mesh Health Loop](#cost-budget-and-mesh-health-loop): Monitor runaway token spend, provider outages, and stuck agent fleets, turning quota chaos into crisp human decisions.
+- [Overnight Prompt/Skill Self-Optimization & Hallucination-Cut Loop](#self-improving-client-delivery-loop): Replay failed delivery traces overnight to evolve skills, cut hallucinations, and shrink token spend.
+- [Loop-Me: Relentless Interview to Turn Recurring Life/Work Patterns Into Specs](#matt-pocock-loop-me-life-workflows): Use a 'loop lens' to grill yourself on repeatable daily/weekly activities and compile them into concrete delegable `workflows/*.md` specs.
+- [24×/Day Cold-Email & Ad-Creative Autoresearch Loop](#nick-saraev-cold-email-ad-autoresearch): Adapt Karpathy's keep-or-revert loop (`orchestrator.py`) to live outbound & ad APIs so an agent tests new copy/campaigns hourly and hill-climbs reply & conversion rates.
+- [Token-Billionaire Operational Loops: PII Log Sweep, Runbooks → Code & Vibes Triage](#openai-beyond-code-ops-loops): Once coding is delegated, point autonomous loops at the 'squishy' half of engineering: hunting PII leaks in prod logs, triaging pages, and turning ops runbooks into permanent code fixes.
+- [The '$100 Budget → Real Revenue' Autonomous Business Loop](#openclaw-100-dollar-autonomous-business): Give an autonomous agent $100, market research tools, and a hard validation gate ($10 paid pre-orders before building) to stand up a profitable business.
+- [OpenROAD Autoresearch: Physical RTL-to-GDSII ASIC PPA Loop (Ibex RISC-V)](#openroad-autoresearch-ibex-asic): Karpathy-style physical chip design loop optimizing SkyWater 130nm ASIC Power-Performance-Area with a scout-promote Global Routing filter.
+- [Nunchi Auto-ResearchTrading: 103-Experiment Autonomous Quant Backtest Loop](#nunchi-hyperliquid-autoresearch): Apply Karpathy's single-file autoresearch loop to Hyperliquid perpetual futures strategies with locked historical data and zero human intervention.
+- [Microduck Sim2Real Robotics RL Loop (`mjlab` MuJoCo Warp → Real Bipedal Hardware)](#pollen-microduck-sim2real-rl-loop): Train bipedal robot policies at 50 Hz in GPU-accelerated MuJoCo Warp with actuator physics & domain randomization, export ONNX, and deploy straight to physical hardware.
+- [Marketing Copy & Claude Skill Autoresearch: 56% → 92% Pass Rate Overnight](#ole-lehmann-marketing-skill-autoresearch): Apply Karpathy's keep-or-revert loop outside code to landing-page copy, ad campaigns, and non-engineering Claude skills using binary rubric evals.
+- [PostHog Built-In `products/autoresearch`: Holdout-AUC Predictive Modeling Inside SaaS Analytics](#posthog-builtin-autoresearch-product): Karpathy's keep-or-revert loop shipped natively inside PostHog (41.5k★): user picks target event, population, and horizon; sandboxed agent iterates feature sets + model specs against holdout AUC and scores live users.
+- [Dual-Claude Slack Room Agency Loop ($13K/mo X Ghostwriting via Switch)](#sairahul1-slack-dual-claude-agency-loop): Run 13 paying founder clients at $1K/mo each inside isolated Slack channels using open-source `switch`: Claude Code #1 hunts viral signals & drafts, Claude Code #2 critiques, and the founder approves live.
 
 ---
 
 <a id="theo-ui-council-hillclimb"></a>
 ## 18-Hour Multi-Model UI 'Council' Hill-Climb Loop
 
-*Stop trusting one model's taste — run Claude + Codex + Gemini/Muse in a visual review-compare-iterate loop until every council member scores >=9/10.*
+*Stop trusting one model's taste, run Claude + Codex + Gemini/Muse in a visual review-compare-iterate loop until every council member scores >=9/10.*
 
-- **Author / Source:** @theo (t3dotgg/tstack · ui-design-bench) — [https://www.youtube.com/watch?v=xq0eB8vxeqk](https://www.youtube.com/watch?v=xq0eB8vxeqk)
+- **Author / Source:** @theo (t3dotgg/tstack · ui-design-bench) · [https://www.youtube.com/watch?v=xq0eB8vxeqk](https://www.youtube.com/watch?v=xq0eB8vxeqk)
 - **Ambition:** `delusional` · **Runtimes:** `Multi-Model / Council`, `Claude Code`, `Codex`, `Neon Swarm` · **Discovery Channels:** `theo-t3`, `oss-forensics`
 
 ```text
@@ -48,7 +48,7 @@ Each round:
 ```
 
 - **Verifier / Stop Signal:** Side-by-side rendered screenshots + >=9/10 consensus from 3 independent frontier providers.
-- **Observed Outcome / Receipts:** 18 hours across 5 models and 30+ review rounds in Theo's 'Agents Sucked At UI (Until Today)' — key insight: comparative side-by-side context dramatically sharpens model taste scores.
+- **Observed Outcome / Receipts:** 18 hours across 5 models and 30+ review rounds in Theo's 'Agents Sucked At UI (Until Today)', key insight: comparative side-by-side context dramatically sharpens model taste scores.
 - **Primary Links:** [receipt 1](https://github.com/t3dotgg/tstack/blob/main/skills/council/SKILL.md) · [receipt 2](https://github.com/t3dotgg/ui-design-bench)
 
 ---
@@ -58,7 +58,7 @@ Each round:
 
 *Leave a Neon swarm running 4 hours overnight taking screenshots of a 3D shader/scene, critiquing, and refining until ethereal.*
 
-- **Author / Source:** @thtbee_ — [https://x.com/thtbee_/status/2125628756694106485](https://x.com/thtbee_/status/2125628756694106485)
+- **Author / Source:** @thtbee_ · [https://x.com/thtbee_/status/2125628756694106485](https://x.com/thtbee_/status/2125628756694106485)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -76,7 +76,7 @@ Loop: edit shaders/lighting/physics/geometry → launch headless browser → cap
 
 *Clean stale worktrees/agent sessions, hunt suspicious background processes, and audit skills/MCPs for exposed credentials or rot.*
 
-- **Author / Source:** @brian_lovin (Brian Lovin) — [https://x.com/brian_lovin/status/2119464457935945758](https://x.com/brian_lovin/status/2119464457935945758)
+- **Author / Source:** @brian_lovin (Brian Lovin) · [https://x.com/brian_lovin/status/2119464457935945758](https://x.com/brian_lovin/status/2119464457935945758)
 - **Ambition:** `everyday` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `readwise`
 
 ```text
@@ -93,7 +93,7 @@ Clean up stale agent sessions and coding worktrees on my machine. Scan my activi
 
 *Connect your coding agent to Search Console & your repo for daily technical SEO, striking-distance blog refreshes, and CTR title optimization.*
 
-- **Author / Source:** @illyism (Ilias Ism) — [https://x.com/illyism/status/2120418039963509183](https://x.com/illyism/status/2120418039963509183)
+- **Author / Source:** @illyism (Ilias Ism) · [https://x.com/illyism/status/2120418039963509183](https://x.com/illyism/status/2120418039963509183)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex`, `Cloud Routine` · **Discovery Channels:** `readwise`, `oss-forensics`
 
 ```text
@@ -117,7 +117,7 @@ npx skills add Illyism/seo-skills
 
 *Mine 6 months of purchase emails for favorite brands, then monitor hourly across Rakuten, card offers, and promo codes.*
 
-- **Author / Source:** @pejmanjohn (Pejman Pour-Moezzi) — [https://x.com/pejmanjohn/status/2124610060223709529](https://x.com/pejmanjohn/status/2124610060223709529)
+- **Author / Source:** @pejmanjohn (Pejman Pour-Moezzi) · [https://x.com/pejmanjohn/status/2124610060223709529](https://x.com/pejmanjohn/status/2124610060223709529)
 - **Ambition:** `everyday` · **Runtimes:** `Personal Agent`, `Cloud Routine`, `GrokBot / Muse` · **Discovery Channels:** `readwise`
 
 ```text
@@ -138,11 +138,11 @@ Alert me when unusually good, relevant deals go live. Target 2–5 high-quality 
 
 *Write embedded firmware, flash it to a real board via J-Link, read hardware telemetry, and loop until the physical LED pattern matches.*
 
-- **Author / Source:** @EitanRevach — [https://x.com/EitanRevach/status/2064135652288217093](https://x.com/EitanRevach/status/2064135652288217093)
+- **Author / Source:** @EitanRevach · [https://x.com/EitanRevach/status/2064135652288217093](https://x.com/EitanRevach/status/2064135652288217093)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code` · **Discovery Channels:** `existing-directory`, `x-grok`
 
 ```text
-/goal the onboard LED blinks in the specified pattern — write the C firmware, compile, flash to the board via J-Link debugger, verify register/pin output, and iterate until confirmed.
+/goal the onboard LED blinks in the specified pattern, write the C firmware, compile, flash to the board via J-Link debugger, verify register/pin output, and iterate until confirmed.
 ```
 
 - **Verifier / Stop Signal:** J-Link debugger telemetry / physical pin verification matching the exact blink cadence.
@@ -155,7 +155,7 @@ Alert me when unusually good, relevant deals go live. Target 2–5 high-quality 
 
 *Go from a short brief to schematics, PCB layout, BOM, firmware, and 3D enclosure that manufactures without manual schematic fixes.*
 
-- **Author / Source:** Anthropic & Diode Computers — [https://www.anthropic.com/research](https://www.anthropic.com/research)
+- **Author / Source:** Anthropic & Diode Computers · [https://www.anthropic.com/research](https://www.anthropic.com/research)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Autonomous Harness` · **Discovery Channels:** `anthropic`
 
 ```text
@@ -174,7 +174,7 @@ Design a complete manufacturable hardware device (e.g., USB speakerphone or voic
 
 *Apply Karpathy's keep-or-revert loop to rolling Sharpe ratio (trading) or landing-page conversion analytics.*
 
-- **Author / Source:** chrisworsey55/atlas-gic · Agent-Analytics/autoresearch-growth — [https://github.com/chrisworsey55/atlas-gic](https://github.com/chrisworsey55/atlas-gic)
+- **Author / Source:** chrisworsey55/atlas-gic · Agent-Analytics/autoresearch-growth · [https://github.com/chrisworsey55/atlas-gic](https://github.com/chrisworsey55/atlas-gic)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code` · **Discovery Channels:** `existing-directory`, `oss-forensics`
 
 ```text
@@ -196,7 +196,7 @@ Domain-adapted keep-or-revert loop:
 
 *Turn bounded web/market research into claim-checked, source-mapped public artifacts with an explicit no-auto-post approval gate.*
 
-- **Author / Source:** mrsarac/awesome-agentic-loops — [https://github.com/mrsarac/awesome-agentic-loops](https://github.com/mrsarac/awesome-agentic-loops)
+- **Author / Source:** mrsarac/awesome-agentic-loops · [https://github.com/mrsarac/awesome-agentic-loops](https://github.com/mrsarac/awesome-agentic-loops)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex`, `Any Agent` · **Discovery Channels:** `existing-directory`
 
 ```text
@@ -204,7 +204,7 @@ Bounded Research-to-Artifact / Competitor Delta Loop:
 1. Scan bounded sources and separate concrete deltas (pricing, launches, API changes, receipts) from noise.
 2. Map every claim directly to a primary URL or verified artifact; strip unsupported assertions.
 3. Produce a publish-ready draft + structured receipt file.
-4. HARD STOP before any external posting — require explicit human approval to publish.
+4. HARD STOP before any external posting: require explicit human approval to publish.
 ```
 
 - **Verifier / Stop Signal:** Every claim linked to a primary source + zero unapproved external writes + structured receipt.
@@ -215,9 +215,9 @@ Bounded Research-to-Artifact / Competitor Delta Loop:
 <a id="cost-budget-and-mesh-health-loop"></a>
 ## Agent Cost Budget Watch & Mesh Health Loop
 
-*Monitor runaway token spend, provider outages, and stuck agent fleets — turning quota chaos into crisp human decisions.*
+*Monitor runaway token spend, provider outages, and stuck agent fleets, turning quota chaos into crisp human decisions.*
 
-- **Author / Source:** mrsarac/awesome-agentic-loops — [https://github.com/mrsarac/awesome-agentic-loops](https://github.com/mrsarac/awesome-agentic-loops)
+- **Author / Source:** mrsarac/awesome-agentic-loops · [https://github.com/mrsarac/awesome-agentic-loops](https://github.com/mrsarac/awesome-agentic-loops)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex`, `Cloud Routine` · **Discovery Channels:** `existing-directory`
 
 ```text
@@ -237,7 +237,7 @@ Bounded Research-to-Artifact / Competitor Delta Loop:
 
 *Replay failed delivery traces overnight to evolve skills, cut hallucinations, and shrink token spend.*
 
-- **Author / Source:** @4rblaber · alchaincyf/darwin-skill · gepa-ai/gepa — [https://x.com/4rblaber/status/2130658359116197994](https://x.com/4rblaber/status/2130658359116197994)
+- **Author / Source:** @4rblaber · alchaincyf/darwin-skill · gepa-ai/gepa · [https://x.com/4rblaber/status/2130658359116197994](https://x.com/4rblaber/status/2130658359116197994)
 - **Ambition:** `production` · **Runtimes:** `Autoresearch`, `Claude Code` · **Discovery Channels:** `x-grok`, `existing-directory`
 
 ```text
@@ -258,7 +258,7 @@ Overnight skill evolution loop (GEPA / Darwin-skill pattern):
 
 *Use a 'loop lens' to grill yourself on repeatable daily/weekly activities and compile them into concrete delegable `workflows/*.md` specs.*
 
-- **Author / Source:** Matt Pocock (mattpocock/skills) — [https://github.com/mattpocock/skills/blob/main/skills/in-progress/loop-me/SKILL.md](https://github.com/mattpocock/skills/blob/main/skills/in-progress/loop-me/SKILL.md)
+- **Author / Source:** Matt Pocock (mattpocock/skills) · [https://github.com/mattpocock/skills/blob/main/skills/in-progress/loop-me/SKILL.md](https://github.com/mattpocock/skills/blob/main/skills/in-progress/loop-me/SKILL.md)
 - **Ambition:** `everyday` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `youtube`, `oss-forensics`
 
 ```text
@@ -279,7 +279,7 @@ Run a stateful grilling session aimed at discovering and specifying recurring lo
 
 *Adapt Karpathy's keep-or-revert loop (`orchestrator.py`) to live outbound & ad APIs so an agent tests new copy/campaigns hourly and hill-climbs reply & conversion rates.*
 
-- **Author / Source:** Nick Saraev — [https://www.youtube.com/watch?v=4Cb_l2LJAW8](https://www.youtube.com/watch?v=4Cb_l2LJAW8)
+- **Author / Source:** Nick Saraev · [https://www.youtube.com/watch?v=4Cb_l2LJAW8](https://www.youtube.com/watch?v=4Cb_l2LJAW8)
 - **Ambition:** `delusional` · **Runtimes:** `Autoresearch`, `Claude Code`, `Cloud Routine` · **Discovery Channels:** `youtube`
 
 ```text
@@ -300,7 +300,7 @@ Apply Karpathy's autoresearch pattern to outbound / ad creatives via an hourly o
 
 *Once coding is delegated, point autonomous loops at the 'squishy' half of engineering: hunting PII leaks in prod logs, triaging pages, and turning ops runbooks into permanent code fixes.*
 
-- **Author / Source:** Ryan Lopopolo (OpenAI · AI Engineer London) — [https://www.youtube.com/watch?v=am_oeAoUhew](https://www.youtube.com/watch?v=am_oeAoUhew)
+- **Author / Source:** Ryan Lopopolo (OpenAI · AI Engineer London) · [https://www.youtube.com/watch?v=am_oeAoUhew](https://www.youtube.com/watch?v=am_oeAoUhew)
 - **Ambition:** `production` · **Runtimes:** `Codex`, `Claude Code`, `Cloud Routine` · **Discovery Channels:** `youtube`, `company-blog`
 
 ```text
@@ -321,7 +321,7 @@ Apply Karpathy's autoresearch pattern to outbound / ad creatives via an hourly o
 
 *Give an autonomous agent $100, market research tools, and a hard validation gate ($10 paid pre-orders before building) to stand up a profitable business.*
 
-- **Author / Source:** Chris Koerner Podcast (OpenClaw Experiment) — [https://www.youtube.com/watch?v=l0Vqm0ZIySc](https://www.youtube.com/watch?v=l0Vqm0ZIySc)
+- **Author / Source:** Chris Koerner Podcast (OpenClaw Experiment) · [https://www.youtube.com/watch?v=l0Vqm0ZIySc](https://www.youtube.com/watch?v=l0Vqm0ZIySc)
 - **Ambition:** `delusional` · **Runtimes:** `OpenClaw`, `Personal Agent`, `Claude Code` · **Discovery Channels:** `youtube`
 
 ```text
@@ -339,11 +339,11 @@ Autonomous business validation loop (human acts strictly as payment/legal liaiso
 ---
 
 <a id="openroad-autoresearch-ibex-asic"></a>
-## OpenROAD Autoresearch — Physical RTL-to-GDSII ASIC PPA Loop (Ibex RISC-V)
+## OpenROAD Autoresearch: Physical RTL-to-GDSII ASIC PPA Loop (Ibex RISC-V)
 
 *Karpathy-style physical chip design loop optimizing SkyWater 130nm ASIC Power-Performance-Area with a scout-promote Global Routing filter.*
 
-- **Author / Source:** maxjohannn (openroad-autoresearch-ibex) — [https://github.com/maxjohannn/openroad-autoresearch-ibex](https://github.com/maxjohannn/openroad-autoresearch-ibex)
+- **Author / Source:** maxjohannn (openroad-autoresearch-ibex) · [https://github.com/maxjohannn/openroad-autoresearch-ibex](https://github.com/maxjohannn/openroad-autoresearch-ibex)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -360,11 +360,11 @@ Run a closed-loop OpenROAD RTL-to-GDSII design-space exploration on the 32-bit I
 ---
 
 <a id="nunchi-hyperliquid-autoresearch"></a>
-## Nunchi Auto-ResearchTrading — 103-Experiment Autonomous Quant Backtest Loop
+## Nunchi Auto-ResearchTrading: 103-Experiment Autonomous Quant Backtest Loop
 
 *Apply Karpathy's single-file autoresearch loop to Hyperliquid perpetual futures strategies with locked historical data and zero human intervention.*
 
-- **Author / Source:** Nunchi Trade (Nunchi-trade/auto-researchtrading) — [https://github.com/Nunchi-trade/auto-researchtrading](https://github.com/Nunchi-trade/auto-researchtrading)
+- **Author / Source:** Nunchi Trade (Nunchi-trade/auto-researchtrading) · [https://github.com/Nunchi-trade/auto-researchtrading](https://github.com/Nunchi-trade/auto-researchtrading)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Any Agent`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -385,7 +385,7 @@ Run an autonomous quant strategy research loop against locked historical perpetu
 
 *Train bipedal robot policies at 50 Hz in GPU-accelerated MuJoCo Warp with actuator physics & domain randomization, export ONNX, and deploy straight to physical hardware.*
 
-- **Author / Source:** Pollen Robotics (pollen-robotics/microduck_rl) — [https://github.com/pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)
+- **Author / Source:** Pollen Robotics (pollen-robotics/microduck_rl) · [https://github.com/pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Autoresearch` · **Discovery Channels:** `x-grok`, `oss-forensics`
 
 ```text
@@ -402,11 +402,11 @@ Close the Sim2Real robotics optimization loop on `pollen-robotics/microduck_rl`:
 ---
 
 <a id="ole-lehmann-marketing-skill-autoresearch"></a>
-## Marketing Copy & Claude Skill Autoresearch — 56% → 92% Pass Rate Overnight
+## Marketing Copy & Claude Skill Autoresearch: 56% → 92% Pass Rate Overnight
 
 *Apply Karpathy's keep-or-revert loop outside code to landing-page copy, ad campaigns, and non-engineering Claude skills using binary rubric evals.*
 
-- **Author / Source:** Ole Lehmann (@itsolelehmann) & Shann (@shannholmberg) — [https://x.com/shannholmberg/status/2036461256006357409](https://x.com/shannholmberg/status/2036461256006357409)
+- **Author / Source:** Ole Lehmann (@itsolelehmann) & Shann (@shannholmberg) · [https://x.com/shannholmberg/status/2036461256006357409](https://x.com/shannholmberg/status/2036461256006357409)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Any Agent`, `Autoresearch` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -423,16 +423,16 @@ Optimize any marketing skill or landing-page copy generator overnight using a bi
 ---
 
 <a id="posthog-builtin-autoresearch-product"></a>
-## PostHog Built-In `products/autoresearch` — Holdout-AUC Predictive Modeling Inside SaaS Analytics
+## PostHog Built-In `products/autoresearch`: Holdout-AUC Predictive Modeling Inside SaaS Analytics
 
 *Karpathy's keep-or-revert loop shipped natively inside PostHog (41.5k★): user picks target event, population, and horizon; sandboxed agent iterates feature sets + model specs against holdout AUC and scores live users.*
 
-- **Author / Source:** PostHog `team-self-driving` (PostHog/posthog PR #88464) — [https://github.com/PostHog/posthog/tree/master/products/autoresearch](https://github.com/PostHog/posthog/tree/master/products/autoresearch)
+- **Author / Source:** PostHog `team-self-driving` (PostHog/posthog PR #88464) · [https://github.com/PostHog/posthog/tree/master/products/autoresearch](https://github.com/PostHog/posthog/tree/master/products/autoresearch)
 - **Ambition:** `production` · **Runtimes:** `PostHog Tasks Sandbox`, `Autoresearch`, `Python` · **Discovery Channels:** `github-dork`, `oss-forensics`
 
 ```text
 Embed Karpathy's keep-or-revert loop directly into a product analytics data model:
-1. User declares an `AutoresearchPipeline`: `(target_event, population, horizon, cadence)` — e.g. "who will download a file / churn / convert in the next 30 days?"
+1. User declares an `AutoresearchPipeline`: `(target_event, population, horizon, cadence)`, e.g. "who will download a file / churn / convert in the next 30 days?"
 2. Launch an `AutoresearchTrainingRun` inside an isolated Tasks sandbox.
 3. On each `AutoresearchIteration`, the agent proposes ONE edit to `(feature_set + model_spec)` (optionally seeded by human or agent `AutoresearchSuggestion` hypotheses), trains on the labeled population, and evaluates on a frozen holdout AUC split.
 4. Keep the candidate if holdout AUC improves; discard otherwise; repeat until the stop rule fires.
@@ -440,7 +440,7 @@ Embed Karpathy's keep-or-revert loop directly into a product analytics data mode
 ```
 
 - **Verifier / Stop Signal:** Frozen holdout AUC on labeled historical population inside isolated Tasks sandbox + strict `champion` / `challenger` promotion gate before live scoring.
-- **Observed Outcome / Receipts:** Shipped directly in `PostHog/posthog` (41,476★, `products/autoresearch/`, PR #88464) by PostHog's `team-self-driving` — turning Karpathy's single-file `autoresearch` loop into a production multi-tenant predictive analytics product.
+- **Observed Outcome / Receipts:** Shipped directly in `PostHog/posthog` (41,476★, `products/autoresearch/`, PR #88464) by PostHog's `team-self-driving`, turning Karpathy's single-file `autoresearch` loop into a production multi-tenant predictive analytics product.
 - **Primary Links:** [receipt 1](https://github.com/PostHog/posthog/tree/master/products/autoresearch) · [receipt 2](https://github.com/PostHog/posthog/pull/88464)
 
 ---
@@ -450,7 +450,7 @@ Embed Karpathy's keep-or-revert loop directly into a product analytics data mode
 
 *Run 13 paying founder clients at $1K/mo each inside isolated Slack channels using open-source `switch`: Claude Code #1 hunts viral signals & drafts, Claude Code #2 critiques, and the founder approves live.*
 
-- **Author / Source:** Rahul (`@sairahul1`) — [https://x.com/sairahul1/status/2130604405867311142](https://x.com/sairahul1/status/2130604405867311142)
+- **Author / Source:** Rahul (`@sairahul1`) · [https://x.com/sairahul1/status/2130604405867311142](https://x.com/sairahul1/status/2130604405867311142)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Slack`, `Switch` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -458,7 +458,7 @@ Deploy a multi-client content/growth agency loop directly inside client Slack ro
 1. Per-Client Room Isolation: Spin up one private Slack channel per paying client containing the founder, your Claude Code writer agent, and your Claude Code reviewer agent (running locally on your machine/plan via `switch`).
 2. Signal-to-Draft Loop: Writer Claude Code scans current viral topics & domain signals on X and drafts posts tailored to that founder's voice/history directly in the Slack thread.
 3. Adversarial Second-Agent Review: A second Claude Code instance automatically critiques, tightens, and removes AI-isms from every draft before presenting it.
-4. Hard Human Approval Gate: Nothing publishes automatically — the founder replies "approve" or "change this" right in Slack, watching the agent iterate live until signed off.
+4. Hard Human Approval Gate: Nothing publishes automatically, the founder replies "approve" or "change this" right in Slack, watching the agent iterate live until signed off.
 ```
 
 - **Verifier / Stop Signal:** Second Claude Code adversarial editorial review + mandatory explicit founder approval word in Slack before any post ships + real recurring client retention ($1K/mo per room).

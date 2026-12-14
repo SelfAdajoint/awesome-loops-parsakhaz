@@ -1,6 +1,6 @@
 # Methodology: How We Discovered, Reverse-Engineered & Verified These Loops
 
-This repository was built deliberately from **primary sources and verifiable receipts** — not a recycled link dump. Below is the exact multi-channel discovery and verification pipeline used to assemble `parsakhaz/awesome-loops`.
+This repository was built deliberately from **primary sources and verifiable receipts**, not a recycled link dump. Below is the exact multi-channel discovery and verification pipeline used to assemble `parsakhaz/awesome-loops`.
 
 [← Back to README](README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
@@ -10,7 +10,7 @@ This repository was built deliberately from **primary sources and verifiable rec
 
 ### 1. Personal Readwise Seed Baseline (`loops` & `loop` tags)
 - Queried both Readwise v2 highlights and Readwise Reader v3 documents tagged `loops` / `loop` using an encrypted local secret lease (zero credentials ever written to disk or committed).
-- Extracted **29 saved primary X threads/posts** verbatim — establishing the core taste bar: high-leverage "delusional" mega-prompts (`@poteto`, `@steveruizok`, `@gabriel1`, `@daniellockyer`, `@mattpocockuk`, `@brian_lovin`, `@alexalbert__`, `@anthonyriera`, `@infinterenders`, `@trevin`, `@_dylanga`), autonomous tools (`NVlabs/nanolize`, `vercel-labs/deepsec`, `EL4CTEO/fast-anything`, `Illyism/seo-skills`), and landmark scientific prompts (Anthropic's Dwarf Planet discovery).
+- Extracted **29 saved primary X threads/posts** verbatim: establishing the core taste bar: high-leverage "delusional" mega-prompts (`@poteto`, `@steveruizok`, `@gabriel1`, `@daniellockyer`, `@mattpocockuk`, `@brian_lovin`, `@alexalbert__`, `@anthonyriera`, `@infinterenders`, `@trevin`, `@_dylanga`), autonomous tools (`NVlabs/nanolize`, `vercel-labs/deepsec`, `EL4CTEO/fast-anything`, `Illyism/seo-skills`), and landmark scientific prompts (Anthropic's Dwarf Planet discovery).
 
 ### 2. Three Creative Grok + Live X Browser Sweeps (258+ X Sources)
 - Used an authenticated browser session on X + Grok to run **three progressively deeper sweeps**:
@@ -33,7 +33,7 @@ This repository was built deliberately from **primary sources and verifiable rec
   - [`openclaw/openclaw`](https://github.com/openclaw/openclaw) (`AGENTS.md`, `custodian-skills/`)
 
 ### 5. Company Engineering Blog & Sitemap Crawl (Anthropic + Industry Leaders)
-- Pulled Anthropic's full sitemap (`anthropic.com/sitemap.xml`, 518 URLs) and fetched primary research & engineering posts directly — ensuring we captured not just the well-known harness posts, but also late-2026 breakthroughs (*Dwarf Planet*, *Nine Loops*, *Black Hole Physics*, *BootLoops / Claude-Shaped Science*, *Diode Electronics PCB*, *16-Claude C Compiler*, *Dreaming Agent Memory*, *Messages API → Rust*, *Multi-Agent PR Review*, *Mozilla Firefox Security*, *Project Glasswing*, *Auto Mode*, *Managed Agents*).
+- Pulled Anthropic's full sitemap (`anthropic.com/sitemap.xml`, 518 URLs) and fetched primary research & engineering posts directly: ensuring we captured not just the well-known harness posts, but also late-2026 breakthroughs (*Dwarf Planet*, *Nine Loops*, *Black Hole Physics*, *BootLoops / Claude-Shaped Science*, *Diode Electronics PCB*, *16-Claude C Compiler*, *Dreaming Agent Memory*, *Messages API → Rust*, *Multi-Agent PR Review*, *Mozilla Firefox Security*, *Project Glasswing*, *Auto Mode*, *Managed Agents*).
 - Cross-referenced production loop blogs from **OpenAI** (Harness Engineering), **Stripe** (Minions & Gru), **Cursor** (FastRender & Cloud Agents), **Ramp** (Inspect), **Spotify** (Honk), **Shopify**, **Google/DeepMind**, **Cloudflare**, **Augment**, and **Factory**.
 
 ### 6. Audit & Synthesis of Existing Awesome-Loops Directories
@@ -52,9 +52,9 @@ This repository was built deliberately from **primary sources and verifiable rec
 
 Every entry in `catalog.json` and `loops/*.md` is normalized to the same high-signal schema:
 
-1. **Verbatim or faithful runnable prompt/contract** — ready to copy-paste straight into Gemini 4 Neon / Antigravity, Claude Code, Codex, or any coding agent.
-2. **Explicit Verifier / Stop Signal** — how the loop proves "done" without self-grading vibes.
-3. **Observed Outcome & Primary Receipts** — real PR numbers, measured speedups/reductions, engagement, or published engineering numbers, linked directly to primary sources.
-4. **Structured Metadata** — `category`, `ambition` tier (`delusional`, `moonshot`, `production`, `everyday`), `runtimes`, `channels`, and `tags` powering both the Markdown directory and the interactive GitHub Pages site (`docs/index.html`).
+1. **Verbatim or faithful runnable prompt/contract**: ready to copy-paste straight into Gemini 4 Neon / Antigravity, Claude Code, Codex, or any coding agent.
+2. **Explicit Verifier / Stop Signal**: how the loop proves "done" without self-grading vibes.
+3. **Observed Outcome & Primary Receipts**: real PR numbers, measured speedups/reductions, engagement, or published engineering numbers, linked directly to primary sources.
+4. **Structured Metadata**: `category`, `ambition` tier (`delusional`, `moonshot`, `production`, `everyday`), `runtimes`, `channels`, and `tags` powering both the Markdown directory and the interactive GitHub Pages site (`docs/index.html`).
 
 All generated files (`catalog.json`, `docs/catalog.json`, and `loops/01-*.md` through `loops/07-*.md`) are validated and built deterministically via [`scripts/build_catalog.py`](scripts/build_catalog.py).

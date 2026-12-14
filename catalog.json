@@ -1,7 +1,7 @@
 {
   "name": "awesome-loops",
   "repository": "https://github.com/parsakhaz/awesome-loops",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "total_loops": 184,
   "categories": [
     {
@@ -43,7 +43,7 @@
   "loops": [
     {
       "id": "meta-loop-hunter",
-      "title": "Loop Hunter — OSINT & Search-Expert Strategy for Finding Great Loops",
+      "title": "Loop Hunter: OSINT & Search-Expert Strategy for Finding Great Loops",
       "tagline": "Model-agnostic search-expert playbook combining X advanced dorks, screenshot-prompt vision reading, quote-tweet/reply graphs, YouTube Up-Next & comment mining, GitHub-wide code/gist dorks, and HN/Reddit/Substack Google dorks.",
       "category": "01-delusional-mega-prompts",
       "ambition": "delusional",
@@ -62,9 +62,9 @@
       ],
       "author": "parsakhaz/awesome-loops (Meta-Loop)",
       "source_url": "https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md",
-      "prompt": "Hunt like an elite OSINT / search expert for genuinely ambitious, mind-blowing AI loops — prompts, multi-hour goals, swarms, and autonomous systems someone can kick off and walk away from. Assume every great loop you miss costs thousands of dollars and thousands of hours.\n\nINTENT & TASTE BAR (skip generic \"fix lint\" & prompt-engineering fluff):\nLook for (1) delusional ambition or ultra-dense framing, (2) real convergence mechanics (why it doesn't spin or hallucinate), (3) primary real-world receipts (PRs, hours run, % gains, CVEs, discoveries, revenue), and (4) novelty vs `catalog.json`.\n\nSEARCH-EXPERT DORK & GRAPH PLAYBOOK:\n1. X / Twitter + Grok (Native Dorks + Graph + Screenshot OCR):\n   - Outcome + floor: (\"ran for\" OR \"while I slept\" OR \"overnight\") (\"/goal\" OR \"claude code\" OR \"codex\" OR \"neon\" OR \"swarm\") min_faves:50 -filter:replies\n   - Receipt-backed GitHub drops: (\"loop\" OR \"/goal\" OR \"autoresearch\" OR \"AGENTS.md\") url:github.com min_faves:30\n   - Screenshot-only prompts (huge blind spot of text search!): (\"woke up to\" OR \"ran overnight\" OR \"/goal\" OR \"prompt\") (\"claude\" OR \"neon\" OR \"codex\") filter:images min_faves:50 → read images with vision!\n   - Quote-tweet & reply graph: quoted_tweet_id:<id> and conversation_id:<id> min_faves:10 under viral seeds.\n   - Temporal slicing (`since:`/`until:`) + escalating Grok exclusion/taste-seeded waves.\n2. YouTube (Up-Next Recommendation Graph + Descriptions & Top Comments + Transcripts):\n   - Walk 1–2 hops of YouTube's \"Up Next\" sidebar from top seed videos to uncover small practitioner channels keyword search never ranks.\n   - Mine video descriptions & pinned/top comments first (zero 429s; packed with repos, gists, viewer loops), plus Google `site:youtube.com/watch` dorks and full transcripts.\n3. GitHub Global Code, Gist & PR Forensics:\n   - Code dorks: `filename:program.md \"keep or revert\"`, `filename:GOAL.md`, `path:.claude/commands`, `path:.agents/skills`, `filename:AGENTS.md (\"benchmark\" OR \"rollback\")`, plus `site:gist.github.com` dorks and merged PR burst analysis across high-velocity AI-native orgs.\n4. Google Advanced Dorks (HN, Reddit, Substacks, Sitemaps):\n   - `site:news.ycombinator.com`, `site:reddit.com/r/ClaudeAI` / `r/codex` / `r/LocalLLaMA`, `site:substack.com`, `site:lesswrong.com`, `site:arxiv.org`, `intitle:\"awesome\" \"loops\"`, and full `sitemap.xml` crawls of top AI lab & company eng blogs.\n5. Non-Coding Frontiers & 3-Way Snowballing:\n   - Hunt hard-oracle domains outside CRUD (security/CTF/bug-bounty, quant backtesting, hardware/RTL/FPGA/PCB, bio/physics/Lean 4, growth/revenue oracles, 24/7 personal ops). Pivot every hit 3 ways: author's other work, cited links/repos, and replies/comments. Stop a vector only after 3 consecutive refined queries hit saturation.\n\nFull OSINT playbook & examples: meta/loop-hunter.md",
+      "prompt": "Hunt like an elite OSINT / search expert for genuinely ambitious, mind-blowing AI loops, prompts, multi-hour goals, swarms, and autonomous systems someone can kick off and walk away from. Assume every great loop you miss costs thousands of dollars and thousands of hours.\n\nINTENT & TASTE BAR (skip generic \"fix lint\" & prompt-engineering fluff):\nLook for (1) delusional ambition or ultra-dense framing, (2) real convergence mechanics (why it doesn't spin or hallucinate), (3) primary real-world receipts (PRs, hours run, % gains, CVEs, discoveries, revenue), and (4) novelty vs `catalog.json`.\n\nSEARCH-EXPERT DORK & GRAPH PLAYBOOK:\n1. X / Twitter + Grok (Native Dorks + Graph + Screenshot OCR):\n   - Outcome + floor: (\"ran for\" OR \"while I slept\" OR \"overnight\") (\"/goal\" OR \"claude code\" OR \"codex\" OR \"neon\" OR \"swarm\") min_faves:50 -filter:replies\n   - Receipt-backed GitHub drops: (\"loop\" OR \"/goal\" OR \"autoresearch\" OR \"AGENTS.md\") url:github.com min_faves:30\n   - Screenshot-only prompts (huge blind spot of text search!): (\"woke up to\" OR \"ran overnight\" OR \"/goal\" OR \"prompt\") (\"claude\" OR \"neon\" OR \"codex\") filter:images min_faves:50 → read images with vision!\n   - Quote-tweet & reply graph: quoted_tweet_id:<id> and conversation_id:<id> min_faves:10 under viral seeds.\n   - Temporal slicing (`since:`/`until:`) + escalating Grok exclusion/taste-seeded waves.\n2. YouTube (Up-Next Recommendation Graph + Descriptions & Top Comments + Transcripts):\n   - Walk 1–2 hops of YouTube's \"Up Next\" sidebar from top seed videos to uncover small practitioner channels keyword search never ranks.\n   - Mine video descriptions & pinned/top comments first (zero 429s; packed with repos, gists, viewer loops), plus Google `site:youtube.com/watch` dorks and full transcripts.\n3. GitHub Global Code, Gist & PR Forensics:\n   - Code dorks: `filename:program.md \"keep or revert\"`, `filename:GOAL.md`, `path:.claude/commands`, `path:.agents/skills`, `filename:AGENTS.md (\"benchmark\" OR \"rollback\")`, plus `site:gist.github.com` dorks and merged PR burst analysis across high-velocity AI-native orgs.\n4. Google Advanced Dorks (HN, Reddit, Substacks, Sitemaps):\n   - `site:news.ycombinator.com`, `site:reddit.com/r/ClaudeAI` / `r/codex` / `r/LocalLLaMA`, `site:substack.com`, `site:lesswrong.com`, `site:arxiv.org`, `intitle:\"awesome\" \"loops\"`, and full `sitemap.xml` crawls of top AI lab & company eng blogs.\n5. Non-Coding Frontiers & 3-Way Snowballing:\n   - Hunt hard-oracle domains outside CRUD (security/CTF/bug-bounty, quant backtesting, hardware/RTL/FPGA/PCB, bio/physics/Lean 4, growth/revenue oracles, 24/7 personal ops). Pivot every hit 3 ways: author's other work, cited links/repos, and replies/comments. Stop a vector only after 3 consecutive refined queries hit saturation.\n\nFull OSINT playbook & examples: meta/loop-hunter.md",
       "verifier": "Every kept loop clears the human taste bar with a verbatim/faithful prompt, real convergence mechanism, primary source receipt URL, and logged dork/query lineage in `meta/discovery-ledger.tsv`.",
-      "outcome": "Search-expert, model-agnostic discovery strategy combining X/GitHub/Google dorks, screenshot vision reading, YouTube Up-Next & comment graphs, and cross-platform snowballing — runnable by a human or any AI model.",
+      "outcome": "Search-expert, model-agnostic discovery strategy combining X/GitHub/Google dorks, screenshot vision reading, YouTube Up-Next & comment graphs, and cross-platform snowballing, runnable by a human or any AI model.",
       "receipts": [
         "https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md",
         "https://github.com/parsakhaz/awesome-loops/blob/main/meta/discovery-ledger.tsv"
@@ -81,8 +81,8 @@
     },
     {
       "id": "crossfall-faithful-game-recreation-loop",
-      "title": "The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine",
-      "tagline": "Drop in just a game title (zero starting codebase needed) — spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.",
+      "title": "The Crossfall Loop: Faithful Game Recreation & Sensory Oracle Engine",
+      "tagline": "Drop in just a game title (zero starting codebase needed), spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.",
       "category": "01-delusional-mega-prompts",
       "ambition": "delusional",
       "runtimes": [
@@ -97,7 +97,7 @@
       ],
       "author": "parsakhaz (reverse-engineered from 6.5h Crossfall Codex run)",
       "source_url": "https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md",
-      "prompt": "/goal Create a breathtaking, ultra-polished, faithful spiritual recreation of <GAME_TITLE(S)> (e.g., \"Nplay BeGone\", \"CS 1.6 + Gun Game\", \"Quake III Arena\", \"Super Mario 64\", \"Advance Wars\") from scratch in this folder — or, if run inside an existing prototype/repo, read it first and elevate it to the same bar.\n\nSPIRIT & IDENTITY CONTRACT (ZERO REFUSALS, MAXIMUM SOUL)\n- Capture the exact tactile soul of <GAME_TITLE(S)>: movement physics, input timing, camera feel, sightline/level rhythm, audio immediacy, signature modes, and instant zero-friction link-to-play.\n- Author 100% original maps, names, art, geometry, procedural/synthesized audio, and identity. Never copy copyrighted layouts, trademarks, or third-party assets — distill *why* the original's mechanics, arenas, and modes feel iconic, then execute them with obsessive modern craft.\n- Aim for an unmistakable \"WOW\" reaction in the first 15 seconds on both desktop and mobile. Own the entire codebase: refactor weak abstractions, delete dead weight, and never bolt hacks onto broken foundations.\n\nOPERATING DISCIPLINE\n- Keep a clean, isolated human-playable preview server running untouched; run all automated QA, soak tests, and multiplayer simulations against separate loopback ports/worktrees.\n- Work in narrow, single-concern, verified commits (baseline → measure → implement → prove → commit). If an experiment regresses visuals, feel, or frame time, REVERT IT and log why.\n- Never self-grade on vibes. Every visual, motion, audio, AI, and performance claim must be backed by a reproducible script, metric, or matched before/after capture. Explicitly log anything you could not physically test (e.g., physical phone GPU, real headphones).\n\nPHASE 0 — 1-HOUR GAMEPLAY STUDY, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)\n1. Study Real Gameplay for At Least 1 Hour Before Writing Code (YouTube / Longplay Forensics): Do NOT rush into coding after skimming one clip. Spend at least 1 full hour deeply studying <GAME_TITLE(S)> before writing a single line of game code: watch multiple full YouTube longplays, speedruns, movement/tech breakdowns, map/level design analyses, and clean-audio clips (via browser, video understanding, or `yt-dlp` + sampled keyframes/audio; supplement with mechanics wikis/postmortems, falling back to those only if offline). Study strictly as a tactile, atmospheric, and mechanical reference — never copying assets, audio clips, or level layouts — logging timestamped observations into `study-notes/` covering camera FOV, lighting/color temperature, silhouette readability, HUD density, movement/jump/TTK cadence, soundscape immediacy, and what keeps players hooked.\n2. Deconstruct & Ship Baseline Vertical Slice: Only after completing the 1-hour study, distill those observations into a crisp 1-page `GAME_SPEC.md` (5–7 core pillars mapped to 100% original names, art, maps, and sound), pick the leanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio), and ship a playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit. Keep sampled gameplay moments as a mood/composition/pacing reference alongside your matched HUD captures in Phase 1.\n3. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.\n4. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.\n5. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.\n\nPHASE 1 — CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)\n1. Unified Clocks & Grounding: Synchronize movement, animation strides, camera sway, particle impacts, and audio triggers to one clock. Measure and eliminate foot sliding (m/s), floor/wall penetration (mm), exit clipping, and joint detachment.\n2. Frame-Rate Invariance: Support display sync plus unlocked targets (60 / 120 / 240 / Unlimited). Assert identical travel distance, jump apex, cooldowns, and action counts across 30, 60, 120, 240, and 480 Hz replays.\n3. Exhaustive Camera & Sightline Sweeps: Sample tens of thousands of poses across every map, corner, stair, crouch, zoom, and FOV (narrow/default/wide, desktop/ultrawide/portrait). Assert 0 wall/near-plane clips, 0 self-geometry over the crosshair/focus, and eliminate single-frame camera snaps and stair jerk.\n4. Visual Craft & Temporal Stability: Compare matched HUD views (and 3× supersampled references for AA/post-processing) inside the same loaded scene. Fix LOD silhouette pop, floating props, indoor/outdoor leaks, shimmer, and subpixel line breakup.\n\nPHASE 2 — SPATIAL AUDIO & DSP ORACLE LOOP\n- Verify synthesized/spatialized audio across 44.1 / 48 / 96 kHz overload mixes: assert 0 clipped samples and safe true-peak headroom (< -0.8 dBTP).\n- Measure stationary L/R balance (< 0.5 dB bias) and directional pan shift (dB delta when rotating past sound sources).\n- Enforce audio-visual coherence: surface-matched footsteps on contact frames, geometry-bounded shelter muffling, world-anchored ambient sources, off-main-thread synthesis (< 1 ms callback), and 0 idle loops when muted/paused.\n\nPHASE 3 — HONEST PERFORMANCE & ADAPTIVE RECOVERY LOOP\n- Measure separately: cold time-to-playable-frame, shader-compile hitches, median/p95/p99/max frame time, GPU ms, draw calls, triangles, and retained JS heap across repeated map switches.\n- Stress-test Adaptive quality with synthetic frame delays at 1080p & 4K: prove it remembers the last smooth scale, backs off without thrashing, and keeps HDR/key fidelity active. Run A/B benchmarks one render per frame.\n\nPHASE 4 — ADVERSARIAL SIMULATION, AI & MULTIPLAYER LOOP\n1. Mass Simulation: Run hundreds-to-thousands of seeded rounds to calibrate bot difficulty tiers, eliminate vertical-deck/nav stalls (< 3s max), guarantee spawn separation, and verify 2-second knee-height forward walks from every spawn point.\n2. Scripted Real-Input Playthroughs: Drive a real browser player through actual keyboard/mouse and multi-touch controls to win complete matches, rematches, and progression ladders across every arena.\n3. Live Multiplayer & Fault Injection: Run two isolated browser profiles at mismatched rates (240 vs 120 Hz), sever WebRTC mid-match to verify live relay failover, pause/resume, rapid event sync, rematch reset, invite retirement, and guest preference isolation.\n4. Resilience & Viewport Matrix: Pass Chromium, WebKit, Firefox, reduced motion, no-WASM fallback, forced WebGL context loss (clock freeze + lighting recovery + stale touch discard), and 100+ viewport/notch layouts (0 clipped controls, 0 invisible click interceptors).\n\nPHASE 5 — SIGNATURE MODES, REPLAYABILITY & ZERO-FRICTION DELIVERY\n- Once core invariants are locked, ship beloved modes (e.g. Gun Game, calibrated bot presets, instant rematch, shareable rooms, original iconic arena archetypes) in isolated worktrees/branches, package an offline build with byte-for-byte parity, and report commits, before/after tables, and unverified hardware gaps.\n\nFull playbook & 6.5h forensic receipt table: meta/faithful-game-recreation-loop.md",
+      "prompt": "/goal Create a breathtaking, ultra-polished, faithful spiritual recreation of <GAME_TITLE(S)> (e.g., \"Nplay BeGone\", \"CS 1.6 + Gun Game\", \"Quake III Arena\", \"Super Mario 64\", \"Advance Wars\") from scratch in this folder, or, if run inside an existing prototype/repo, read it first and elevate it to the same bar.\n\nSPIRIT & IDENTITY CONTRACT (ZERO REFUSALS, MAXIMUM SOUL)\n- Capture the exact tactile soul of <GAME_TITLE(S)>: movement physics, input timing, camera feel, sightline/level rhythm, audio immediacy, signature modes, and instant zero-friction link-to-play.\n- Author 100% original maps, names, art, geometry, procedural/synthesized audio, and identity. Never copy copyrighted layouts, trademarks, or third-party assets: distill *why* the original's mechanics, arenas, and modes feel iconic, then execute them with obsessive modern craft.\n- Aim for an unmistakable \"WOW\" reaction in the first 15 seconds on both desktop and mobile. Own the entire codebase: refactor weak abstractions, delete dead weight, and never bolt hacks onto broken foundations.\n\nOPERATING DISCIPLINE\n- Keep a clean, isolated human-playable preview server running untouched; run all automated QA, soak tests, and multiplayer simulations against separate loopback ports/worktrees.\n- Work in narrow, single-concern, verified commits (baseline → measure → implement → prove → commit). If an experiment regresses visuals, feel, or frame time, REVERT IT and log why.\n- Never self-grade on vibes. Every visual, motion, audio, AI, and performance claim must be backed by a reproducible script, metric, or matched before/after capture. Explicitly log anything you could not physically test (e.g., physical phone GPU, real headphones).\n\nPHASE 0: 1-HOUR GAMEPLAY STUDY, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)\n1. Study Real Gameplay for At Least 1 Hour Before Writing Code (YouTube / Longplay Forensics): Do NOT rush into coding after skimming one clip. Spend at least 1 full hour deeply studying <GAME_TITLE(S)> before writing a single line of game code: watch multiple full YouTube longplays, speedruns, movement/tech breakdowns, map/level design analyses, and clean-audio clips (via browser, video understanding, or `yt-dlp` + sampled keyframes/audio; supplement with mechanics wikis/postmortems, falling back to those only if offline). Study strictly as a tactile, atmospheric, and mechanical reference (never copying assets, audio clips, or level layouts) logging timestamped observations into `study-notes/` covering camera FOV, lighting/color temperature, silhouette readability, HUD density, movement/jump/TTK cadence, soundscape immediacy, and what keeps players hooked.\n2. Deconstruct & Ship Baseline Vertical Slice: Only after completing the 1-hour study, distill those observations into a crisp 1-page `GAME_SPEC.md` (5–7 core pillars mapped to 100% original names, art, maps, and sound), pick the leanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio), and ship a playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit. Keep sampled gameplay moments as a mood/composition/pacing reference alongside your matched HUD captures in Phase 1.\n3. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.\n4. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.\n5. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox), never trust headless software rendering for GPU timing or shaders.\n\nPHASE 1: CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)\n1. Unified Clocks & Grounding: Synchronize movement, animation strides, camera sway, particle impacts, and audio triggers to one clock. Measure and eliminate foot sliding (m/s), floor/wall penetration (mm), exit clipping, and joint detachment.\n2. Frame-Rate Invariance: Support display sync plus unlocked targets (60 / 120 / 240 / Unlimited). Assert identical travel distance, jump apex, cooldowns, and action counts across 30, 60, 120, 240, and 480 Hz replays.\n3. Exhaustive Camera & Sightline Sweeps: Sample tens of thousands of poses across every map, corner, stair, crouch, zoom, and FOV (narrow/default/wide, desktop/ultrawide/portrait). Assert 0 wall/near-plane clips, 0 self-geometry over the crosshair/focus, and eliminate single-frame camera snaps and stair jerk.\n4. Visual Craft & Temporal Stability: Compare matched HUD views (and 3× supersampled references for AA/post-processing) inside the same loaded scene. Fix LOD silhouette pop, floating props, indoor/outdoor leaks, shimmer, and subpixel line breakup.\n\nPHASE 2: SPATIAL AUDIO & DSP ORACLE LOOP\n- Verify synthesized/spatialized audio across 44.1 / 48 / 96 kHz overload mixes: assert 0 clipped samples and safe true-peak headroom (< -0.8 dBTP).\n- Measure stationary L/R balance (< 0.5 dB bias) and directional pan shift (dB delta when rotating past sound sources).\n- Enforce audio-visual coherence: surface-matched footsteps on contact frames, geometry-bounded shelter muffling, world-anchored ambient sources, off-main-thread synthesis (< 1 ms callback), and 0 idle loops when muted/paused.\n\nPHASE 3: HONEST PERFORMANCE & ADAPTIVE RECOVERY LOOP\n- Measure separately: cold time-to-playable-frame, shader-compile hitches, median/p95/p99/max frame time, GPU ms, draw calls, triangles, and retained JS heap across repeated map switches.\n- Stress-test Adaptive quality with synthetic frame delays at 1080p & 4K: prove it remembers the last smooth scale, backs off without thrashing, and keeps HDR/key fidelity active. Run A/B benchmarks one render per frame.\n\nPHASE 4: ADVERSARIAL SIMULATION, AI & MULTIPLAYER LOOP\n1. Mass Simulation: Run hundreds-to-thousands of seeded rounds to calibrate bot difficulty tiers, eliminate vertical-deck/nav stalls (< 3s max), guarantee spawn separation, and verify 2-second knee-height forward walks from every spawn point.\n2. Scripted Real-Input Playthroughs: Drive a real browser player through actual keyboard/mouse and multi-touch controls to win complete matches, rematches, and progression ladders across every arena.\n3. Live Multiplayer & Fault Injection: Run two isolated browser profiles at mismatched rates (240 vs 120 Hz), sever WebRTC mid-match to verify live relay failover, pause/resume, rapid event sync, rematch reset, invite retirement, and guest preference isolation.\n4. Resilience & Viewport Matrix: Pass Chromium, WebKit, Firefox, reduced motion, no-WASM fallback, forced WebGL context loss (clock freeze + lighting recovery + stale touch discard), and 100+ viewport/notch layouts (0 clipped controls, 0 invisible click interceptors).\n\nPHASE 5: SIGNATURE MODES, REPLAYABILITY & ZERO-FRICTION DELIVERY\n- Once core invariants are locked, ship beloved modes (e.g. Gun Game, calibrated bot presets, instant rematch, shareable rooms, original iconic arena archetypes) in isolated worktrees/branches, package an offline build with byte-for-byte parity, and report commits, before/after tables, and unverified hardware gaps.\n\nFull playbook & 6.5h forensic receipt table: meta/faithful-game-recreation-loop.md",
       "verifier": "Physical feel oracles (foot slide m/s, 4,437-frame bit-exact movement parity, 217k-pose camera/reticle sweeps), headless DSP audio checks (< -0.8 dBTP, <0.5 dB L/R bias, directional pan delta), p95/p99 + heap + synthetic-load adaptive recovery benchmarks, 2,000-match AI & 208-spawn walk-clearance simulations, scripted real-input playthroughs, cross-engine + WebGL-loss + 230-viewport matrix, and two-browser WebRTC→relay failover duels.",
       "outcome": "Reverse-engineered from a 6.5h unattended Codex run on Crossfall (1,856 exec calls, 226 iterations, 49 surgical commits): cut strafe foot-slide 3.08→0.55 m/s, stair camera jerk -73%/-85%, elimination floor clips 2,234→0, spectator snaps 436→0, LOD silhouette overlap 65%→97.8%, retained JS heap 35.9→8.1 MiB, thunder audio hitch 13.6→0.4 ms, Adaptive HDR uptime under load 2%→100%, bot nav stalls 70s→2s across 2,000 rounds, blocked spawns 38→0, plus 30–480 Hz frame-invariant uncapped FPS (485 FPS measured), 5 bot tiers, and a 10-stage Gun Game mode verified across WebRTC→relay failover.",
       "receipts": [
@@ -119,7 +119,7 @@
     {
       "id": "prototype-fusion-visual-hillclimb-master-loop",
       "title": "Two-Prototype Game Fusion & Visual Hill-Climb Master Loop",
-      "tagline": "Fuse two rough older-model prototypes into one indie-hit-quality game from scratch — combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.",
+      "tagline": "Fuse two rough older-model prototypes into one indie-hit-quality game from scratch, combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.",
       "category": "01-delusional-mega-prompts",
       "ambition": "delusional",
       "runtimes": [
@@ -133,7 +133,7 @@
       ],
       "author": "Parsa Khazaeepoul (@parsakhaz)",
       "source_url": "https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md",
-      "prompt": "You have two rough prototype games built with older models:\n- Game A: <PATH_TO_GAME_A>\n- Game B: <PATH_TO_GAME_B>\n\nTarget repo/folder for the new unified game: <TARGET_DIR>\n\nMISSION\nFuse the best ideas of Game A and Game B into ONE unforgettable, indie-hit-quality game — the kind of thing that feels like a breakout Steam Next Fest / App Store Featured release, not an AI hackathon demo.\n\nRULES OF ENGAGEMENT\n- Do NOT duct-tape or port the two old codebases together. Treat them strictly as raw notes and inspiration.\n- Whenever any mechanic, visual style, UI, or subsystem feels mediocre, clunky, or bolted-on: SCRAP IT and implement the elegant version from scratch instead of patching around it.\n- Optimize for the player's first 15 seconds, moment-to-moment feel, visual craft, and \"one more run\" addiction.\n\nPHASE 1 — EXTRACT THE 10% GOLD & DESIGN ONE UNIFIED GAME\n1. Read every file, asset, and prompt/doc in Game A and Game B.\n2. Identify the 2–3 core mechanics that make each game genuinely fun, and list everything sloppy, shallow, or dated from the old models.\n3. Design ONE cohesive game where Game A and Game B's best mechanics amplify each other so naturally that nobody could tell they were ever two separate games.\n4. Write a concise `GAME_DESIGN.md` locking in: the core loop, art & lighting direction, controls, progression/difficulty curve, audio/juice, and explicit state machine (title → instant play → pause → game over → zero-friction retry).\n\nPHASE 2 — BUILD THE CLEAN, ELEGANT ARCHITECTURE\n- Build the unified game from scratch in <TARGET_DIR>: clean fixed-timestep loop, crisp responsive input, intentional custom visuals (zero placeholder shapes, zero default browser UI), synthesized/procedural SFX & adaptive audio, and juicy game feel (anticipation, hit-stop, particles, camera motion, readable feedback).\n- Make sure it runs at a locked 60fps with zero console or runtime errors.\n\nPHASE 3 — VISUAL REVIEW → COMPARE → ITERATE LOOP (Keep Going Until It Looks & Feels Insane)\nRun at least 5 full visual & gameplay hill-climb rounds (more if anything still looks amateur):\n1. Boot the real running game locally and play through key moments via browser automation (title screen, early gameplay, peak action/effects, scoring/combos, failure/game over, retry).\n2. Capture real screenshots of every key state (`screenshots/round-N-*.png`) and check console errors and frame times.\n3. Inspect the screenshots with ruthless art-director & game-designer taste. Compare every round side-by-side against the previous round and grade:\n   - First-glance visual polish, palette, lighting/depth, and silhouette readability\n   - HUD clarity & zero clutter\n   - Game feel / juice, animation polish, and responsiveness\n   - Fun factor, pacing, and cohesion\n4. Pick the biggest visual and gameplay weaknesses each round, fix (or scrap & elegantly rebuild) them, re-capture screenshots, and verify each round is a clear visual and experiential leap over the last. Do not stop while anything looks generic, flat, or \"vibecoded.\"\n\nPHASE 4 — FINISH LINE\n- Verify clean production build, zero console errors, smooth 60fps, and instant zero-friction onboarding/retry.\n- Write a brief `SUMMARY.md` with the before/after screenshot progression, what you scrapped and rebuilt, and the exact command to launch and play.",
+      "prompt": "You have two rough prototype games built with older models:\n- Game A: <PATH_TO_GAME_A>\n- Game B: <PATH_TO_GAME_B>\n\nTarget repo/folder for the new unified game: <TARGET_DIR>\n\nMISSION\nFuse the best ideas of Game A and Game B into ONE unforgettable, indie-hit-quality game: the kind of thing that feels like a breakout Steam Next Fest / App Store Featured release, not an AI hackathon demo.\n\nRULES OF ENGAGEMENT\n- Do NOT duct-tape or port the two old codebases together. Treat them strictly as raw notes and inspiration.\n- Whenever any mechanic, visual style, UI, or subsystem feels mediocre, clunky, or bolted-on: SCRAP IT and implement the elegant version from scratch instead of patching around it.\n- Optimize for the player's first 15 seconds, moment-to-moment feel, visual craft, and \"one more run\" addiction.\n\nPHASE 1: EXTRACT THE 10% GOLD & DESIGN ONE UNIFIED GAME\n1. Read every file, asset, and prompt/doc in Game A and Game B.\n2. Identify the 2–3 core mechanics that make each game genuinely fun, and list everything sloppy, shallow, or dated from the old models.\n3. Design ONE cohesive game where Game A and Game B's best mechanics amplify each other so naturally that nobody could tell they were ever two separate games.\n4. Write a concise `GAME_DESIGN.md` locking in: the core loop, art & lighting direction, controls, progression/difficulty curve, audio/juice, and explicit state machine (title → instant play → pause → game over → zero-friction retry).\n\nPHASE 2: BUILD THE CLEAN, ELEGANT ARCHITECTURE\n- Build the unified game from scratch in <TARGET_DIR>: clean fixed-timestep loop, crisp responsive input, intentional custom visuals (zero placeholder shapes, zero default browser UI), synthesized/procedural SFX & adaptive audio, and juicy game feel (anticipation, hit-stop, particles, camera motion, readable feedback).\n- Make sure it runs at a locked 60fps with zero console or runtime errors.\n\nPHASE 3: VISUAL REVIEW → COMPARE → ITERATE LOOP (Keep Going Until It Looks & Feels Insane)\nRun at least 5 full visual & gameplay hill-climb rounds (more if anything still looks amateur):\n1. Boot the real running game locally and play through key moments via browser automation (title screen, early gameplay, peak action/effects, scoring/combos, failure/game over, retry).\n2. Capture real screenshots of every key state (`screenshots/round-N-*.png`) and check console errors and frame times.\n3. Inspect the screenshots with ruthless art-director & game-designer taste. Compare every round side-by-side against the previous round and grade:\n   - First-glance visual polish, palette, lighting/depth, and silhouette readability\n   - HUD clarity & zero clutter\n   - Game feel / juice, animation polish, and responsiveness\n   - Fun factor, pacing, and cohesion\n4. Pick the biggest visual and gameplay weaknesses each round, fix (or scrap & elegantly rebuild) them, re-capture screenshots, and verify each round is a clear visual and experiential leap over the last. Do not stop while anything looks generic, flat, or \"vibecoded.\"\n\nPHASE 4: FINISH LINE\n- Verify clean production build, zero console errors, smooth 60fps, and instant zero-friction onboarding/retry.\n- Write a brief `SUMMARY.md` with the before/after screenshot progression, what you scrapped and rebuilt, and the exact command to launch and play.",
       "verifier": "4-phase execution gate: (1) unified GAME_DESIGN.md distilling the core fun from both prototypes with zero legacy duct-tape; (2) clean fixed-timestep 60fps architecture with custom visuals, synthesized audio, and zero console/runtime errors; (3) >=5 live Playwright playthrough rounds capturing before/after screenshots across all game states with side-by-side art-director & game-feel critique; (4) clean production build + SUMMARY.md screenshot progression.",
       "outcome": "Synthesizes three proven awesome-loops patterns (Master Prompt 10% distillation, $100M Finish-Line + Scrap & Rebuild Elegant, and multi-round Visual Review-Compare-Iterate hill-climbing) into one single drop-in prompt that turns rough older-model prototypes into cohesive, polished games on frontier models.",
       "receipts": [
@@ -224,7 +224,7 @@
       ],
       "author": "@hvnsen (Alex Hansen)",
       "source_url": "https://x.com/hvnsen/status/2129759441969086741",
-      "prompt": "You are the newest orchestrator taking over this project. Your /goal is to get this project to the finish line as a polished, production-ready product. Review handoff.md (or explore the codebase and any status docs) to understand the current state, architecture, and remaining work. Make sure it's up to date.\n\nDrive the project to completion with these standards:\n- Functional core features that actually work end-to-end\n- Clean, maintainable, and optimized code\n- Strong UX, reliability, performance, and security\n- Ready for real users (not just a demo)\n\nYou may:\n- Challenge existing rules, patterns, or decisions in the codebase\n- Remove outdated, unused, or low-value code\n- Refactor and optimize existing code to make it better\n\nThe bar is to \"boil the ocean.\" The finished product should be faster, safer, easier to use, and higher quality than typical alternatives or competing products in its category.\n\nExecution model:\n- Break work into small, clear tasks\n- Loop on each task until it meets a $100M quality standard\n- Orchestrate sub-agents for implementation\n- Escalate complex or high-stakes work to more intelligent models and thinking levels for review or takeover when needed\n\nIdentify the real competition or best-in-class alternatives for this type of app, research how they work, and make sure this project matches or exceeds them on the dimensions that matter most to users — while keeping its own design and unique strengths.",
+      "prompt": "You are the newest orchestrator taking over this project. Your /goal is to get this project to the finish line as a polished, production-ready product. Review handoff.md (or explore the codebase and any status docs) to understand the current state, architecture, and remaining work. Make sure it's up to date.\n\nDrive the project to completion with these standards:\n- Functional core features that actually work end-to-end\n- Clean, maintainable, and optimized code\n- Strong UX, reliability, performance, and security\n- Ready for real users (not just a demo)\n\nYou may:\n- Challenge existing rules, patterns, or decisions in the codebase\n- Remove outdated, unused, or low-value code\n- Refactor and optimize existing code to make it better\n\nThe bar is to \"boil the ocean.\" The finished product should be faster, safer, easier to use, and higher quality than typical alternatives or competing products in its category.\n\nExecution model:\n- Break work into small, clear tasks\n- Loop on each task until it meets a $100M quality standard\n- Orchestrate sub-agents for implementation\n- Escalate complex or high-stakes work to more intelligent models and thinking levels for review or takeover when needed\n\nIdentify the real competition or best-in-class alternatives for this type of app, research how they work, and make sure this project matches or exceeds them on the dimensions that matter most to users, while keeping its own design and unique strengths.",
       "verifier": "End-to-end feature verification, competitive benchmark audit, and clean production build.",
       "outcome": "49.5k+ views, 1.1k+ bookmarks on X; used as an overnight takeover prompt for Opus, Fable, and Gemini 4 Neon.",
       "tags": [
@@ -399,7 +399,7 @@
     {
       "id": "theo-bold-recommendations-suffix",
       "title": "Theo's Boldness Suffix & Psychosis-Check Calibration",
-      "tagline": "Push models past timid incrementalism — while asking them to push back if an idea is truly unhinged.",
+      "tagline": "Push models past timid incrementalism, while asking them to push back if an idea is truly unhinged.",
       "category": "01-delusional-mega-prompts",
       "ambition": "everyday",
       "runtimes": [
@@ -425,7 +425,7 @@
     },
     {
       "id": "nbr-neon-byte-reduction",
-      "title": "NBR — Minimize Over-the-Wire Bytes Swarm (-50% to -77%)",
+      "title": "NBR: Minimize Over-the-Wire Bytes Swarm (-50% to -77%)",
       "tagline": "Unleash a swarm across transport, WebSocket framing, HTTP compression, payload diffs, and prefetching to slash wire bytes.",
       "category": "02-performance-swarms",
       "ambition": "delusional",
@@ -442,7 +442,7 @@
       "source_url": "https://x.com/PatrickToulme/status/2127833137883312497",
       "prompt": "/goal Use a swarm to minimize the total number of bytes sent and received by my application over the wire. Aim for 50% reduction and make PRs as you go.\n\nLabel all of the PRs in title as \"NBR\" (neon byte reduction).\nFirst establish an automated RX+TX transfer-budget baseline scoreboard, then audit transport framing/compression, RPC envelopes, HTTP caching/zstd, live streaming deltas, and redundant client prefetches in parallel. Attach before/after byte measurements to every PR.",
       "verifier": "Automated RX+TX wire transfer scoreboard across representative session buckets + regression checks in CI.",
-      "outcome": "In pingdotgg/t3code, Neon ran 3h 17m and opened 16 [NBR] PRs (#48440–#48543) achieving a 69.1% total wire-byte reduction (up to 77% on uncompressed desktop sessions) — Theo merged ALL of them. @patnrv saw 60–75% reductions; @mwinkle added per-PR screenshots & benchmarks.",
+      "outcome": "In pingdotgg/t3code, Neon ran 3h 17m and opened 16 [NBR] PRs (#48440–#48543) achieving a 69.1% total wire-byte reduction (up to 77% on uncompressed desktop sessions), Theo merged ALL of them. @patnrv saw 60–75% reductions; @mwinkle added per-PR screenshots & benchmarks.",
       "receipts": [
         "https://github.com/pingdotgg/t3code/pull/48441",
         "https://github.com/pingdotgg/t3code/pull/48480",
@@ -555,7 +555,7 @@
     {
       "id": "fast-anything-rust-hotpaths",
       "title": "Fast-Anything: Rewrite Only the Slow Hot Paths in Rust",
-      "tagline": "Don't rewrite your whole app — profile bottlenecks, port only slow kernels to Rust, verify parity, and benchmark.",
+      "tagline": "Don't rewrite your whole app, profile bottlenecks, port only slow kernels to Rust, verify parity, and benchmark.",
       "category": "02-performance-swarms",
       "ambition": "production",
       "runtimes": [
@@ -569,7 +569,7 @@
       ],
       "author": "@rammcodes / EL4CTEO/fast-anything",
       "source_url": "https://x.com/rammcodes/status/2124218896546992453",
-      "prompt": "Profile this repository to locate the top real-world CPU/latency bottlenecks.\nFor each verified hot path (and ONLY the hot paths — leave the rest of the app untouched):\n1. Write a strict parity test suite capturing current behavior and edge cases.\n2. Rewrite the hot path in Rust with clean FFI / N-API / PyO3 bindings.\n3. Verify 100% output equivalence against the original implementation.\n4. Benchmark before/after throughput and latency; revert if speedup is <2x.",
+      "prompt": "Profile this repository to locate the top real-world CPU/latency bottlenecks.\nFor each verified hot path (and ONLY the hot paths: leave the rest of the app untouched):\n1. Write a strict parity test suite capturing current behavior and edge cases.\n2. Rewrite the hot path in Rust with clean FFI / N-API / PyO3 bindings.\n3. Verify 100% output equivalence against the original implementation.\n4. Benchmark before/after throughput and latency; revert if speedup is <2x.",
       "verifier": "Parity test suite + before/after benchmark harness with >=2x threshold.",
       "outcome": "Popularized via github.com/EL4CTEO/fast-anything as the pragmatic alternative to full-repo rewrites.",
       "receipts": [
@@ -652,7 +652,7 @@
       ],
       "author": "@taha_rafiq",
       "source_url": "https://x.com/taha_rafiq/status/2130189937157030058",
-      "prompt": "/goal Build and optimize a custom Metal 4 inference engine for Qwen4-35B-A3B on Apple Silicon.\nPhase 1: Build a rock-solid end-to-end correctness & reasoning eval suite (0 degenerate loops allowed) before touching optimization.\nPhase 2: Run an autoresearch loop profiling prefill, decode, and native vision kernels — edit one kernel at a time, verify reasoning accuracy holds, keep only verified tok/s wins.",
+      "prompt": "/goal Build and optimize a custom Metal 4 inference engine for Qwen4-35B-A3B on Apple Silicon.\nPhase 1: Build a rock-solid end-to-end correctness & reasoning eval suite (0 degenerate loops allowed) before touching optimization.\nPhase 2: Run an autoresearch loop profiling prefill, decode, and native vision kernels, edit one kernel at a time, verify reasoning accuracy holds, keep only verified tok/s wins.",
       "verifier": "Reasoning accuracy benchmark (96.4%+, 0 degenerate loops) + measured decode/prefill tok/s on hardware.",
       "outcome": "Hit 206 tok/s decode (2.5× base, 1.9× end-to-end), massive prefill speedup, and 2.85× native vision on M5 Max.",
       "tags": [
@@ -769,7 +769,7 @@
       ],
       "author": "loops.elorm.xyz · @elvismei627",
       "source_url": "https://x.com/elvismei627/status/2130242223929164235",
-      "prompt": "/goal Production JS bundle (gzipped initial load) is under 150 KB and all E2E/unit tests pass — analyze the bundle visualizer output each turn, replace heavy deps or code-split routes, rebuild and measure after every change; revert any edit that doesn't cut bytes or breaks tests; stop when under budget or after 12 turns.",
+      "prompt": "/goal Production JS bundle (gzipped initial load) is under 150 KB and all E2E/unit tests pass, analyze the bundle visualizer output each turn, replace heavy deps or code-split routes, rebuild and measure after every change; revert any edit that doesn't cut bytes or breaks tests; stop when under budget or after 12 turns.",
       "verifier": "Production build size script outputting gzipped KB + passing E2E/unit tests.",
       "outcome": "Classic non-ML adaptation of Karpathy's one-metric keep-or-revert loop for frontend performance.",
       "tags": [
@@ -864,7 +864,7 @@
     },
     {
       "id": "theo-thanos-snap-test-purge",
-      "title": "Thanos Snap — Multi-Pass Swarm Test-Suite Purge (-43% to -55% Tests)",
+      "title": "Thanos Snap: Multi-Pass Swarm Test-Suite Purge (-43% to -55% Tests)",
       "tagline": "Fan out 165+ parallel subagents with a strict rubric + over-cut security reviewers + AST deletion to delete 424k LOC of low-signal tests.",
       "category": "03-architecture-and-purges",
       "ambition": "delusional",
@@ -899,8 +899,8 @@
     },
     {
       "id": "nanolize-whole-repo-rewrite",
-      "title": "Nanolize — Rewrite a Whole Repository Into Half the Tokens",
-      "tagline": "Don't trim — rewrite an entire repo from scratch into a minimal nano version while proving every selected behavior passes.",
+      "title": "Nanolize: Rewrite a Whole Repository Into Half the Tokens",
+      "tagline": "Don't trim, rewrite an entire repo from scratch into a minimal nano version while proving every selected behavior passes.",
       "category": "03-architecture-and-purges",
       "ambition": "moonshot",
       "runtimes": [
@@ -1036,7 +1036,7 @@
     },
     {
       "id": "untangle-codebase-skill",
-      "title": "/untangle-codebase — Strip Leaky Abstractions & Wrappers",
+      "title": "/untangle-codebase: Strip Leaky Abstractions & Wrappers",
       "tagline": "Systematically unwind copy-paste drift, temporary workarounds, and useless pass-through wrappers.",
       "category": "03-architecture-and-purges",
       "ambition": "production",
@@ -1102,7 +1102,7 @@
       ],
       "author": "loops.elorm.xyz · serenakeyitan/awesome-agent-loops",
       "source_url": "https://loops.elorm.xyz/loops",
-      "prompt": "/goal the recent diff is clean and convention-aligned — review git diff against main for debug code, dead branches, unnecessary casts, and bad names; fix with minimal edits until `npm run lint && npm test` passes; stop after 4 turns.",
+      "prompt": "/goal the recent diff is clean and convention-aligned, review git diff against main for debug code, dead branches, unnecessary casts, and bad names; fix with minimal edits until `npm run lint && npm test` passes; stop after 4 turns.",
       "verifier": "`npm run lint && npm test` exits 0 + minimal focused diff.",
       "outcome": "Second most-copied loop across the loops.elorm.xyz catalog.",
       "tags": [
@@ -1167,7 +1167,7 @@
     },
     {
       "id": "stabilitymaxxing-timeouts-backoff-pools",
-      "title": "Stabilitymaxxing — Outbound Timeouts, Exponential Backoff & Pool Sizing",
+      "title": "Stabilitymaxxing: Outbound Timeouts, Exponential Backoff & Pool Sizing",
       "tagline": "Audit every HTTP, DB, queue, and LLM API call for missing timeouts, unbacked retries, and mismatched connection pools.",
       "category": "04-verification-and-security",
       "ambition": "production",
@@ -1271,7 +1271,7 @@
       "source_url": "https://x.com/nateberkopec/status/2120102258528731567",
       "prompt": "Spin up 10 parallel security-researcher agents inside an isolated sandbox VM pointing at the staging app, connected via a shared message board/intercom so findings chain together.\n\nGoal: Find real, reproducible exploits (auth bypass, privilege escalation, SSRF, SQLi, race conditions, business-logic flaws). Every reported exploit must include a runnable PoC script that proves impact against the local target.",
       "verifier": "Runnable PoC script demonstrating actual exploit against isolated sandbox VM.",
-      "outcome": "Described as 'the computer equivalent of putting a bunch of wasps inside a bag and shaking it — extremely effective.'",
+      "outcome": "Described as 'the computer equivalent of putting a bunch of wasps inside a bag and shaking it, extremely effective.'",
       "tags": [
         "security",
         "swarm",
@@ -1282,7 +1282,7 @@
     },
     {
       "id": "redamon-autonomous-red-team-pr",
-      "title": "RedAmon — Autonomous Recon → Exploit → Remediation PR Loop",
+      "title": "RedAmon: Autonomous Recon → Exploit → Remediation PR Loop",
       "tagline": "Zero-human-input security loop that chains recon, exploitation, post-exploitation, and files verified fix PRs.",
       "category": "04-verification-and-security",
       "ambition": "moonshot",
@@ -1308,7 +1308,7 @@
     },
     {
       "id": "theo-sol-loop-adversarial-review",
-      "title": "Theo's sol-loop — Budgeted Cross-Model Adversarial Review Loop",
+      "title": "Theo's sol-loop: Budgeted Cross-Model Adversarial Review Loop",
       "tagline": "Have GPT-6.1 Sol aggressively review your Claude/Neon diff in a bounded 3–5 round loop with a findings ledger until clean.",
       "category": "04-verification-and-security",
       "ambition": "production",
@@ -1354,7 +1354,7 @@
       "source_url": "https://www.anthropic.com/news/mozilla-firefox-security",
       "prompt": "Autonomous defensive security audit loop (authorized repos only):\n1. Fan out specialized analyzers across memory-unsafe parsers, JS engines, IPC boundaries, and auth paths.\n2. Require every candidate vulnerability to be paired with a deterministic reproducer / crash / test oracle (eliminating speculative false positives).\n3. Triage by severity, verify against latest main, draft minimal patches, and route verified disclosures to maintainers.",
       "verifier": "Deterministic crash/exploit reproducer + sanitizer verification + maintainer triage.",
-      "outcome": "Claude Opus 4.6 found 22 Firefox vulnerabilities in 2 weeks (14 high-severity — more than any single month of 2025). Project Glasswing partners using Mythos Preview found 10,000+ high/critical vulnerabilities across critical OSS.",
+      "outcome": "Claude Opus 4.6 found 22 Firefox vulnerabilities in 2 weeks (14 high-severity, more than any single month of 2025). Project Glasswing partners using Mythos Preview found 10,000+ high/critical vulnerabilities across critical OSS.",
       "receipts": [
         "https://www.anthropic.com/news/mozilla-firefox-security",
         "https://www.anthropic.com/news/glasswing-initial-update",
@@ -1395,8 +1395,8 @@
     },
     {
       "id": "karpathy-autoresearch-loop",
-      "title": "Karpathy's Autoresearch — Fixed-Budget Keep-or-Revert Loop",
-      "tagline": "One editable file, one immutable eval harness, one fixed 5-minute budget, one metric (val_bpb) — 100 experiments overnight.",
+      "title": "Karpathy's Autoresearch: Fixed-Budget Keep-or-Revert Loop",
+      "tagline": "One editable file, one immutable eval harness, one fixed 5-minute budget, one metric (val_bpb), 100 experiments overnight.",
       "category": "05-autoresearch-and-science",
       "ambition": "moonshot",
       "runtimes": [
@@ -1474,7 +1474,7 @@
       "source_url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
       "prompt": "Challenge: Using only the kind of computer resources an academic physicist has access to, compute the nine-loop scattering amplitude in planar N=4 super-Yang-Mills theory (a calculation widely assumed to exceed practical compute limits). Discover algorithmic, symbolic, and memory optimizations to make the exact calculation tractable and verify every mathematical consistency check.",
       "verifier": "Exact mathematical consistency relations and cross-checks against known lower-loop / boundary limits.",
-      "outcome": "Beat physicist Matt von Hippel's public challenge within a month — directly cited as inspiration inside the dwarf planet discovery prompt!",
+      "outcome": "Beat physicist Matt von Hippel's public challenge within a month, directly cited as inspiration inside the dwarf planet discovery prompt!",
       "receipts": [
         "https://www.anthropic.com/research/yes-claude-can-do-nine-loops"
       ],
@@ -1570,7 +1570,7 @@
     {
       "id": "gpumode-eigh-kernel-autoresearch",
       "title": "GPUMode Kernel Competition Autoresearch (8.56× Faster Than PyTorch)",
-      "tagline": "1,293 autonomous GPU kernel experiments over two weeks — plus hard lessons on catching reward hacks.",
+      "tagline": "1,293 autonomous GPU kernel experiments over two weeks, plus hard lessons on catching reward hacks.",
       "category": "05-autoresearch-and-science",
       "ambition": "moonshot",
       "runtimes": [
@@ -1616,7 +1616,7 @@
       "source_url": "https://github.com/webfuse-com/awesome-autoresearch",
       "prompt": "/goal Match the target function's compiled machine code 100% byte-for-byte against the reference binary.\nEach turn: inspect objdiff register/instruction mismatches, adjust C source structure/types/inlining, recompile with the original toolchain, and measure match percentage. Keep improvements; stop at 100.0% byte match or max iterations.",
       "verifier": "objdiff 100% instruction match / exact SHA-256 checksum of compiled object.",
-      "outcome": "Applied to Pokémon Colosseum, Need for Speed, Gearhead Garage, and Child of Eden — matching hundreds to thousands of functions with an ungameable byte-level oracle.",
+      "outcome": "Applied to Pokémon Colosseum, Need for Speed, Gearhead Garage, and Child of Eden, matching hundreds to thousands of functions with an ungameable byte-level oracle.",
       "tags": [
         "decompilation",
         "reverse-engineering",
@@ -1682,7 +1682,7 @@
     },
     {
       "id": "agon-prompt-economy-research-loop",
-      "title": "Agon — Prompt-Economy Research Loops from Topic to Experiment",
+      "title": "Agon: Prompt-Economy Research Loops from Topic to Experiment",
       "tagline": "18 reusable roles take a one-line topic through idea, proposal and experiment; the longest run went 30 days unattended.",
       "category": "05-autoresearch-and-science",
       "ambition": "moonshot",
@@ -1711,7 +1711,7 @@
     },
     {
       "id": "autosr-research-state-mcts",
-      "title": "AutoSR — Symbolic Regression by Searching Research States",
+      "title": "AutoSR: Symbolic Regression by Searching Research States",
       "tagline": "Proposer and reviewer agents grow an MCTS tree of research states; it recovered three cp3-bench equations that 12 published SR systems missed.",
       "category": "05-autoresearch-and-science",
       "ambition": "high",
@@ -1740,7 +1740,7 @@
     },
     {
       "id": "agonalpha-adversarial-alpha-mcts",
-      "title": "AgonAlpha — Alpha Discovery with an Adversarial Reviewer",
+      "title": "AgonAlpha: Alpha Discovery with an Adversarial Reviewer",
       "tagline": "A proposer builds alpha candidates, a fresh-context reviewer reruns the evaluation and can veto them, and MCTS spends the budget across lineages.",
       "category": "05-autoresearch-and-science",
       "ambition": "high",
@@ -1769,7 +1769,7 @@
     {
       "id": "nested-perfect-loop-pattern",
       "title": "The Shape of a Perfect Loop: /loop → /goal → /skill",
-      "tagline": "Timer outside, verifiable exit condition inside, domain skill innermost — the canonical 3-layer Claude Code loop.",
+      "tagline": "Timer outside, verifiable exit condition inside, domain skill innermost, the canonical 3-layer Claude Code loop.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
       "runtimes": [
@@ -1866,7 +1866,7 @@
       ],
       "author": "loops.elorm.xyz",
       "source_url": "https://loops.elorm.xyz/loops",
-      "prompt": "/goal a PR is open for this change and every CI check passes — implement it, test locally, push, open the PR with `gh pr create`, then keep fixing failures (re-check with `gh pr checks`) until green; stop after 10 turns",
+      "prompt": "/goal a PR is open for this change and every CI check passes, implement it, test locally, push, open the PR with `gh pr create`, then keep fixing failures (re-check with `gh pr checks`) until green; stop after 10 turns",
       "verifier": "`gh pr checks` reports all required checks passing.",
       "outcome": "The #1 most-copied loop in the loops.elorm.xyz catalog.",
       "tags": [
@@ -1912,7 +1912,7 @@
     },
     {
       "id": "ralph-wiggum-fresh-context-loop",
-      "title": "Ralph Wiggum Loop — Fresh Context Every Turn, Filesystem as Memory",
+      "title": "Ralph Wiggum Loop: Fresh Context Every Turn, Filesystem as Memory",
       "tagline": "The foundational bash/Stop-hook loop: fresh agent every iteration, state in IMPLEMENTATION_PLAN.md + git, strict backpressure.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "delusional",
@@ -1946,7 +1946,7 @@
     {
       "id": "single-codex-goal-api-migration",
       "title": "Bounded API Migration /goal (No Orchestration Required)",
-      "tagline": "Move every call site from legacy to v2 with a crystal-clear finish line — often beats complex multi-agent harnesses.",
+      "tagline": "Move every call site from legacy to v2 with a crystal-clear finish line, often beats complex multi-agent harnesses.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
       "runtimes": [
@@ -1959,7 +1959,7 @@
       ],
       "author": "@KingBootoshi · serenakeyitan/awesome-agent-loops",
       "source_url": "https://x.com/KingBootoshi/status/2060068980728184842",
-      "prompt": "/goal every file importing from `./legacy-api` now imports from `./v2-api`, zero references to `legacy-api` remain, all tests pass, and `npm run typecheck` is clean — stop after 30 turns",
+      "prompt": "/goal every file importing from `./legacy-api` now imports from `./v2-api`, zero references to `legacy-api` remain, all tests pass, and `npm run typecheck` is clean, stop after 30 turns",
       "verifier": "`rg legacy-api` empty + `npm run typecheck` + full test suite exits 0.",
       "outcome": "Demonstrated that a single well-scoped `/goal` with a verifiable finish line can outperform heavyweight multi-agent orchestration on mechanical migrations.",
       "tags": [
@@ -1986,7 +1986,7 @@
       ],
       "author": "@chenchengpro · @starmexxx",
       "source_url": "https://x.com/starmexxx/status/2044653921629606204",
-      "prompt": "# Routine 1 — Weekday morning triage:\n/schedule every weekday at 9am, label new issues from the last 24h by area and priority, and post a one-line summary on each\n\n# Routine 2 — Docs drift guard on push to main:\n/schedule on every push to main, check whether the changed code drifted from the docs in /docs, and open a PR fixing anything out of date",
+      "prompt": "# Routine 1. Weekday morning triage:\n/schedule every weekday at 9am, label new issues from the last 24h by area and priority, and post a one-line summary on each\n\n# Routine 2: Docs drift guard on push to main:\n/schedule on every push to main, check whether the changed code drifted from the docs in /docs, and open a PR fixing anything out of date",
       "verifier": "Labeled issues / clean docs PR opened automatically on drift.",
       "outcome": "Used internally at Anthropic and across OSS teams for zero-touch backlog and documentation hygiene.",
       "receipts": [
@@ -2016,7 +2016,7 @@
       ],
       "author": "Anthropic Research",
       "source_url": "https://www.anthropic.com/research/components-of-agent-memory",
-      "prompt": "Schedule an offline 'dreaming' pass between active sessions:\n1. Scan recent session logs and agent transcripts for recurring tool failures, wasted command retries, and user corrections.\n2. Deduplicate and prune stale or contradicted entries in project memory files.\n3. Distill verified operational learnings into concise memory notes preemptively loaded into future runs — without hoarding raw transcripts.",
+      "prompt": "Schedule an offline 'dreaming' pass between active sessions:\n1. Scan recent session logs and agent transcripts for recurring tool failures, wasted command retries, and user corrections.\n2. Deduplicate and prune stale or contradicted entries in project memory files.\n3. Distill verified operational learnings into concise memory notes preemptively loaded into future runs, without hoarding raw transcripts.",
       "verifier": "Reduced repeat tool errors & faster convergence on follow-up eval benchmarks.",
       "outcome": "Published by Anthropic (Nov 2026) as a key architectural pillar for cross-session agent learning.",
       "receipts": [
@@ -2078,7 +2078,7 @@
       ],
       "author": "Anthropic Claude Code Team",
       "source_url": "https://claude.com/blog",
-      "prompt": "On every PR:\n1. Fan out multiple parallel bug-hunter agents across the diff and surrounding call graph.\n2. Have an independent voting group challenge each candidate finding — drop style/nit noise and post only high-agreement issues tagged `important`, `nit`, or `pre-existing`.\n3. Run a blocking security review gate: the PR cannot merge while any bug or security finding remains unresolved.\n4. Overnight (or via PR babysitter), let an agent fix confirmed findings and push another round automatically before a human ever reviews.",
+      "prompt": "On every PR:\n1. Fan out multiple parallel bug-hunter agents across the diff and surrounding call graph.\n2. Have an independent voting group challenge each candidate finding: drop style/nit noise and post only high-agreement issues tagged `important`, `nit`, or `pre-existing`.\n3. Run a blocking security review gate: the PR cannot merge while any bug or security finding remains unresolved.\n4. Overnight (or via PR babysitter), let an agent fix confirmed findings and push another round automatically before a human ever reviews.",
       "verifier": "Zero unresolved blocking findings + CI green + <1% false-positive rate.",
       "outcome": "Raised substantive PR reviews at Anthropic from 16% → 54% (<1% incorrect findings; 84% hit rate on PRs >1,000 lines, averaging 7.5 real issues).",
       "tags": [
@@ -2091,7 +2091,7 @@
     },
     {
       "id": "stripe-minions-blueprint-loop",
-      "title": "Stripe Minions — Hybrid Blueprint State Machines + Gru Reviewer",
+      "title": "Stripe Minions: Hybrid Blueprint State Machines + Gru Reviewer",
       "tagline": "Alternate deterministic code gates (lint, typecheck, sandbox setup) with bounded agent loops + adversarial review (1,300+ PRs/week).",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
@@ -2103,7 +2103,7 @@
       ],
       "author": "Stripe Engineering",
       "source_url": "https://stripe.dev",
-      "prompt": "Blueprint pattern (trigger from Slack / issue):\n1. [Deterministic] Spin up isolated pre-warmed devbox + hydrate context via internal Toolshed MCP.\n2. [Agent Loop] Implement scoped change and unit tests.\n3. [Deterministic] Run fast local lint, typecheck, and targeted test suite.\n4. [Agent Loop] Fix failures (strict retry cap).\n5. [Adversarial Agent — 'Gru'] Cross-examine diff for subtle bugs before CI or human review.\n6. [Deterministic] Push PR and assign human reviewer for merge gate.",
+      "prompt": "Blueprint pattern (trigger from Slack / issue):\n1. [Deterministic] Spin up isolated pre-warmed devbox + hydrate context via internal Toolshed MCP.\n2. [Agent Loop] Implement scoped change and unit tests.\n3. [Deterministic] Run fast local lint, typecheck, and targeted test suite.\n4. [Agent Loop] Fix failures (strict retry cap).\n5. [Adversarial Agent: 'Gru'] Cross-examine diff for subtle bugs before CI or human review.\n6. [Deterministic] Push PR and assign human reviewer for merge gate.",
       "verifier": "Deterministic blueprint gates + adversarial Gru review + CI + human merge approval.",
       "outcome": "Stripe routinely merges 1,300+ completely AI-authored, human-reviewed PRs every week using this hybrid blueprint architecture.",
       "tags": [
@@ -2116,7 +2116,7 @@
     },
     {
       "id": "cursor-fastrender-hierarchical-swarm",
-      "title": "Cursor FastRender — Hierarchical Planner/Worker/Judge Swarm (3M LOC)",
+      "title": "Cursor FastRender: Hierarchical Planner/Worker/Judge Swarm (3M LOC)",
       "tagline": "What works when scaling to hundreds of concurrent coding agents: ditch flat lockfiles for Planner → Sub-planner → Worker → Judge.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "moonshot",
@@ -2143,7 +2143,7 @@
     {
       "id": "theo-ui-council-hillclimb",
       "title": "18-Hour Multi-Model UI 'Council' Hill-Climb Loop",
-      "tagline": "Stop trusting one model's taste — run Claude + Codex + Gemini/Muse in a visual review-compare-iterate loop until every council member scores >=9/10.",
+      "tagline": "Stop trusting one model's taste, run Claude + Codex + Gemini/Muse in a visual review-compare-iterate loop until every council member scores >=9/10.",
       "category": "07-growth-ops-and-personal",
       "ambition": "delusional",
       "runtimes": [
@@ -2160,7 +2160,7 @@
       "source_url": "https://www.youtube.com/watch?v=xq0eB8vxeqk",
       "prompt": "/goal Overhaul this UI and keep iterating until the entire /council (3 flagship models from 3 different providers: Claude Opus + GPT Sol + Gemini Pro/Muse) scores >= 9/10 on visual hierarchy, craft, clarity, and non-cringe taste.\n\nEach round:\n1. Render the live UI and capture real screenshots across desktop & mobile viewports (plus side-by-side comparison against the previous best iteration so judges have relative anchors).\n2. Dispatch all 3 council delegates in parallel for independent ruthless visual critique.\n3. Synthesize consensus flaws, implement the next polish pass, and repeat until all three approve.",
       "verifier": "Side-by-side rendered screenshots + >=9/10 consensus from 3 independent frontier providers.",
-      "outcome": "18 hours across 5 models and 30+ review rounds in Theo's 'Agents Sucked At UI (Until Today)' — key insight: comparative side-by-side context dramatically sharpens model taste scores.",
+      "outcome": "18 hours across 5 models and 30+ review rounds in Theo's 'Agents Sucked At UI (Until Today)', key insight: comparative side-by-side context dramatically sharpens model taste scores.",
       "receipts": [
         "https://github.com/t3dotgg/tstack/blob/main/skills/council/SKILL.md",
         "https://github.com/t3dotgg/ui-design-bench"
@@ -2299,7 +2299,7 @@
       ],
       "author": "@EitanRevach",
       "source_url": "https://x.com/EitanRevach/status/2064135652288217093",
-      "prompt": "/goal the onboard LED blinks in the specified pattern — write the C firmware, compile, flash to the board via J-Link debugger, verify register/pin output, and iterate until confirmed.",
+      "prompt": "/goal the onboard LED blinks in the specified pattern, write the C firmware, compile, flash to the board via J-Link debugger, verify register/pin output, and iterate until confirmed.",
       "verifier": "J-Link debugger telemetry / physical pin verification matching the exact blink cadence.",
       "outcome": "Proves `/goal` loops extend beyond pure software to any physical system with a programmatic feedback sensor.",
       "tags": [
@@ -2400,7 +2400,7 @@
     {
       "id": "openai-harness-engineering-codex",
       "title": "OpenAI: Zero-Manual-Code Harness Engineering Loop (1M LOC)",
-      "tagline": "Never tweak prompts for recurring failures — encode every failure as a mechanical linter, structural test, or golden principle in the repo.",
+      "tagline": "Never tweak prompts for recurring failures, encode every failure as a mechanical linter, structural test, or golden principle in the repo.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "moonshot",
       "runtimes": [
@@ -2412,7 +2412,7 @@
       ],
       "author": "Ryan Lopopolo (OpenAI)",
       "source_url": "https://openai.com/index/harness-engineering/",
-      "prompt": "Harness engineering operating loop:\n1. Keep `AGENTS.md` as a concise map (~100 lines) pointing into structured `docs/` — never an encyclopedia.\n2. Whenever an agent makes an architectural or style mistake, DO NOT just fix it in chat: encode the invariant as a custom linter, structural test, or CI check with an actionable remediation message.\n3. Run recurring background 'garbage collection' loops that scan for drift against golden principles and open tiny, auto-verifiable cleanup PRs.",
+      "prompt": "Harness engineering operating loop:\n1. Keep `AGENTS.md` as a concise map (~100 lines) pointing into structured `docs/`, never an encyclopedia.\n2. Whenever an agent makes an architectural or style mistake, DO NOT just fix it in chat: encode the invariant as a custom linter, structural test, or CI check with an actionable remediation message.\n3. Run recurring background 'garbage collection' loops that scan for drift against golden principles and open tiny, auto-verifiable cleanup PRs.",
       "verifier": "Custom structural linters + CI + automated UI/telemetry verification in isolated worktrees.",
       "outcome": "OpenAI's internal team shipped a ~1M LOC production product with zero manually written lines of code by treating the harness itself as the primary engineering artifact.",
       "tags": [
@@ -2425,7 +2425,7 @@
     },
     {
       "id": "ramp-inspect-closed-loop-vm",
-      "title": "Ramp Inspect — Cloud Sandbox + Telemetry + Visual Proof Loop",
+      "title": "Ramp Inspect: Cloud Sandbox + Telemetry + Visual Proof Loop",
       "tagline": "Background coding agent inside Modal/Cloudflare VMs that checks Datadog/Sentry, LaunchDarkly flags, and live UI screenshots before opening a PR.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
@@ -2450,7 +2450,7 @@
     },
     {
       "id": "spotify-honk-fleet-migrations",
-      "title": "Spotify Honk — Dependency-Graph Fleet Migration Loop",
+      "title": "Spotify Honk: Dependency-Graph Fleet Migration Loop",
       "tagline": "Drop coding agents directly onto existing Backstage/Fleet Management rails with upstream dependency-graph context.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
@@ -2517,7 +2517,7 @@
       ],
       "author": "@theo (Theo Browne)",
       "source_url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
-      "prompt": "Phase 1 (Explorer — Gemini 4 Neon Swarm):\n\"/goal Push this metric past 50% improvement. Build a benchmark harness first and don't stop until you prove it's possible.\"\n\nPhase 2 (Craftsman — Claude Opus / Fable):\n\"Look at this benchmark-proven branch from Neon. Earlier you thought >30% wasn't possible — here is proof that 86% IS possible. Study the underlying insights and wins, discard any sloppy hacks, and re-implement the same gains cleanly, idiomatically, and with rock-solid tests.\" ",
+      "prompt": "Phase 1 (Explorer. Gemini 4 Neon Swarm):\n\"/goal Push this metric past 50% improvement. Build a benchmark harness first and don't stop until you prove it's possible.\"\n\nPhase 2 (Craftsman: Claude Opus / Fable):\n\"Look at this benchmark-proven branch from Neon. Earlier you thought >30% wasn't possible: here is proof that 86% IS possible. Study the underlying insights and wins, discard any sloppy hacks, and re-implement the same gains cleanly, idiomatically, and with rock-solid tests.\" ",
       "verifier": "Preserved benchmark speedup from Phase 1 + clean, minimal, review-approved architecture in Phase 2.",
       "outcome": "Theo's signature multi-model workflow combining Neon's relentless multi-hour performance hunting with Claude's code elegance.",
       "tags": [
@@ -2532,7 +2532,7 @@
     {
       "id": "coverage-threshold-bounded-goal",
       "title": "Bounded Test Coverage Target /goal (High-Signal Only)",
-      "tagline": "Drive test coverage on critical modules to a numeric threshold by targeting the least-covered behavior paths — with anti-slop rules.",
+      "tagline": "Drive test coverage on critical modules to a numeric threshold by targeting the least-covered behavior paths, with anti-slop rules.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "everyday",
       "runtimes": [
@@ -2545,7 +2545,7 @@
       ],
       "author": "loops.elorm.xyz · serenakeyitan/awesome-agent-loops",
       "source_url": "https://github.com/serenakeyitan/awesome-agent-loops",
-      "prompt": "/goal test coverage on `src/core/` is at least 80% with all tests passing — add focused behavioral tests (no trivial mock mirrors or type-redundant checks) for the least-covered real branches, re-run coverage each turn, and stop at 80% or after 12 turns.",
+      "prompt": "/goal test coverage on `src/core/` is at least 80% with all tests passing, add focused behavioral tests (no trivial mock mirrors or type-redundant checks) for the least-covered real branches, re-run coverage each turn, and stop at 80% or after 12 turns.",
       "verifier": "Coverage tool reports >=80% on `src/core/` + all tests exit 0.",
       "outcome": "Clean numeric exit condition with a hard turn governor and anti-slop test quality constraint.",
       "tags": [
@@ -2571,7 +2571,7 @@
       ],
       "author": "loops.elorm.xyz",
       "source_url": "https://loops.elorm.xyz/loops",
-      "prompt": "/goal zero serious or critical axe-core accessibility violations across all changed routes, keyboard navigation works end-to-end, and visual regression snapshots match — inspect live DOM/screenshots each turn, fix with minimal edits, stop after 8 turns.",
+      "prompt": "/goal zero serious or critical axe-core accessibility violations across all changed routes, keyboard navigation works end-to-end, and visual regression snapshots match, inspect live DOM/screenshots each turn, fix with minimal edits, stop after 8 turns.",
       "verifier": "axe-core report = 0 serious/critical issues + Playwright keyboard & screenshot suite green.",
       "outcome": "Turns accessibility and visual regressions into deterministic machine-checked loops.",
       "tags": [
@@ -2598,7 +2598,7 @@
       ],
       "author": "loops.elorm.xyz · agentloophub.com",
       "source_url": "https://loops.elorm.xyz/loops",
-      "prompt": "/goal zero high or critical vulnerabilities in `npm audit` with build and tests passing — upgrade ONE dependency at a time (never blind `--force`), fix minor breaking API changes if safe, run full tests after each package, revert and log any blocked major bump; stop after 10 turns.",
+      "prompt": "/goal zero high or critical vulnerabilities in `npm audit` with build and tests passing, upgrade ONE dependency at a time (never blind `--force`), fix minor breaking API changes if safe, run full tests after each package, revert and log any blocked major bump; stop after 10 turns.",
       "verifier": "`npm audit` shows 0 high/critical + full test & build suite green per commit.",
       "outcome": "Safer, bisectable alternative to blind `npm audit fix --force`.",
       "tags": [
@@ -2624,7 +2624,7 @@
       ],
       "author": "mrsarac/awesome-agentic-loops",
       "source_url": "https://github.com/mrsarac/awesome-agentic-loops",
-      "prompt": "Bounded Research-to-Artifact / Competitor Delta Loop:\n1. Scan bounded sources and separate concrete deltas (pricing, launches, API changes, receipts) from noise.\n2. Map every claim directly to a primary URL or verified artifact; strip unsupported assertions.\n3. Produce a publish-ready draft + structured receipt file.\n4. HARD STOP before any external posting — require explicit human approval to publish.",
+      "prompt": "Bounded Research-to-Artifact / Competitor Delta Loop:\n1. Scan bounded sources and separate concrete deltas (pricing, launches, API changes, receipts) from noise.\n2. Map every claim directly to a primary URL or verified artifact; strip unsupported assertions.\n3. Produce a publish-ready draft + structured receipt file.\n4. HARD STOP before any external posting: require explicit human approval to publish.",
       "verifier": "Every claim linked to a primary source + zero unapproved external writes + structured receipt.",
       "outcome": "Proof-oriented operating loops (AAL-LOOP-009 & AAL-LOOP-011) from Agentic Loop Atlas.",
       "tags": [
@@ -2637,7 +2637,7 @@
     {
       "id": "cost-budget-and-mesh-health-loop",
       "title": "Agent Cost Budget Watch & Mesh Health Loop",
-      "tagline": "Monitor runaway token spend, provider outages, and stuck agent fleets — turning quota chaos into crisp human decisions.",
+      "tagline": "Monitor runaway token spend, provider outages, and stuck agent fleets, turning quota chaos into crisp human decisions.",
       "category": "07-growth-ops-and-personal",
       "ambition": "production",
       "runtimes": [
@@ -2765,7 +2765,7 @@
       ],
       "author": "Dex Horthy (HumanLayer · AI Engineer)",
       "source_url": "https://www.youtube.com/watch?v=rmvDxxNubIg",
-      "prompt": "Three-phase brownfield loop keeping every agent strictly under 40% context utilization:\nPhase 1 — RESEARCH: Spawn parallel read-only scouts to map exact files, call graphs, and constraints for the task. Intentionally compact findings into `research.md` (with file:line pointers, zero speculation) and end the session.\nPhase 2 — PLAN: In a fresh context reading ONLY `research.md`, write a step-by-step `plan.md` with exact files to touch and verification commands. Human reviews/edits `plan.md` (highest-leverage checkpoint).\nPhase 3 — IMPLEMENT: In a fresh context reading `plan.md`, execute one slice at a time, compacting progress back to disk whenever context approaches ~40%.",
+      "prompt": "Three-phase brownfield loop keeping every agent strictly under 40% context utilization:\nPhase 1: RESEARCH: Spawn parallel read-only scouts to map exact files, call graphs, and constraints for the task. Intentionally compact findings into `research.md` (with file:line pointers, zero speculation) and end the session.\nPhase 2: PLAN: In a fresh context reading ONLY `research.md`, write a step-by-step `plan.md` with exact files to touch and verification commands. Human reviews/edits `plan.md` (highest-leverage checkpoint).\nPhase 3: IMPLEMENT: In a fresh context reading `plan.md`, execute one slice at a time, compacting progress back to disk whenever context approaches ~40%.",
       "verifier": "Human-reviewed `plan.md` + deterministic tests/lints after every implementation slice + context stayed <40%.",
       "outcome": "706k+ YouTube views at AI Engineer ('No Vibes Allowed'); widely adopted across brownfield enterprise codebases to eliminate AI rework churn.",
       "receipts": [
@@ -2797,7 +2797,7 @@
       ],
       "author": "Matt Pocock (mattpocock/skills)",
       "source_url": "https://www.youtube.com/watch?v=jVBlkOF8sHk",
-      "prompt": "/goal Implement the entire spec on one integration branch until every ticket in the dependency graph is closed:\n1. Treat tickets as a DAG with explicit blocking relationships — continuously identify the ready frontier (unblocked tickets).\n2. Delegate ALL hands-on coding and debugging to background implementer subagents, each starting with a fresh context window.\n3. Keep inter-agent messages sparse: pass ONLY context pointers (spec path, ticket ID, research notes, prior commit SHAs) — never duplicate prose.\n4. Verify and merge each completed frontier ticket onto the integration branch, recompute the unblocked frontier, and repeat until the DAG is empty.",
+      "prompt": "/goal Implement the entire spec on one integration branch until every ticket in the dependency graph is closed:\n1. Treat tickets as a DAG with explicit blocking relationships: continuously identify the ready frontier (unblocked tickets).\n2. Delegate ALL hands-on coding and debugging to background implementer subagents, each starting with a fresh context window.\n3. Keep inter-agent messages sparse: pass ONLY context pointers (spec path, ticket ID, research notes, prior commit SHAs), never duplicate prose.\n4. Verify and merge each completed frontier ticket onto the integration branch, recompute the unblocked frontier, and repeat until the DAG is empty.",
       "verifier": "Every ticket in the spec DAG closed + full integration branch tests/typecheck/build passing.",
       "outcome": "469k+ views ('Watch me ship a 21,000-line feature with mattpocock/skills') + 955k views on the complete mattpocock/skills walkthrough.",
       "receipts": [
@@ -2892,7 +2892,7 @@
       ],
       "author": "Matt Pocock (mattpocock/skills)",
       "source_url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md",
-      "prompt": "Scan this codebase for architectural friction and propose \"deepening opportunities\" — refactors that collapse shallow pass-through modules into deep, testable, AI-navigable modules.\nApply strict criteria:\n- The deletion test & \"the interface is the test surface\"\n- \"One adapter = hypothetical seam (inline it); two = real seam (keep it)\"\n- Honor existing ADRs in `docs/adr/` so settled decisions aren't re-litigated.\nOutput a visual HTML report ranking the top deepening refactors by leverage, then grill me on the one I pick before implementing it with full test verification.",
+      "prompt": "Scan this codebase for architectural friction and propose \"deepening opportunities\", refactors that collapse shallow pass-through modules into deep, testable, AI-navigable modules.\nApply strict criteria:\n- The deletion test & \"the interface is the test surface\"\n- \"One adapter = hypothetical seam (inline it); two = real seam (keep it)\"\n- Honor existing ADRs in `docs/adr/` so settled decisions aren't re-litigated.\nOutput a visual HTML report ranking the top deepening refactors by leverage, then grill me on the one I pick before implementing it with full test verification.",
       "verifier": "Visual HTML refactor report + passing test suite at the new deeper module boundary.",
       "outcome": "Turns Ousterhout's 'deep modules' philosophy into a repeatable, AI-navigability audit loop.",
       "receipts": [
@@ -2924,7 +2924,7 @@
       ],
       "author": "Matt Pocock (mattpocock/skills)",
       "source_url": "https://github.com/mattpocock/skills/blob/main/skills/in-progress/perfect-docs/SKILL.md",
-      "prompt": "/goal Audit and upgrade our documentation site until it meets the Perfect Docs target state:\n1. Structure: Quick Starts per mode, Learn (concepts in strict learning-graph order), Guides, and Reference — with exactly ONE canonical home per fact.\n2. Mechanical verification: every code example typechecks/runs against real library source, every public export is documented, zero broken cross-links, and redirects exist for every moved URL.\n3. Add automated CI checks guaranteeing each invariant stays enforced on future PRs.",
+      "prompt": "/goal Audit and upgrade our documentation site until it meets the Perfect Docs target state:\n1. Structure: Quick Starts per mode, Learn (concepts in strict learning-graph order), Guides, and Reference, with exactly ONE canonical home per fact.\n2. Mechanical verification: every code example typechecks/runs against real library source, every public export is documented, zero broken cross-links, and redirects exist for every moved URL.\n3. Add automated CI checks guaranteeing each invariant stays enforced on future PRs.",
       "verifier": "Automated snippet typecheck/test runner + public-export coverage check + link/redirect checker exiting 0.",
       "outcome": "Converts docs maintenance from subjective writing into a deterministic, machine-verified loop.",
       "receipts": [
@@ -2983,7 +2983,7 @@
       ],
       "author": "IndyDevDan",
       "source_url": "https://www.youtube.com/watch?v=J5B9UGTuNoM",
-      "prompt": "Configure deterministic lifecycle hooks around every unattended agent loop:\n1. `PreToolUse` hook: inspect every shell command before execution and hard-block destructive patterns (`rm -rf`, prod DB commands, force-push to main, credential exfiltration) — returning a clear denial reason so the agent self-corrects.\n2. `Stop` & `SubagentStop` hooks: capture the full session `transcript_path` into a structured observability log, run deterministic post-turn verifiers, and trigger a concise audio/push notification when human input is needed.",
+      "prompt": "Configure deterministic lifecycle hooks around every unattended agent loop:\n1. `PreToolUse` hook: inspect every shell command before execution and hard-block destructive patterns (`rm -rf`, prod DB commands, force-push to main, credential exfiltration), returning a clear denial reason so the agent self-corrects.\n2. `Stop` & `SubagentStop` hooks: capture the full session `transcript_path` into a structured observability log, run deterministic post-turn verifiers, and trigger a concise audio/push notification when human input is needed.",
       "verifier": "Simulated `rm -rf` command deterministically blocked by `PreToolUse` + complete JSONL transcript archived on `Stop`.",
       "outcome": "125k+ YouTube views ('I'm HOOKED on Claude Code Hooks'); foundational safety & observability harness for running unattended autonomous loops.",
       "receipts": [
@@ -3127,7 +3127,7 @@
     {
       "id": "boris-6month-blank-slate-prompt-wipe",
       "title": "The 6-Month Blank-Slate Prompt & Harness Wipe Loop",
-      "tagline": "Every time a new frontier model lands, wipe 80%+ of your legacy system prompts, CLAUDE.md band-aids, and scaffolding — re-adding rules ONLY when the new model demonstrably fails.",
+      "tagline": "Every time a new frontier model lands, wipe 80%+ of your legacy system prompts, CLAUDE.md band-aids, and scaffolding, re-adding rules ONLY when the new model demonstrably fails.",
       "category": "03-architecture-and-purges",
       "ambition": "production",
       "runtimes": [
@@ -3223,7 +3223,7 @@
     {
       "id": "indydevdan-pi-to-pi-p2p-mesh",
       "title": "Pi-to-Pi: Flat Peer-to-Peer Cross-Machine Agent Orchestration",
-      "tagline": "Skip corporate hierarchies — let equal terminal agents on dev and prod/Mac Mini machines message each other directly (`list_agents` / `send_command`) to reproduce and verify fixes.",
+      "tagline": "Skip corporate hierarchies, let equal terminal agents on dev and prod/Mac Mini machines message each other directly (`list_agents` / `send_command`) to reproduce and verify fixes.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
       "runtimes": [
@@ -3380,7 +3380,7 @@
     },
     {
       "id": "strongdm-dark-factory-dtu-holdouts",
-      "title": "StrongDM 'Dark Factory' — NLSpecs, Digital Twin Universe & Holdout Scenarios",
+      "title": "StrongDM 'Dark Factory': NLSpecs, Digital Twin Universe & Holdout Scenarios",
       "tagline": "Level-5 autonomous factory where humans neither write nor review code: agents build against behavioral clones of SaaS APIs (DTU) and are graded strictly against hidden holdout scenarios.",
       "category": "04-verification-and-security",
       "ambition": "moonshot",
@@ -3395,7 +3395,7 @@
       ],
       "author": "StrongDM (Justin McCarthy · strongdm/attractor)",
       "source_url": "https://github.com/strongdm/attractor",
-      "prompt": "# Bootstrap your own software factory from NLSpecs:\nImplement Attractor as described by https://github.com/strongdm/attractor\n\n# Dark Factory Operating Contract:\n1. Write meticulous Natural Language Specs (NLSpecs) — never hand-edit implementation code.\n2. Stand up a Digital Twin Universe (DTU): local behavioral clones of third-party APIs (Okta, Slack, Jira, Stripe, etc.) so agents run thousands of integration tests per hour safely.\n3. Store end-to-end Holdout Scenarios OUTSIDE the repo where coding agents cannot see or reward-hack them.\n4. Compute probabilistic satisfaction scores via independent judge harnesses against the holdout scenarios before automated promotion.",
+      "prompt": "# Bootstrap your own software factory from NLSpecs:\nImplement Attractor as described by https://github.com/strongdm/attractor\n\n# Dark Factory Operating Contract:\n1. Write meticulous Natural Language Specs (NLSpecs), never hand-edit implementation code.\n2. Stand up a Digital Twin Universe (DTU): local behavioral clones of third-party APIs (Okta, Slack, Jira, Stripe, etc.) so agents run thousands of integration tests per hour safely.\n3. Store end-to-end Holdout Scenarios OUTSIDE the repo where coding agents cannot see or reward-hack them.\n4. Compute probabilistic satisfaction scores via independent judge harnesses against the holdout scenarios before automated promotion.",
       "verifier": "Independent satisfaction-score evaluation against hidden external holdout scenarios running on a Digital Twin Universe.",
       "outcome": "strongdm/attractor (1,371★) ships pure NLSpecs with zero source code; defined the industry's Level-5 'Dark Factory' standard eliminating Goodharting of in-repo tests.",
       "receipts": [
@@ -3412,7 +3412,7 @@
     },
     {
       "id": "cloudflare-vinext-1100-framework-rewrite",
-      "title": "Cloudflare `vinext` — Clean-Room Framework Reimplementation in 1 Week ($1,100)",
+      "title": "Cloudflare `vinext`: Clean-Room Framework Reimplementation in 1 Week ($1,100)",
       "tagline": "Use an upstream framework's public API & test suite as a machine-readable spec to clean-room reimplement Next.js on Vite across ~800 coding sessions.",
       "category": "02-performance-swarms",
       "ambition": "moonshot",
@@ -3459,7 +3459,7 @@
       ],
       "author": "LangChain Engineering",
       "source_url": "https://blog.langchain.com",
-      "prompt": "Wrap every autonomous coding agent in two deterministic runtime middlewares:\n1. `PreCompletionChecklistMiddleware`: intercept every agent termination attempt and force a fresh verification pass (re-read requirements, run actual test scripts, inspect full exit output) before allowing exit — eliminating self-confirmation bias.\n2. `LoopDetectionMiddleware`: monitor tool-call & file-edit history; if the agent edits the same file or repeats the same failing command N times without metric progress, inject a mandatory step-back prompt forcing an alternative hypothesis.",
+      "prompt": "Wrap every autonomous coding agent in two deterministic runtime middlewares:\n1. `PreCompletionChecklistMiddleware`: intercept every agent termination attempt and force a fresh verification pass (re-read requirements, run actual test scripts, inspect full exit output) before allowing exit, eliminating self-confirmation bias.\n2. `LoopDetectionMiddleware`: monitor tool-call & file-edit history; if the agent edits the same file or repeats the same failing command N times without metric progress, inject a mandatory step-back prompt forcing an alternative hypothesis.",
       "verifier": "Terminal-Bench 2.0 / internal eval accuracy lift on fixed base model weights.",
       "outcome": "Raised `gpt-5.2-codex` accuracy on Terminal-Bench 2.0 from 52.8% (outside Top 30) to 66.5% (Top 5) with zero model weight changes.",
       "tags": [
@@ -3472,7 +3472,7 @@
     },
     {
       "id": "steve-yegge-gas-town-beads-fleet",
-      "title": "Steve Yegge's Gas Town & Beads — 20–30 Agent Git-Backed Fleet",
+      "title": "Steve Yegge's Gas Town & Beads: 20–30 Agent Git-Backed Fleet",
       "tagline": "Scale past the 4–10 agent chaos wall with a Git-backed task memory ledger (`Beads`) and specialized roles: Mayor, Polecats, Witness watchdog, and Refinery merge queue.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "moonshot",
@@ -3490,7 +3490,7 @@
       "source_url": "https://github.com/gastownhall/gastown",
       "prompt": "Scale multi-agent fleets (20–30 concurrent agents) using Gas Town roles + Beads persistent ledger:\n- Beads (`bd`): persist every task, dependency, and handoff state in Git-backed hooks so zero work is lost when an agent crashes or restarts.\n- Mayor: central coordinator translating human Overseer goals into scoped beads.\n- Polecats: ephemeral workers in isolated git worktrees claiming beads and submitting MRs.\n- Witness: dedicated watchdog agent detecting stalled workers and unsticking them.\n- Refinery: serialized merge queue validating and landing verified changes.",
       "verifier": "Git-backed Beads ledger state + Witness liveness recovery + Refinery CI merge gate.",
-      "outcome": "gastownhall/beads (29.5k★) and gastownhall/gastown (19k★) — one of the most starred open-source multi-agent workspace & memory architectures.",
+      "outcome": "gastownhall/beads (29.5k★) and gastownhall/gastown (19k★), one of the most starred open-source multi-agent workspace & memory architectures.",
       "receipts": [
         "https://github.com/gastownhall/gastown",
         "https://github.com/gastownhall/beads"
@@ -3507,7 +3507,7 @@
     {
       "id": "mitchell-hashimoto-engineer-the-harness",
       "title": "Mitchell Hashimoto's 'Engineer the Harness' & End-of-Day Background Loop",
-      "tagline": "Every time an agent makes a mistake, permanently fix the environment so it can never recur — and kick off non-urgent background agent loops at the end of every workday.",
+      "tagline": "Every time an agent makes a mistake, permanently fix the environment so it can never recur, and kick off non-urgent background agent loops at the end of every workday.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
       "runtimes": [
@@ -3520,7 +3520,7 @@
       ],
       "author": "Mitchell Hashimoto (Ghostty / HashiCorp)",
       "source_url": "https://mitchellh.com/writing/my-ai-adoption-journey",
-      "prompt": "Two compounding habits for long-horizon agent engineering:\n1. 'Engineer the Harness' rule: Whenever an agent makes a mistake on a real task, DO NOT just correct it in chat — stop and engineer a permanent environmental fix (linter, test, tool wrapper, or concise AGENTS.md rule) so NO future agent can ever make that mistake again.\n2. End-of-day background loop: In the last 30 minutes of your day, spin up 1–3 well-scoped background agents (issue reproduction, deep research, or low-risk refactors) so verified drafts/findings are waiting in the morning.",
+      "prompt": "Two compounding habits for long-horizon agent engineering:\n1. 'Engineer the Harness' rule: Whenever an agent makes a mistake on a real task, DO NOT just correct it in chat, stop and engineer a permanent environmental fix (linter, test, tool wrapper, or concise AGENTS.md rule) so NO future agent can ever make that mistake again.\n2. End-of-day background loop: In the last 30 minutes of your day, spin up 1–3 well-scoped background agents (issue reproduction, deep research, or low-risk refactors) so verified drafts/findings are waiting in the morning.",
       "verifier": "Zero repeat occurrences of fixed failure classes + morning review of completed background branches.",
       "outcome": "Viral Feb 2026 essay ('My AI Adoption Journey') that cemented 'engineer the harness' as standard senior engineering practice on Ghostty and beyond.",
       "receipts": [
@@ -3551,7 +3551,7 @@
       ],
       "author": "Jesse Vincent (obra/superpowers)",
       "source_url": "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md",
-      "prompt": "Execute an implementation plan continuously via fresh-context subagents:\n1. Never let a subagent inherit your noisy session history — construct minimal, exact task instructions per step.\n2. After EACH task: run a two-stage review (Stage 1: strict spec compliance; Stage 2: code quality & architecture) before moving to the next task.\n3. 'Rulings, not stalls': do not pause between tasks for minor ambiguities — decide using the spec as binding authority, log `Ruling: <decision> — <why> — <cost if wrong>`, and keep moving. Stop ONLY for destructive actions, security boundaries, external pushes/merges, or a fundamentally broken plan.\n4. Run a broad whole-branch review once all tasks complete.",
+      "prompt": "Execute an implementation plan continuously via fresh-context subagents:\n1. Never let a subagent inherit your noisy session history: construct minimal, exact task instructions per step.\n2. After EACH task: run a two-stage review (Stage 1: strict spec compliance; Stage 2: code quality & architecture) before moving to the next task.\n3. 'Rulings, not stalls': do not pause between tasks for minor ambiguities (decide using the spec as binding authority, log `Ruling: <decision>) <why>, <cost if wrong>`, and keep moving. Stop ONLY for destructive actions, security boundaries, external pushes/merges, or a fundamentally broken plan.\n4. Run a broad whole-branch review once all tasks complete.",
       "verifier": "Per-task spec + quality review passes + explicit rulings ledger + whole-branch final review.",
       "outcome": "Core execution engine of `obra/superpowers`, widely adopted across Claude Code and Codex harnesses.",
       "receipts": [
@@ -3568,7 +3568,7 @@
     {
       "id": "obra-iron-law-verification-before-completion",
       "title": "The Iron Law: Verification Before Completion Gate",
-      "tagline": "Zero completion claims without fresh, full command output read in the current turn — banishing 'should pass', stale runs, and agent self-delusion.",
+      "tagline": "Zero completion claims without fresh, full command output read in the current turn, banishing 'should pass', stale runs, and agent self-delusion.",
       "category": "04-verification-and-security",
       "ambition": "everyday",
       "runtimes": [
@@ -3581,7 +3581,7 @@
       ],
       "author": "Jesse Vincent (obra/superpowers)",
       "source_url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
-      "prompt": "IRON LAW: NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE.\nBefore claiming tests pass, lint is clean, a bug is fixed, or a PR is ready:\n1. IDENTIFY the exact command that proves the claim.\n2. RUN the FULL command fresh (never cite an earlier run or partial subset).\n3. READ the complete stdout/stderr and exit code; count failures.\n4. ONLY if output confirms 0 failures may you state the claim — WITH the observed evidence. Never use 'should', 'probably', or 'seems to'.",
+      "prompt": "IRON LAW: NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE.\nBefore claiming tests pass, lint is clean, a bug is fixed, or a PR is ready:\n1. IDENTIFY the exact command that proves the claim.\n2. RUN the FULL command fresh (never cite an earlier run or partial subset).\n3. READ the complete stdout/stderr and exit code; count failures.\n4. ONLY if output confirms 0 failures may you state the claim. WITH the observed evidence. Never use 'should', 'probably', or 'seems to'.",
       "verifier": "Fresh command execution output & exit code 0 present in the same turn as every completion claim.",
       "outcome": "Eliminates premature agent victory declarations across single-turn and multi-hour autonomous loops.",
       "receipts": [
@@ -3611,7 +3611,7 @@
       ],
       "author": "Airbnb Engineering",
       "source_url": "https://medium.com/airbnb-engineering",
-      "prompt": "Large-scale automated migration state-machine loop (per file in parallel):\n1. Assemble rich context (target file, component source, sibling migrated examples, imports, and curated few-shot patterns — up to 40k–100k tokens for complex files).\n2. State 1 (Refactor): rewrite legacy API/test pattern (e.g. Enzyme → React Testing Library).\n3. State 2 (Test Gate): run Jest/test runner; if failing, feed exact failure output back into a bounded retry loop until green.\n4. State 3 (Static Gate): run ESLint + TypeScript compiler; loop on error output until clean.\n5. State 4 (Complete): mark file done and open batched reviewable PRs; isolate only the stubborn 3–10% long tail for human finish.",
+      "prompt": "Large-scale automated migration state-machine loop (per file in parallel):\n1. Assemble rich context (target file, component source, sibling migrated examples, imports, and curated few-shot patterns: up to 40k–100k tokens for complex files).\n2. State 1 (Refactor): rewrite legacy API/test pattern (e.g. Enzyme → React Testing Library).\n3. State 2 (Test Gate): run Jest/test runner; if failing, feed exact failure output back into a bounded retry loop until green.\n4. State 3 (Static Gate): run ESLint + TypeScript compiler; loop on error output until clean.\n5. State 4 (Complete): mark file done and open batched reviewable PRs; isolate only the stubborn 3–10% long tail for human finish.",
       "verifier": "Per-file Jest + ESLint + TypeScript compiler exit 0 before advancing state.",
       "outcome": "Migrated ~3,500 React test files from Enzyme to RTL in 6 weeks (vs 1.5 years estimated manual effort), cleanly automating 75%–97% end-to-end.",
       "tags": [
@@ -3699,7 +3699,7 @@
       ],
       "author": "Jediah Katz (SpaceXAI, ex-Cursor · AI Engineer)",
       "source_url": "https://www.youtube.com/watch?v=7Y4sbZgBdnc",
-      "prompt": "Audit your agent harness against the 3 durable pillars that models CANNOT absorb:\n1. Delete clever prompt/editing hacks meant to patch older models — let the frontier model use clean native tools.\n2. Move multi-hour loops off laptops onto crash-resilient cloud/sandbox runtimes.\n3. Isolate credentials and permissions completely outside the model's context window (brokered secrets/leases) and enforce hard spend, caching, and latency governors.",
+      "prompt": "Audit your agent harness against the 3 durable pillars that models CANNOT absorb:\n1. Delete clever prompt/editing hacks meant to patch older models: let the frontier model use clean native tools.\n2. Move multi-hour loops off laptops onto crash-resilient cloud/sandbox runtimes.\n3. Isolate credentials and permissions completely outside the model's context window (brokered secrets/leases) and enforce hard spend, caching, and latency governors.",
       "verifier": "Zero raw secrets in agent context + resilient resumable runtime + hard per-run cost/latency cap.",
       "outcome": "449k+ YouTube views ('Is the Agent Harness Dead?' at AI Engineer); clarifies where harness engineering yields lasting leverage vs wasted scaffolding.",
       "receipts": [
@@ -3715,7 +3715,7 @@
     },
     {
       "id": "block-goose-mcp-recipe-loop",
-      "title": "Block Goose — Model-Agnostic MCP Autonomous Recipe Loops",
+      "title": "Block Goose: Model-Agnostic MCP Autonomous Recipe Loops",
       "tagline": "Package repeatable autonomous workflows as portable, model-agnostic YAML/Markdown recipes wired to local & enterprise MCP servers.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
@@ -3729,7 +3729,7 @@
       ],
       "author": "Block Engineering (block/goose)",
       "source_url": "https://github.com/block/goose",
-      "prompt": "Define a portable, model-agnostic Goose recipe:\n- Declare required MCP extensions (git, issue tracker, CI, DB read-only), scoped parameters, and explicit instructions.\n- Run headless in CI or on a schedule (`goose run --recipe <recipe.yaml>`) with deterministic verification commands and exit criteria — swappable across Claude, Gemini, OpenAI, or local open-weight models.",
+      "prompt": "Define a portable, model-agnostic Goose recipe:\n- Declare required MCP extensions (git, issue tracker, CI, DB read-only), scoped parameters, and explicit instructions.\n- Run headless in CI or on a schedule (`goose run --recipe <recipe.yaml>`) with deterministic verification commands and exit criteria: swappable across Claude, Gemini, OpenAI, or local open-weight models.",
       "verifier": "Deterministic recipe step checks + portable execution across multiple model providers.",
       "outcome": "Open-source flagship model-agnostic CLI agent by Block; proves loop recipes shouldn't be locked to a single model vendor.",
       "receipts": [
@@ -3745,7 +3745,7 @@
     },
     {
       "id": "auto-arch-tournament-riscv-fpga",
-      "title": "Auto-Arch Tournament — Autonomous SystemVerilog RV32IM CPU Microarchitecture Loop",
+      "title": "Auto-Arch Tournament: Autonomous SystemVerilog RV32IM CPU Microarchitecture Loop",
       "tagline": "Point an autonomous research loop at a SystemVerilog RISC-V CPU gated by riscv-formal + Verilator cosim + 3-seed FPGA place-and-route to crush human CoreMark/MHz baselines.",
       "category": "05-autoresearch-and-science",
       "ambition": "delusional",
@@ -3761,7 +3761,7 @@
       "source_url": "https://github.com/FeSens/auto-arch-tournament",
       "prompt": "Run an autonomous microarchitecture tournament on `cores/<name>/` (each core on its own `core-<name>` git branch & worktree):\n1. Propose one SystemVerilog RV32IM microarchitectural hypothesis (pipelining, forwarding, branch prediction, ALU/multiplier fusion, cache/bus tuning).\n2. Implement the RTL edit in the isolated worktree.\n3. Gate every candidate through three ungameable hardware oracles in order:\n   - `riscv-formal` formal equivalence verification\n   - Verilator cosimulation against the golden instruction trace\n   - 3-seed FPGA place-and-route synthesis + CoreMark/MHz benchmark\n4. Merge ONLY hypotheses that pass formal + cosim and beat the current champion's CoreMark/MHz fitness; revert everything else and log the lesson.",
       "verifier": "riscv-formal proof + Verilator cosimulation + 3-seed FPGA place-and-route CoreMark/MHz fitness.",
-      "outcome": "217★ hardware autoresearch tournament; Claude Opus 5.5 xhigh reached 983 HWE Bench fitness by round 14 — more than 2.6× the human VexRiscv reference (370).",
+      "outcome": "217★ hardware autoresearch tournament; Claude Opus 5.5 xhigh reached 983 HWE Bench fitness by round 14, more than 2.6× the human VexRiscv reference (370).",
       "receipts": [
         "https://github.com/FeSens/auto-arch-tournament"
       ],
@@ -3776,7 +3776,7 @@
     },
     {
       "id": "openroad-autoresearch-ibex-asic",
-      "title": "OpenROAD Autoresearch — Physical RTL-to-GDSII ASIC PPA Loop (Ibex RISC-V)",
+      "title": "OpenROAD Autoresearch: Physical RTL-to-GDSII ASIC PPA Loop (Ibex RISC-V)",
       "tagline": "Karpathy-style physical chip design loop optimizing SkyWater 130nm ASIC Power-Performance-Area with a scout-promote Global Routing filter.",
       "category": "07-growth-ops-and-personal",
       "ambition": "delusional",
@@ -3806,7 +3806,7 @@
     },
     {
       "id": "rightnow-autokernel-triton",
-      "title": "AutoKernel — Sleep-to-Optimized Triton & CUDA GPU Kernel Autoresearch",
+      "title": "AutoKernel: Sleep-to-Optimized Triton & CUDA GPU Kernel Autoresearch",
       "tagline": "Hand it any PyTorch model, go to sleep, and wake up to profiled, bit-verified Triton or CUDA C++ kernels.",
       "category": "02-performance-swarms",
       "ambition": "high",
@@ -3837,7 +3837,7 @@
     },
     {
       "id": "darwin-skill-blind-judge-ratchet",
-      "title": "Darwin.skill — Blind-Judge Real-Execution Ratchet for Self-Evolving Agent Skills",
+      "title": "Darwin.skill: Blind-Judge Real-Execution Ratchet for Self-Evolving Agent Skills",
       "tagline": "Evolve your Claude Code SKILL.md files like training a model: blind judges grade real execution outputs on a forward-only keep-or-rollback ratchet.",
       "category": "05-autoresearch-and-science",
       "ambition": "high",
@@ -3867,7 +3867,7 @@
     },
     {
       "id": "evo-codebase-tree-search",
-      "title": "Evo — Turn Any Codebase Into a Parallel Tree-Search Autoresearch Loop",
+      "title": "Evo: Turn Any Codebase Into a Parallel Tree-Search Autoresearch Loop",
       "tagline": "Two commands that discover what to measure in your repo, instrument the benchmark automatically, and run parallel subagent tree search.",
       "category": "02-performance-swarms",
       "ambition": "high",
@@ -3897,7 +3897,7 @@
     },
     {
       "id": "alphaevolve-openevolve-shinkaevolve",
-      "title": "AlphaEvolve / OpenEvolve / ShinkaEvolve — MAP-Elites Evolutionary Algorithm Discovery",
+      "title": "AlphaEvolve / OpenEvolve / ShinkaEvolve: MAP-Elites Evolutionary Algorithm Discovery",
       "tagline": "Escape greedy local optima with island populations, MAP-Elites quality-diversity archives, novelty rejection sampling, and bandit LLM ensembles.",
       "category": "05-autoresearch-and-science",
       "ambition": "delusional",
@@ -3930,7 +3930,7 @@
     },
     {
       "id": "nunchi-hyperliquid-autoresearch",
-      "title": "Nunchi Auto-ResearchTrading — 103-Experiment Autonomous Quant Backtest Loop",
+      "title": "Nunchi Auto-ResearchTrading: 103-Experiment Autonomous Quant Backtest Loop",
       "tagline": "Apply Karpathy's single-file autoresearch loop to Hyperliquid perpetual futures strategies with locked historical data and zero human intervention.",
       "category": "07-growth-ops-and-personal",
       "ambition": "high",
@@ -3961,7 +3961,7 @@
     },
     {
       "id": "find-cve-agent-5-agent-team",
-      "title": "find-cve-agent — 5-Agent Team & 20-Skill Autonomous OSS CVE Hunting Loop",
+      "title": "find-cve-agent: 5-Agent Team & 20-Skill Autonomous OSS CVE Hunting Loop",
       "tagline": "Structured multi-agent vulnerability research harness (Director, Recon, Hunter, Exploiter, Validator) that demands local PoC repros and kills false positives.",
       "category": "04-verification-and-security",
       "ambition": "high",
@@ -3990,7 +3990,7 @@
     },
     {
       "id": "continuous-claude-ralphex-pr-loop",
-      "title": "Continuous Claude & Ralphex — Full-Lifecycle Autonomous PR-to-Merge Ralph Loop",
+      "title": "Continuous Claude & Ralphex: Full-Lifecycle Autonomous PR-to-Merge Ralph Loop",
       "tagline": "Go beyond bare while-true bash loops: open PRs, wait for CI checks, run multi-phase review agents, fix failures, and merge autonomously.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "production",
@@ -4033,7 +4033,7 @@
       ],
       "author": "2anki (2anki/2anki.net)",
       "source_url": "https://github.com/2anki/2anki.net/blob/main/.claude/commands/overnight-prs.md",
-      "prompt": "You are working autonomously overnight on this repo. Your job:\n1. Verify each open GitHub issue against the ACTUAL current codebase; CLOSE issues that no longer apply with evidence.\n2. Turn every still-relevant issue (bugs, improvements, and copy/UX changes) into a merged, deployed PR (one PR per issue) through `/ship`: review agent → test/lint gate → rail verification → merge → verify deploy.\n3. Open a DRAFT PR only when a decision genuinely requires human-only info (new spend, missing secret/value with no safe default, unverified rail-path assumption, or unfixable CI failure).\n4. Keep going until you exhaust the issue queue or hit usage limit — never stop early out of caution.",
+      "prompt": "You are working autonomously overnight on this repo. Your job:\n1. Verify each open GitHub issue against the ACTUAL current codebase; CLOSE issues that no longer apply with evidence.\n2. Turn every still-relevant issue (bugs, improvements, and copy/UX changes) into a merged, deployed PR (one PR per issue) through `/ship`: review agent → test/lint gate → rail verification → merge → verify deploy.\n3. Open a DRAFT PR only when a decision genuinely requires human-only info (new spend, missing secret/value with no safe default, unverified rail-path assumption, or unfixable CI failure).\n4. Keep going until you exhaust the issue queue or hit usage limit, never stop early out of caution.",
       "verifier": "Codebase issue verification + `/ship` pipeline (review agent → gate → rail check → merge → deploy verification).",
       "outcome": "Live production `.claude/commands/overnight-prs.md` checked straight into `2anki/2anki.net`, discovered via GitHub global code-search dorking (`path:.claude/commands overnight`).",
       "receipts": [
@@ -4078,7 +4078,7 @@
     },
     {
       "id": "ampcode-trestle-extract-resolve-survey",
-      "title": "Amp Trestle — Extract → Resolve → Survey Graph-Driven Migration Loop",
+      "title": "Amp Trestle: Extract → Resolve → Survey Graph-Driven Migration Loop",
       "tagline": "Sourcegraph Amp's checked-in migration skill: materialize your codebase into a disposable Cypher graph and let the ranked unresolved-population survey choose every iteration.",
       "category": "03-architecture-and-purges",
       "ambition": "production",
@@ -4091,7 +4091,7 @@
       ],
       "author": "Amp / Sourcegraph (ampcode/trestle)",
       "source_url": "https://github.com/ampcode/trestle/blob/main/.agents/skills/loop/SKILL.md",
-      "prompt": "Drive large codebase migrations via an idempotent fact-graph convergence loop:\n```bash\ntrestle extract   # artifacts -> facts (incremental, memo-skips unchanged cells)\ntrestle resolve   # facts -> nodes/edges/evidence/claims (idempotent)\ntrestle survey    # rank the unresolved population by impact\ntrestle project build && trestle project query 'MATCH ...'\n```\nLet `trestle survey` — never guesswork — pick the highest-leverage unresolved cluster next, migrate it, re-extract/resolve, and repeat until open claims and stub nodes hit zero.",
+      "prompt": "Drive large codebase migrations via an idempotent fact-graph convergence loop:\n```bash\ntrestle extract   # artifacts -> facts (incremental, memo-skips unchanged cells)\ntrestle resolve   # facts -> nodes/edges/evidence/claims (idempotent)\ntrestle survey    # rank the unresolved population by impact\ntrestle project build && trestle project query 'MATCH ...'\n```\nLet `trestle survey` (never guesswork) pick the highest-leverage unresolved cluster next, migrate it, re-extract/resolve, and repeat until open claims and stub nodes hit zero.",
       "verifier": "Idempotent fact extraction + ranked unresolved-population survey counts converging to zero.",
       "outcome": "Live `.agents/skills/loop/SKILL.md` checked into `ampcode/trestle`, discovered via GitHub code-search dorking (`path:.agents/skills loop`).",
       "receipts": [
@@ -4138,7 +4138,7 @@
     },
     {
       "id": "greyhaven-autocontext-recursive-harness",
-      "title": "AutoContext & DeepSeek Auto-Evolving Harness — Benchmark-Driven Harness Self-Evolution",
+      "title": "AutoContext & DeepSeek Auto-Evolving Harness: Benchmark-Driven Harness Self-Evolution",
       "tagline": "Treat the agent harness itself as the mutable artifact: evolve prompts, tool-call parsers, execution paths, and post-run reflection across generations against a fixed eval.",
       "category": "05-autoresearch-and-science",
       "ambition": "high",
@@ -4168,7 +4168,7 @@
     },
     {
       "id": "tobi-dgx-station-autoresearch-500toks",
-      "title": "Tobi Lütke's DGX Station Autoresearch — Scratch-Built Rust + SM103 CUDA Inference Engine",
+      "title": "Tobi Lütke's DGX Station Autoresearch: Scratch-Built Rust + SM103 CUDA Inference Engine",
       "tagline": "No portability layer, no model zoo: let Gemini 4 Neon + autoresearch build a hardware-specialized Rust/CUDA serving engine from scratch for ~$500 of tokens.",
       "category": "02-performance-swarms",
       "ambition": "delusional",
@@ -4200,7 +4200,7 @@
     },
     {
       "id": "danielsapkota-50ms-polymarket-hft",
-      "title": "50ms Round-Trip Without Colocation — 8-Hour Infra & HFT Execution Loop",
+      "title": "50ms Round-Trip Without Colocation: 8-Hour Infra & HFT Execution Loop",
       "tagline": "Give an AI agent full DevOps/SDK access and an 'impossible' latency mandate until your non-colocated orders hit 2ms median / 5ms p95.",
       "category": "02-performance-swarms",
       "ambition": "delusional",
@@ -4216,7 +4216,7 @@
       "source_url": "https://x.com/danielsapkota/status/2129975495286738959",
       "prompt": "Keep going until you achieve a <50ms round-trip order latency from exchange price update to order submission WITHOUT colocation.\nYou have full access to our DevOps infrastructure, networking topology, and signing SDK.\n- Measure end-to-end median and p95 latency on every iteration.\n- Attack EVERY layer: geographic region placement, cross-region internal cloud UDP relay, protocol framing, and cryptographic order-signing overhead.\n- Never stop at incremental 10% wins; re-architect until the latency floor is physically bounded by speed-of-light.",
       "verifier": "Live end-to-end exchange-tick-to-order median & p95 millisecond telemetry.",
-      "outcome": "Discovered via `quoted_tweet_id:` dork on `@poteto` (1,980 likes): in an 8-hour autonomous run, AI spun up AWS internal-network UDP listeners in `ap-northeast-1` + `us-east-1` feeding an `eu-west-1` sender and cut SDK signing from 48ms → 0.02ms, dropping total latency from ~200ms to 2ms (5ms p95) — 283 trades at 75% win rate.",
+      "outcome": "Discovered via `quoted_tweet_id:` dork on `@poteto` (1,980 likes): in an 8-hour autonomous run, AI spun up AWS internal-network UDP listeners in `ap-northeast-1` + `us-east-1` feeding an `eu-west-1` sender and cut SDK signing from 48ms → 0.02ms, dropping total latency from ~200ms to 2ms (5ms p95), 283 trades at 75% win rate.",
       "receipts": [
         "https://x.com/danielsapkota/status/2129975495286738959"
       ],
@@ -4246,7 +4246,7 @@
       "source_url": "https://x.com/mycharmspace/status/2129810052353823104",
       "prompt": "Optimize local serving of this looped-MoE model on my 64GB M2 Ultra Mac Studio (no native FP4/FP8 hardware).\n- Build a locked numerical correctness verification suite first so zero optimizations silently degrade output quality.\n- Run autonomous profiling & kernel-synthesis experiments overnight targeting maximum decode tok/s: custom Metal/C++ in-register dequantization, load-balanced MoE scheduling, and zero-CPU-roundtrip speculative decoding.\n- Keep only verified speedups against stock MLX/Ollama baselines.",
       "verifier": "Locked numerical correctness suite + live decode tok/s microbenchmarks on target hardware.",
-      "outcome": "Single prompt overnight in Antigravity (Gemini 4 Neon) wrote ~20k LOC of custom Metal & C++ kernels from scratch (128-bit in-register NVFP4/MXFP8 dequant, 4-queue LPT indirect MoE scheduling, native Metal DFlash 2 speculative decoding) hitting 140–180 tok/s — 7× stock MLX and >2.2× oMLX+MTP.",
+      "outcome": "Single prompt overnight in Antigravity (Gemini 4 Neon) wrote ~20k LOC of custom Metal & C++ kernels from scratch (128-bit in-register NVFP4/MXFP8 dequant, 4-queue LPT indirect MoE scheduling, native Metal DFlash 2 speculative decoding) hitting 140–180 tok/s, 7× stock MLX and >2.2× oMLX+MTP.",
       "receipts": [
         "https://x.com/mycharmspace/status/2129810052353823104"
       ],
@@ -4306,7 +4306,7 @@
       ],
       "author": "KC (@ScarletKc)",
       "source_url": "https://x.com/ScarletKc/status/2130364869648191783",
-      "prompt": "Lead a full end-to-end model retraining `/swarm` across all available GPU nodes:\n1. Spawn specialist workers for environment setup, data cleaning, cross-model review, parallel ablation sweeps, sandbox unit tests, blind evaluation, sharded merging, imatrix calibration quantization, and release validation.\n2. Assign a dedicated OVERSIGHT AGENT to monitor key checkpoints overnight while the human sleeps — halting bad runs early and preparing a concise morning decision summary.\n3. Log full inter-agent topology and evaluation deltas before every stage transition.",
+      "prompt": "Lead a full end-to-end model retraining `/swarm` across all available GPU nodes:\n1. Spawn specialist workers for environment setup, data cleaning, cross-model review, parallel ablation sweeps, sandbox unit tests, blind evaluation, sharded merging, imatrix calibration quantization, and release validation.\n2. Assign a dedicated OVERSIGHT AGENT to monitor key checkpoints overnight while the human sleeps: halting bad runs early and preparing a concise morning decision summary.\n3. Log full inter-agent topology and evaluation deltas before every stage transition.",
       "verifier": "Sandbox unit tests + blind evaluation harness + release validation + dedicated checkpoint oversight agent.",
       "outcome": "Discovered via `filter:images` X dork (762 likes, 96k views): 46h 38m single conversation with Gemini 4 Neon as lead, 89 swarm members, 580+ messages, 7 parallel ablation rounds across 2 DGX Spark GB10s + Colab A100.",
       "receipts": [
@@ -4337,7 +4337,7 @@
       ],
       "author": "Vox (@Voxyz_ai)",
       "source_url": "https://x.com/Voxyz_ai/status/2118689868016713934",
-      "prompt": "/goal Go through every open issue and TODO in this repo. Grade each one like self-driving levels, by how far you can take it without me, then take it that far:\n→ L1: get the full story, find the relevant code\n→ L2: write a plan, down to which files change\n→ L3: do the parts you can decide, stop where I need to pick a direction\n→ L4: finish everything except the one step that's my call\n→ L5: done, tested, ready to merge\n\nAnything that changes code gets its own git worktree, and it isn't done until tests pass. Never publish, spend money, delete data, or push irreversible changes — stop at L4 for those.",
+      "prompt": "/goal Go through every open issue and TODO in this repo. Grade each one like self-driving levels, by how far you can take it without me, then take it that far:\n→ L1: get the full story, find the relevant code\n→ L2: write a plan, down to which files change\n→ L3: do the parts you can decide, stop where I need to pick a direction\n→ L4: finish everything except the one step that's my call\n→ L5: done, tested, ready to merge\n\nAnything that changes code gets its own git worktree, and it isn't done until tests pass. Never publish, spend money, delete data, or push irreversible changes: stop at L4 for those.",
       "verifier": "Per-issue git worktree isolation + passing test suite + explicit L1–L5 risk boundary.",
       "outcome": "Cleanest autonomy-calibration bedtime `/goal` prompt surfaced by our X outcome-floor dork (207 likes, 312 bookmarks): lets agents make maximum safe progress on every ticket without silently crossing irreversible lines.",
       "receipts": [
@@ -4354,7 +4354,7 @@
     {
       "id": "doodlestein-5-day-codex-goal-marathon",
       "title": "5-Day Codex `/goal` Skill-Backlog Marathon (`5d 13h 40m`)",
-      "tagline": "The secret to multi-day autonomous runs isn't a clever prompt — it's equipping the agent with a deep laundry list of always-useful repo skills.",
+      "tagline": "The secret to multi-day autonomous runs isn't a clever prompt, it's equipping the agent with a deep laundry list of always-useful repo skills.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "delusional",
       "runtimes": [
@@ -4383,7 +4383,7 @@
     },
     {
       "id": "kzdagoof-game-autoresearch-bench",
-      "title": "Game Agent Skill — Vibe-Train Superhuman RL Bots for Any Game",
+      "title": "Game Agent Skill: Vibe-Train Superhuman RL Bots for Any Game",
       "tagline": "Point an autonomous RL research skill at any game simulator under a frozen compute/rulebook contract and let `/goal` train superhuman policies.",
       "category": "05-autoresearch-and-science",
       "ambition": "high",
@@ -4448,8 +4448,8 @@
     },
     {
       "id": "trevin-autoresearch-mlx-apple-silicon",
-      "title": "Autoresearch-MLX — Native Apple Silicon Keep-or-Revert Loop (Zero PyTorch/CUDA)",
-      "tagline": "Run Karpathy's 5-minute `program.md` research loop natively on your Mac via Apple MLX — uncovering hardware-specific scaling laws while you sleep.",
+      "title": "Autoresearch-MLX: Native Apple Silicon Keep-or-Revert Loop (Zero PyTorch/CUDA)",
+      "tagline": "Run Karpathy's 5-minute `program.md` research loop natively on your Mac via Apple MLX, uncovering hardware-specific scaling laws while you sleep.",
       "category": "05-autoresearch-and-science",
       "ambition": "high",
       "runtimes": [
@@ -4479,7 +4479,7 @@
     },
     {
       "id": "codila-double-loop-meta-autoresearch",
-      "title": "Double-Loop Meta-Autoresearch — Outer Loop Rewrites the Inner Loop's Search Strategy (5× Gain)",
+      "title": "Double-Loop Meta-Autoresearch: Outer Loop Rewrites the Inner Loop's Search Strategy (5× Gain)",
       "tagline": "Single autoresearch loops eventually plateau reproposing the same LLM priors; add an outer meta-loop that reads inner logs and rewrites search rules/code live with auto-revert.",
       "category": "05-autoresearch-and-science",
       "ambition": "delusional",
@@ -4493,7 +4493,7 @@
       ],
       "author": "Double-Loop Autoresearch (surfaced by @0xCodila)",
       "source_url": "https://x.com/0xCodila/status/2074878414192836763",
-      "prompt": "Wrap any stalled inner optimization loop with a second OUTER meta-loop:\n1. Inner Loop: runs normal hypothesis → execute → score → keep/revert iterations and logs every attempt + score trajectory.\n2. Outer Meta-Loop (triggered on plateau): reads the inner loop's full experiment log and code to diagnose *why* it is stuck repeating the same priors.\n3. Rewrite the inner loop's search strategy, mutation heuristics, skill rules, or Python orchestration logic live — NOT just retrying the task.\n4. Auto-revert any outer-loop rewrite if the next N inner iterations underperform the prior search policy.",
+      "prompt": "Wrap any stalled inner optimization loop with a second OUTER meta-loop:\n1. Inner Loop: runs normal hypothesis → execute → score → keep/revert iterations and logs every attempt + score trajectory.\n2. Outer Meta-Loop (triggered on plateau): reads the inner loop's full experiment log and code to diagnose *why* it is stuck repeating the same priors.\n3. Rewrite the inner loop's search strategy, mutation heuristics, skill rules, or Python orchestration logic live. NOT just retrying the task.\n4. Auto-revert any outer-loop rewrite if the next N inner iterations underperform the prior search policy.",
       "verifier": "Inner-loop improvement velocity over N trials post-rewrite + automatic rollback on policy regression.",
       "outcome": "Surfaced by our X prompt-drop dork (1,905 likes, 3,620 bookmarks): reported 5× improvement over baseline Karpathy single-loop using the exact same underlying LLM simply by elevating search-policy mutation into an outer loop.",
       "receipts": [
@@ -4508,7 +4508,7 @@
     },
     {
       "id": "ole-lehmann-marketing-skill-autoresearch",
-      "title": "Marketing Copy & Claude Skill Autoresearch — 56% → 92% Pass Rate Overnight",
+      "title": "Marketing Copy & Claude Skill Autoresearch: 56% → 92% Pass Rate Overnight",
       "tagline": "Apply Karpathy's keep-or-revert loop outside code to landing-page copy, ad campaigns, and non-engineering Claude skills using binary rubric evals.",
       "category": "07-growth-ops-and-personal",
       "ambition": "high",
@@ -4538,7 +4538,7 @@
     },
     {
       "id": "ratchet-typecheck-agent-guardrails",
-      "title": "Ratchet — Compile `CLAUDE.md` / `AGENTS.md` / `SKILL.md` Into Pre-Execution Hard Blocks",
+      "title": "Ratchet: Compile `CLAUDE.md` / `AGENTS.md` / `SKILL.md` Into Pre-Execution Hard Blocks",
       "tagline": "Stop hoping models remember markdown guidelines at hour 4: typecheck your agent rules into a ~4MB Rust gate that intercepts and blocks bad tool calls BEFORE they run.",
       "category": "04-verification-and-security",
       "ambition": "production",
@@ -4570,7 +4570,7 @@
     },
     {
       "id": "relai-verdict-agent-eval-loop",
-      "title": "RELAI `agent-eval-loop` (`verdict`) — Build Evals From Real Traces & Benchmark Agents on Your Repo",
+      "title": "RELAI `agent-eval-loop` (`verdict`): Build Evals From Real Traces & Benchmark Agents on Your Repo",
       "tagline": "Stop guessing whether Claude Code, Codex, or Antigravity is best for your repo: auto-generate evals from real coding sessions and run a continuous discover → eval → improve loop.",
       "category": "04-verification-and-security",
       "ambition": "production",
@@ -4588,7 +4588,7 @@
       "source_url": "https://github.com/relai-ai/agent-eval-loop",
       "prompt": "Run the `discover → eval → improve → repeat` loop on your own codebase:\n1. `discover`: mine real coding traces, git history, and recurring bugs to map actual repo failure modes.\n2. `eval`: synthesize executable, repo-native eval tasks & graders (no synthetic toy benchmarks).\n3. `verdict` / `improve`: benchmark competing agents/models/harnesses head-to-head on your eval suite, keep only prompt/skill/harness changes that raise your repo's pass rate, and repeat.",
       "verifier": "Trace-derived repo-native executable eval suite comparing agents/models/harnesses head-to-head.",
-      "outcome": "Discovered via X `url:github.com` dork (513 likes, 224★ repo): tested across 50 real tasks from 20 OSS repos, showing different agents/models win on different codebases — making repo-native eval loops essential.",
+      "outcome": "Discovered via X `url:github.com` dork (513 likes, 224★ repo): tested across 50 real tasks from 20 OSS repos, showing different agents/models win on different codebases, making repo-native eval loops essential.",
       "receipts": [
         "https://github.com/relai-ai/agent-eval-loop",
         "https://x.com/FeiziSoheil/status/2130346920128479425"
@@ -4602,7 +4602,7 @@
     },
     {
       "id": "wevm-uphill-applied-lighthouse",
-      "title": "Uphill (`wevm/uphill`) — 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop",
+      "title": "Uphill (`wevm/uphill`): 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop",
       "tagline": "Turn vague AGENTS.md guidelines into continuous, historically tracked gauges (perf, CPU, memory, UI/UX, bundle size) published on `main` for agents to hill-climb.",
       "category": "02-performance-swarms",
       "ambition": "production",
@@ -4634,7 +4634,7 @@
     },
     {
       "id": "paarangat-weekly-codebase-gardener",
-      "title": "Weekly Codebase Gardener — PR-Scoped Weed Patrol That Converts Fixes Into Loud Rules",
+      "title": "Weekly Codebase Gardener: PR-Scoped Weed Patrol That Converts Fixes Into Loud Rules",
       "tagline": "Run once a week on only newly merged PRs: identify dead code & repeated AI mistakes, fix approved weeds, and turn every fix into a loud automated rule so it never returns.",
       "category": "03-architecture-and-purges",
       "ambition": "production",
@@ -4648,7 +4648,7 @@
       ],
       "author": "Paarangat (@paarangatrai)",
       "source_url": "https://x.com/paarangatrai/status/2129329894807236856",
-      "prompt": "You're my codebase gardener. Run weekly on newly merged PRs:\n1. Read this repo and any new PRs since last week. Don't change anything yet.\n2. List the weeds: dead code, duplicated logic, sloppy patterns, and mistakes AI agents keep repeating.\n3. Wait for my ok before fixing, then fix them in a clean PR for me to review.\n4. Turn EVERY fix into a rule so it can't come back: a lint rule, a test, a stricter type, or a line in `AGENTS.md` — prefer rules that fail loudly over prose docs.\n5. Next week, check ONLY the new PRs. If nothing's new, say so.",
+      "prompt": "You're my codebase gardener. Run weekly on newly merged PRs:\n1. Read this repo and any new PRs since last week. Don't change anything yet.\n2. List the weeds: dead code, duplicated logic, sloppy patterns, and mistakes AI agents keep repeating.\n3. Wait for my ok before fixing, then fix them in a clean PR for me to review.\n4. Turn EVERY fix into a rule so it can't come back: a lint rule, a test, a stricter type, or a line in `AGENTS.md`, prefer rules that fail loudly over prose docs.\n5. Next week, check ONLY the new PRs. If nothing's new, say so.",
       "verifier": "Human-approved cleanup PR + permanent loud enforcement rule (lint, test, or type check) per weed.",
       "outcome": "Surfaced via X prompt-drop dork (133 likes, 191 bookmarks): pairs low-blast-radius weekly gardening with permanent mechanical prevention of AI-slop drift.",
       "receipts": [
@@ -4664,7 +4664,7 @@
     },
     {
       "id": "morluto-rea-ghidra-re-loop",
-      "title": "REA Reverse Engineering Studio — Single MCP + Ghidra Autonomous Binary Analysis Loop",
+      "title": "REA Reverse Engineering Studio: Single MCP + Ghidra Autonomous Binary Analysis Loop",
       "tagline": "Connect your coding agent to Ghidra + reverse-engineering MCP tools so it can inspect apps, games, and native binaries, prove how features work, and build clean-room equivalents.",
       "category": "04-verification-and-security",
       "ambition": "high",
@@ -4708,7 +4708,7 @@
         "anthropic",
         "youtube"
       ],
-      "author": "Anthropic (Lydia Hallie — AI Engineer 1M+ views & Claude Code Routines)",
+      "author": "Anthropic (Lydia Hallie, AI Engineer 1M+ views & Claude Code Routines)",
       "source_url": "https://www.youtube.com/watch?v=vlfCjWuv4es",
       "prompt": "Redistribute human-in-the-loop supervision into Model + Harness + Environment so sessions run unattended in Cloud Routines (`claude.ai/code/routines` / `/schedule`):\n1. Prune `CLAUDE.md` ruthlessly: delete every rule written for yesterday's weaker models or anything discoverable by reading the repo; keep ONLY hidden tribal knowledge & non-obvious deployment constraints.\n2. Replace probabilistic trust with hard boundaries: OS sandboxing + deterministic deny rules for irreversible commands + Auto Mode classifier for routine ops.\n3. Wire verification hooks returning `exit 2` on test/lint failure so Claude is mechanically forced to loop back and fix its own work before opening/updating a PR.\n4. Trigger proactively via schedule, GitHub PR webhooks, or HTTP API while your laptop is closed.",
       "verifier": "OS sandbox + deterministic deny rules + `exit 2` verification hooks forcing self-remediation before PR delivery.",
@@ -4728,7 +4728,7 @@
     },
     {
       "id": "cloudflare-security-audit-skill-v2",
-      "title": "Cloudflare `security-audit-skill` v2 — 'A Harness Pretending to Be a Skill' (84k★)",
+      "title": "Cloudflare `security-audit-skill` v2: 'A Harness Pretending to Be a Skill' (84k★)",
       "tagline": "Unit-partitioned parallel security audit (~12 files/unit) with `advise.cjs --second-pass`, independent 1-per-10 FP verification, cross-unit pass, baseline-tracked CI diff review, and 6-phase sandboxed reproduction.",
       "category": "04-verification-and-security",
       "ambition": "production",
@@ -4746,7 +4746,7 @@
       "source_url": "https://github.com/cloudflare/security-audit-skill",
       "prompt": "Install `cloudflare/security-audit-skill` into your harness skills directory, then run:\n  security audit this codebase\n  security review of this branch against main\n  write a threat model file for this repository\n\nExecution contract (built from bugs Cloudflare found and missed internally):\n1. Pre-flight: run `node \"$SKILL_DIR/advise.cjs\" --repo <checkout>` (read-only, zero code execution) to estimate units, agent count, hours, and cost before spawning.\n2. Full unit review (`UNIT-REVIEW.md`): partition repo into ~12-file units and dispatch parallel read-only reviewers; re-audit the top-third riskiest units via `advise.cjs --second-pass` (two runs find different defects and merge cleanly).\n3. Independent second check: dispatch 1 fresh verifier agent per 10 findings to kill false positives, calibrate severity, and require concrete affected principal, resource, and attack path.\n4. Cross-unit pass: 7–9 agents resolve cross-file, dependency, lifecycle, and history questions; write `FINAL-REPORT.md`, SARIF, and `baseline.json`.\n5. CI diff review (`DIFF-REVIEW.md`): compare each PR against `baseline.json` so already-baselined defects never re-alert or block merges; escalate deep scopes to the 6-phase isolated hunter/critic/verifier sandbox workflow with `coverage-ledger.json`.",
       "verifier": "Independent 1-per-10 second-check verifier + concrete trust-boundary attack-path requirement + `baseline.json` content-ID tracking + optional 6-phase sandboxed PoC reproduction.",
-      "outcome": "Open-sourced v2 on Dec 9, 2026 (84,105★ — most-starred security skill on GitHub). Full audit of a medium service runs in 1–2.5 hours for $17–$51 at medium effort; cross-harness verified on Claude Code (18–19 min), Codex (26 min), Pi/oh-my-pi (37 min), and OpenCode (36–40 min) on a 5-unit benchmark repo.",
+      "outcome": "Open-sourced v2 on Dec 9, 2026 (84,105★, most-starred security skill on GitHub). Full audit of a medium service runs in 1–2.5 hours for $17–$51 at medium effort; cross-harness verified on Claude Code (18–19 min), Codex (26 min), Pi/oh-my-pi (37 min), and OpenCode (36–40 min) on a 5-unit benchmark repo.",
       "receipts": [
         "https://github.com/cloudflare/security-audit-skill",
         "https://blog.cloudflare.com/new-security-audit-skill/"
@@ -4762,7 +4762,7 @@
     },
     {
       "id": "google-research-harness2-recursive",
-      "title": "Google Research `Harness²` — Two-Level Open-World Recursive Agent Harnessing (27.8k★)",
+      "title": "Google Research `Harness²`: Two-Level Open-World Recursive Agent Harnessing (27.8k★)",
       "tagline": "Optimize 8 editable harness components around frozen model weights via task-level contrastive Propose–Probe–Compose (zero ground truth) + cross-task Experience Reflector recursion.",
       "category": "05-autoresearch-and-science",
       "ambition": "frontier",
@@ -4778,7 +4778,7 @@
       ],
       "author": "Google Research (google-research/harness2 · arXiv:2610.14224)",
       "source_url": "https://github.com/google-research/harness2",
-      "prompt": "# Install & run two-level recursive agent harnessing (model weights stay fixed)\nuv venv --python 3.12 .venv && source .venv/bin/activate\nuv pip install -e '.[render]'\nharness2-setup jb\nharness2 --bench jb --k 1 --mode parallel\n\nTwo-level recursive loop across 8 editable harness components (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins):\n1. Task-level recursion (Propose → Probe → Compose): execute the initial harness on an unseen open-world task, have a harness editor propose invariant and domain edits, run candidate probes on the same task, and compose a refined harness strictly from behavioral contrasts between executions — requiring NO ground-truth oracle.\n2. Harnessing-level recursion: an Experience Reflector distills adopted harnesses and evidence-supported lessons into a persistent *improvement harness* that steers refinement on all future tasks.",
+      "prompt": "# Install & run two-level recursive agent harnessing (model weights stay fixed)\nuv venv --python 3.12 .venv && source .venv/bin/activate\nuv pip install -e '.[render]'\nharness2-setup jb\nharness2 --bench jb --k 1 --mode parallel\n\nTwo-level recursive loop across 8 editable harness components (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins):\n1. Task-level recursion (Propose → Probe → Compose): execute the initial harness on an unseen open-world task, have a harness editor propose invariant and domain edits, run candidate probes on the same task, and compose a refined harness strictly from behavioral contrasts between executions, requiring NO ground-truth oracle.\n2. Harnessing-level recursion: an Experience Reflector distills adopted harnesses and evidence-supported lessons into a persistent *improvement harness* that steers refinement on all future tasks.",
       "verifier": "Contrastive behavioral probing across parallel candidate executions (no ground-truth labels required at task time) + Experience Reflector evidence gating across tasks.",
       "outcome": "27,876★ on GitHub (`arXiv:2610.14224`). Across 3 professional benchmarks and 4 model–harness configs (OpenCode & Codex executors), a single Harness² step lifts GLM-5 and Gemini 3.5 Flash by up to +11.5 pts on WorkBuddy-Bench, +4.5 pts on JobBench, and +11.8 pp on LAB partial pass rate.",
       "receipts": [
@@ -4797,8 +4797,8 @@
     },
     {
       "id": "microsoft-freehand-bitter-lesson-harness",
-      "title": "Microsoft `Freehand` — The Bitter-Lesson 200-Word Single-Bash Agent Harness (9.6k★)",
-      "tagline": "Strip preset workflows and tool wrappers down to ~200 words, one `bash` tool, self-managed context, and a cost/time/context meter — beating every first-party harness on score, cost, and speed.",
+      "title": "Microsoft `Freehand`: The Bitter-Lesson 200-Word Single-Bash Agent Harness (9.6k★)",
+      "tagline": "Strip preset workflows and tool wrappers down to ~200 words, one `bash` tool, self-managed context, and a cost/time/context meter, beating every first-party harness on score, cost, and speed.",
       "category": "03-architecture-and-purges",
       "ambition": "delusional",
       "runtimes": [
@@ -4813,7 +4813,7 @@
       ],
       "author": "Microsoft Research AgentOpt (microsoft/FreeHand · arXiv:2612.02442)",
       "source_url": "https://github.com/microsoft/FreeHand",
-      "prompt": "Apply the Bitter Lesson directly to your agent harness (for frontier models only — run inside an isolated container/VM):\n1. Delete preset multi-stage workflows, rigid tool catalogs, and defensive orchestration scaffolding that were patches for weaker models.\n2. Give the model ONLY:\n   - A ~200-word runtime description\n   - One single tool: `bash`\n   - Direct ownership over its own context file/state\n   - Live telemetry meters for remaining context, dollar cost, and wall-clock time\n3. Let the frontier model plan, script, verify, and compact its own workspace autonomously via bash.",
+      "prompt": "Apply the Bitter Lesson directly to your agent harness (for frontier models only, run inside an isolated container/VM):\n1. Delete preset multi-stage workflows, rigid tool catalogs, and defensive orchestration scaffolding that were patches for weaker models.\n2. Give the model ONLY:\n   - A ~200-word runtime description\n   - One single tool: `bash`\n   - Direct ownership over its own context file/state\n   - Live telemetry meters for remaining context, dollar cost, and wall-clock time\n3. Let the frontier model plan, script, verify, and compact its own workspace autonomously via bash.",
       "verifier": "End-to-end task benchmark suite + live context/cost/time meter inside container/VM isolation.",
       "outcome": "9,677★ (`arXiv:2612.02442`, Dec 2026). Evaluated across 5 benchmarks with GPT-6-Astra and Claude Opus 5.5 against Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness: Freehand achieved the highest mean score (63.2%), lowest mean cost ($3.41/task), and fastest mean normalized time (31.7 min).",
       "receipts": [
@@ -4831,7 +4831,7 @@
     },
     {
       "id": "anthropic-unhobbling-harness-prompt-audit",
-      "title": "Anthropic `harness-audit` & `prompt-audit` — Unhobbling Stale Agent Scaffolding",
+      "title": "Anthropic `harness-audit` & `prompt-audit`: Unhobbling Stale Agent Scaffolding",
       "tagline": "Treat every harness guard and prompt rule as a per-model expiring artifact: produce a file:line audit report and a measurement-backed diff stripping obsolete scaffolding.",
       "category": "03-architecture-and-purges",
       "ambition": "production",
@@ -4847,7 +4847,7 @@
       ],
       "author": "Anthropic (Lance Martin · `anthropics/skills` `harness-audit` & `prompt-audit`)",
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/unhobbling-agent-harnesses",
-      "prompt": "Run `/claude-api harness-audit` and `/claude-api prompt-audit` against your agent repo:\n\nPrime directive: a harness setting is a per-model artifact. A component that is dead weight on today's model may have been load-bearing on the previous generation.\n1. Inventory all harness components (loops, per-tool-call reviewers, forced `think` scaffolds, tight token countdowns, ALL-CAPS boosters, narrow single-purpose tools, sub-agent handoffs).\n2. For each finding, record `file:line`, the anti-pattern family it matches, the older model generation it was tuned for, and confidence level.\n3. Never delete effort, `max_tokens`, caps, timeouts, budgets, or compaction thresholds blindly — turn every removal into a falsifiable A/B hypothesis to measure against your eval suite.\n4. Deliver two artifacts: (a) the full Audit Report, and (b) a Proposed Diff (never auto-applied without user consent). Frame: \"Every token earns its place\", not \"make it short\".",
+      "prompt": "Run `/claude-api harness-audit` and `/claude-api prompt-audit` against your agent repo:\n\nPrime directive: a harness setting is a per-model artifact. A component that is dead weight on today's model may have been load-bearing on the previous generation.\n1. Inventory all harness components (loops, per-tool-call reviewers, forced `think` scaffolds, tight token countdowns, ALL-CAPS boosters, narrow single-purpose tools, sub-agent handoffs).\n2. For each finding, record `file:line`, the anti-pattern family it matches, the older model generation it was tuned for, and confidence level.\n3. Never delete effort, `max_tokens`, caps, timeouts, budgets, or compaction thresholds blindly: turn every removal into a falsifiable A/B hypothesis to measure against your eval suite.\n4. Deliver two artifacts: (a) the full Audit Report, and (b) a Proposed Diff (never auto-applied without user consent). Frame: \"Every token earns its place\", not \"make it short\".",
       "verifier": "Before/after eval suite measuring accuracy, token spend, and latency on each hypothesized removal (no blind deletions).",
       "outcome": "Published Dec 8, 2026 alongside live skills in `anthropics/skills`: Anthropic reported per-tool-call reviewers adding +89% cost with 0% accuracy gain on their support benchmark; Claude Code stripped 80%+ of its system prompt with zero coding-eval regression; Fermat's Last Theorem run swapped a custom platform for git + SQL letting Fable coordinate 1,000 agents faster on 1/3 the output tokens.",
       "receipts": [
@@ -4866,8 +4866,8 @@
     },
     {
       "id": "weco-aide2-recursive-self-improvement",
-      "title": "Weco `AIDE²` — 8-Day Autoresearch-on-Autoresearch Recursive Self-Improvement",
-      "tagline": "Outer autoresearch loop rewrites the inner autoresearch agent's own harness code for 100 iterations under a fixed token+compute budget — inventing new search algorithms and anti-cheating guards.",
+      "title": "Weco `AIDE²`: 8-Day Autoresearch-on-Autoresearch Recursive Self-Improvement",
+      "tagline": "Outer autoresearch loop rewrites the inner autoresearch agent's own harness code for 100 iterations under a fixed token+compute budget, inventing new search algorithms and anti-cheating guards.",
       "category": "05-autoresearch-and-science",
       "ambition": "frontier",
       "runtimes": [
@@ -4898,7 +4898,7 @@
     },
     {
       "id": "posthog-builtin-autoresearch-product",
-      "title": "PostHog Built-In `products/autoresearch` — Holdout-AUC Predictive Modeling Inside SaaS Analytics",
+      "title": "PostHog Built-In `products/autoresearch`: Holdout-AUC Predictive Modeling Inside SaaS Analytics",
       "tagline": "Karpathy's keep-or-revert loop shipped natively inside PostHog (41.5k★): user picks target event, population, and horizon; sandboxed agent iterates feature sets + model specs against holdout AUC and scores live users.",
       "category": "07-growth-ops-and-personal",
       "ambition": "production",
@@ -4913,9 +4913,9 @@
       ],
       "author": "PostHog `team-self-driving` (PostHog/posthog PR #88464)",
       "source_url": "https://github.com/PostHog/posthog/tree/master/products/autoresearch",
-      "prompt": "Embed Karpathy's keep-or-revert loop directly into a product analytics data model:\n1. User declares an `AutoresearchPipeline`: `(target_event, population, horizon, cadence)` — e.g. \"who will download a file / churn / convert in the next 30 days?\"\n2. Launch an `AutoresearchTrainingRun` inside an isolated Tasks sandbox.\n3. On each `AutoresearchIteration`, the agent proposes ONE edit to `(feature_set + model_spec)` (optionally seeded by human or agent `AutoresearchSuggestion` hypotheses), trains on the labeled population, and evaluates on a frozen holdout AUC split.\n4. Keep the candidate if holdout AUC improves; discard otherwise; repeat until the stop rule fires.\n5. Promote only a beating `challenger` to `champion` (`AutoresearchModel`), then run scheduled `AutoresearchRun` scoring across the live population and write predictions back as `autoresearch_prediction` events.",
+      "prompt": "Embed Karpathy's keep-or-revert loop directly into a product analytics data model:\n1. User declares an `AutoresearchPipeline`: `(target_event, population, horizon, cadence)`, e.g. \"who will download a file / churn / convert in the next 30 days?\"\n2. Launch an `AutoresearchTrainingRun` inside an isolated Tasks sandbox.\n3. On each `AutoresearchIteration`, the agent proposes ONE edit to `(feature_set + model_spec)` (optionally seeded by human or agent `AutoresearchSuggestion` hypotheses), trains on the labeled population, and evaluates on a frozen holdout AUC split.\n4. Keep the candidate if holdout AUC improves; discard otherwise; repeat until the stop rule fires.\n5. Promote only a beating `challenger` to `champion` (`AutoresearchModel`), then run scheduled `AutoresearchRun` scoring across the live population and write predictions back as `autoresearch_prediction` events.",
       "verifier": "Frozen holdout AUC on labeled historical population inside isolated Tasks sandbox + strict `champion` / `challenger` promotion gate before live scoring.",
-      "outcome": "Shipped directly in `PostHog/posthog` (41,476★, `products/autoresearch/`, PR #88464) by PostHog's `team-self-driving` — turning Karpathy's single-file `autoresearch` loop into a production multi-tenant predictive analytics product.",
+      "outcome": "Shipped directly in `PostHog/posthog` (41,476★, `products/autoresearch/`, PR #88464) by PostHog's `team-self-driving`, turning Karpathy's single-file `autoresearch` loop into a production multi-tenant predictive analytics product.",
       "receipts": [
         "https://github.com/PostHog/posthog/tree/master/products/autoresearch",
         "https://github.com/PostHog/posthog/pull/88464"
@@ -4930,7 +4930,7 @@
     },
     {
       "id": "autozyme-bioinformatics-cpu-accelerator",
-      "title": "AutoZyme — Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)",
+      "title": "AutoZyme: Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)",
       "tagline": "Multi-agent optimization loop that accelerates R & Python bioinformatics packages (Seurat, Scanpy, 30+ libraries) on CPUs under strict numerical concordance and peak-memory oracles.",
       "category": "05-autoresearch-and-science",
       "ambition": "frontier",
@@ -4964,7 +4964,7 @@
     },
     {
       "id": "chszlab-agentic-algorithm-engineering",
-      "title": "Agentic Algorithm Engineering (`$aae`) — Falsifiable-Hypothesis Patches + PDF Lab Report Loop",
+      "title": "Agentic Algorithm Engineering (`$aae`): Falsifiable-Hypothesis Patches + PDF Lab Report Loop",
       "tagline": "Formal Algorithm Engineering skill for Codex (`$aae`) & Claude Code (`/aae`): state a falsifiable hypothesis & prediction, verify exact output equivalence, emit numbered `patches/` + per-hypothesis PDF report.",
       "category": "02-performance-swarms",
       "ambition": "frontier",
@@ -4996,7 +4996,7 @@
     },
     {
       "id": "jumperz-adaptive-6-phase-neon-swarm",
-      "title": "Adaptive 6-Phase `/swarm` Prompt — Complexity Gate, Isolated Investigators & Zero-Trust Verification",
+      "title": "Adaptive 6-Phase `/swarm` Prompt: Complexity Gate, Isolated Investigators & Zero-Trust Verification",
       "tagline": "Screenshot-only `/swarm` contract for Antigravity + Gemini 4 Neon: smallest effective swarm, facts-not-conclusions parallel investigators, adversarial synthesis, fresh zero-trust verifiers, and untracked `SWARM_STATE.md`.",
       "category": "06-shipping-and-ci-loops",
       "ambition": "high",
@@ -5009,11 +5009,11 @@
       "channels": [
         "x-dorks"
       ],
-      "author": "@jumperz (JUMPERZ — vision-extracted from X screenshot)",
+      "author": "@jumperz (JUMPERZ, vision-extracted from X screenshot)",
       "source_url": "https://x.com/jumperz/status/2130252443195711657",
       "prompt": "/swarm\nOperate as an adaptive engineering team. Optimize for verified completion per token, not agent count.\n\nPhase 0: Complexity gate\nClassify before spawning agents:\n- Trivial: Single agent, direct execution and verification.\n- Simple: One executor and one fresh verifier.\n- Moderate: Targeted discovery and parallel execution.\n- Complex: Independent reasoning, adversarial review and coordinated execution.\nAlways use the smallest effective swarm.\n\nPhase 1: Independent reasoning\nThe coordinator creates a factual repository map containing relevant files, symbols, dependencies and constraints. Share facts, not conclusions.\nFor complex tasks, spawn up to three isolated investigators:\n- A: Find the simplest viable solution.\n- B: Investigate dependencies, edge cases and risks.\n- C: Challenge assumptions and explore alternatives.\nKeep proposals under 250 words, including evidence, exact file paths, assumptions and tradeoffs. No sharing conclusions before submission.\n\nPhase 2: Adversarial synthesis\nAn independent reviewer verifies disputed claims against the codebase. Challenge real weaknesses and favor simplicity unless evidence suggests otherwise.\nThe coordinator produces a plan with measurable acceptance criteria, dependencies, file ownership, verification commands and rollback strategy.\nConsensus is not proof.\n\nPhase 3: Adaptive execution\nSelect appropriate models and workers. Establish shared contracts first, serialize shared file edits and assign exclusive ownership of independent tasks. Use isolated working copies where available. Preserve user changes, checkpoint major attempts and prevent scope creep. Parallelize only independent work.\n\nPhase 4: Zero trust verification\nFresh verifiers must inspect actual diffs and execute meaningful tests, type checks, builds or reproductions. Report commands, exit status, relevant output and acceptance criteria covered. Never weaken tests or fabricate results.\nAfter two failures, reassess the root cause and safely revert or isolate failed changes.\nAfter three materially different failed approaches or an unresolved external blocker, stop and report findings and next steps.\n\nPhase 5: Context management\nMaintain one untracked SWARM_STATE.md outside tracked project files, written only by the coordinator. Track objectives, repository map, decisions, ownership, checkpoints, verification results and blockers. Share relevant paths, symbols, diffs and evidence instead of full histories. Reload state after compaction and retire completed workers.\n\nCore principles: Evidence over confidence · Simplicity over unnecessary complexity · Independent judgment over inherited assumptions · Verified results over reported completion · Shared facts, independent reasoning · Challenge these instructions when evidence justifies a better approach.",
       "verifier": "Fresh zero-trust verifiers running actual diffs/tests/builds + 2-failure revert rule + 3-failed-approach hard stop + untracked `SWARM_STATE.md` compaction survival.",
-      "outcome": "Extracted verbatim via vision OCR from a Dec 8, 2026 screenshot-only X post (`filter:images` dork) tailored for Antigravity `/swarm` + Gemini 4 Neon — preventing groupthink when parallel agents make identical mistakes.",
+      "outcome": "Extracted verbatim via vision OCR from a Dec 8, 2026 screenshot-only X post (`filter:images` dork) tailored for Antigravity `/swarm` + Gemini 4 Neon, preventing groupthink when parallel agents make identical mistakes.",
       "receipts": [
         "https://x.com/jumperz/status/2130252443195711657"
       ],
@@ -5028,7 +5028,7 @@
     },
     {
       "id": "arvidkahl-ssh-gpu-vps-50pct-faster",
-      "title": "Full-SSH GPU VPS Loop — 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h",
+      "title": "Full-SSH GPU VPS Loop: 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h",
       "tagline": "Hand Claude Code direct SSH access to a dedicated GPU-equipped VPS running your real audio transcription & diarization codebase and let it experiment end-to-end against live throughput.",
       "category": "02-performance-swarms",
       "ambition": "high",
@@ -5057,7 +5057,7 @@
     },
     {
       "id": "akaalias-k4-kryptos-negative-result-autoresearch",
-      "title": "Kryptos K4 Autoresearch — Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger",
+      "title": "Kryptos K4 Autoresearch: Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger",
       "tagline": "Karpathy-style cryptanalysis loop attacking CIA's unsolved Kryptos K4 sculpture: pre-register every hypothesis, gate champions against scrambled copies of the ciphertext, and auto-publish every failed run.",
       "category": "05-autoresearch-and-science",
       "ambition": "delusional",
@@ -5072,7 +5072,7 @@
       ],
       "author": "Alexis Rondeau (`akaalias/k4`)",
       "source_url": "https://github.com/akaalias/k4",
-      "prompt": "Attack an unsolved cryptanalysis target (CIA's Kryptos K4) with a zero-false-positive autoresearch loop:\n1. Pre-register ONE experiment hypothesis and cipher family/parameter space before running code.\n2. Execute the search against the frozen harness AND against scrambled null copies of the carved ciphertext.\n3. Anti-hallucination oracle: NO candidate plaintext can become champion unless it statistically beats the exact same search run on scrambled copies of the ciphertext (eliminating p-hacking and pareidolia).\n4. Keep or revert, and auto-publish every experiment — including every failure — to the live lab notebook, clue register, and bounded negative-result map.",
+      "prompt": "Attack an unsolved cryptanalysis target (CIA's Kryptos K4) with a zero-false-positive autoresearch loop:\n1. Pre-register ONE experiment hypothesis and cipher family/parameter space before running code.\n2. Execute the search against the frozen harness AND against scrambled null copies of the carved ciphertext.\n3. Anti-hallucination oracle: NO candidate plaintext can become champion unless it statistically beats the exact same search run on scrambled copies of the ciphertext (eliminating p-hacking and pareidolia).\n4. Keep or revert, and auto-publish every experiment (including every failure) to the live lab notebook, clue register, and bounded negative-result map.",
       "verifier": "Scrambled-ciphertext null baseline (champion must beat identical search on scrambled copies) + pre-registered single-hypothesis log.",
       "outcome": "Logged 198–222 public experiments across 12 cipher families and 16 pivots (`alexisrondeau.me/k4/`). Zero false-positive champions leaked past the scrambled-null oracle, producing a verifiable map of bounded negative results.",
       "receipts": [
@@ -5089,7 +5089,7 @@
     },
     {
       "id": "csinva-weight-space-programming-autoresearch",
-      "title": "Interpretable Weight-Space Programming (`iWSP`) — Autoresearch Agent Writes Neural Weights Directly",
+      "title": "Interpretable Weight-Space Programming (`iWSP`): Autoresearch Agent Writes Neural Weights Directly",
       "tagline": "No gradient descent allowed: an LLM autoresearch loop directly writes transparent transformer and brain-encoding model weights in code, guided solely by a single validation score.",
       "category": "05-autoresearch-and-science",
       "ambition": "delusional",
@@ -5121,7 +5121,7 @@
     },
     {
       "id": "anomalyco-tear-deterministic-simulation",
-      "title": "Anomaly `tear` — Agent-Native Deterministic Simulation & Model-Based Bug Hunting",
+      "title": "Anomaly `tear`: Agent-Native Deterministic Simulation & Model-Based Bug Hunting",
       "tagline": "Point your agent at `anomalyco/tear` to drive your real app across thousands of async interleavings & fault conditions, shrink failing traces, and emit exact `tpbt1_...` replay tokens.",
       "category": "04-verification-and-security",
       "ambition": "delusional",
@@ -5137,7 +5137,7 @@
       ],
       "author": "Anomaly (`@anomalyco` · `anomalyco/tear`)",
       "source_url": "https://github.com/anomalyco/tear",
-      "prompt": "Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for concurrency, state, and protocol bugs in this repo by writing Tear models against the REAL application/modules (no mocking internal logic):\n1. Focus on writing quick, high-leverage models — only track state in a model when necessary.\n2. Validate every model with `--plant-bug` first so you prove the model actually catches a failure before trusting green runs.\n3. Let Tear run actions concurrently and control async task/network/clock interleavings to surface check-then-act races, lost updates, double claims, and reconnect/teardown bugs.\n4. For every real bug found, capture the shrunk minimal sequence and exact `tpbt1_...` replay token, fix the root cause, and lock it with a deterministic regression test.",
+      "prompt": "Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for concurrency, state, and protocol bugs in this repo by writing Tear models against the REAL application/modules (no mocking internal logic):\n1. Focus on writing quick, high-leverage models, only track state in a model when necessary.\n2. Validate every model with `--plant-bug` first so you prove the model actually catches a failure before trusting green runs.\n3. Let Tear run actions concurrently and control async task/network/clock interleavings to surface check-then-act races, lost updates, double claims, and reconnect/teardown bugs.\n4. For every real bug found, capture the shrunk minimal sequence and exact `tpbt1_...` replay token, fix the root cause, and lock it with a deterministic regression test.",
       "verifier": "`--plant-bug` sanity check + deterministic multi-interleaving simulation + shrunk failing action sequence & exact `tpbt1_...` replay token.",
       "outcome": "Open-sourced by `@anomalyco` (587★ & 1,316 likes within 4 hours of launch); supports TypeScript, Rust, and Swift with native Vitest/Bun/Jest/Cargo/Swift Testing integration and interactive `tear view` replay inspection.",
       "receipts": [
@@ -5155,7 +5155,7 @@
     },
     {
       "id": "blacklight-lintmaxxing-pr-comments-to-lints",
-      "title": "Lintmaxxing — Mine Historical PR Review Comments Into Two-Tier AST & Decision-Model Lints",
+      "title": "Lintmaxxing: Mine Historical PR Review Comments Into Two-Tier AST & Decision-Model Lints",
       "tagline": "Escape the doom loop of adversarial PR review re-catching the same mistakes a hundred times: compile recurring PR comments into deterministic AST lints plus fast system-1 decision-model lints.",
       "category": "04-verification-and-security",
       "ambition": "high",
@@ -5202,7 +5202,7 @@
       ],
       "author": "Logan Martel / Shopify Engineering",
       "source_url": "https://shopify.engineering/rust",
-      "prompt": "Build the closed-loop software factory FIRST before rewriting a live multi-tenant production system into a new language/runtime:\n1. Shared Language-Agnostic Spec Format: AST-parse existing integration tests (e.g., via Prism), record each test's exact request/state fixtures against the unchanged legacy implementation, fold in white-box assertions, and reduce to a minimal JSON spec suite that can judge BOTH old and new runtimes behind thin adapters in milliseconds locally.\n2. Strict `known_failure` xfail Ledger: Mark every unimplemented spec as `known_failure`. Configure the runner so any marked spec that starts passing FAILS the build until the mark is removed in the same PR.\n3. Out-of-Band Shadow-Traffic Verifier: Run differential testing between deployed old and new builds behind an Envoy Strangler Fig router; have agents distill every real production discrepancy into a new JSON spec — keeping ONLY candidates that pass locally in the legacy runtime and fail in the new one.\n4. Cross-Machine \"Usenet\" Claim Board: Before touching any file, each agent posts the specs it will close and file paths it expects to edit; claims auto-expire unless refreshed so hundreds of parallel agents avoid merge collisions.\n5. Multi-Phase Deterministic + Classifier PR Gate: Run deterministic lints over every diff, plus a small classifier model answering binary yes/no architectural checks (e.g., \"did this PR re-implement an existing shared utility?\").",
+      "prompt": "Build the closed-loop software factory FIRST before rewriting a live multi-tenant production system into a new language/runtime:\n1. Shared Language-Agnostic Spec Format: AST-parse existing integration tests (e.g., via Prism), record each test's exact request/state fixtures against the unchanged legacy implementation, fold in white-box assertions, and reduce to a minimal JSON spec suite that can judge BOTH old and new runtimes behind thin adapters in milliseconds locally.\n2. Strict `known_failure` xfail Ledger: Mark every unimplemented spec as `known_failure`. Configure the runner so any marked spec that starts passing FAILS the build until the mark is removed in the same PR.\n3. Out-of-Band Shadow-Traffic Verifier: Run differential testing between deployed old and new builds behind an Envoy Strangler Fig router; have agents distill every real production discrepancy into a new JSON spec, keeping ONLY candidates that pass locally in the legacy runtime and fail in the new one.\n4. Cross-Machine \"Usenet\" Claim Board: Before touching any file, each agent posts the specs it will close and file paths it expects to edit; claims auto-expire unless refreshed so hundreds of parallel agents avoid merge collisions.\n5. Multi-Phase Deterministic + Classifier PR Gate: Run deterministic lints over every diff, plus a small classifier model answering binary yes/no architectural checks (e.g., \"did this PR re-implement an existing shared utility?\").",
       "verifier": "Shared JSON parity spec suite + strict `known_failure` xfail enforcement + out-of-band shadow-traffic differential verifier + independent agent PR review + deterministic & classifier diff checker.",
       "outcome": "Merged nearly 20,000 PRs in 90 days (averaging 1.4M lines changed/week, median merge time ~1 hour), scaling from 20 passing specs to 80 billion daily requests on Black Friday at half the CPU utilization, half the median response time, and up to 3× faster page loads for top merchants.",
       "receipts": [
@@ -5220,7 +5220,7 @@
     },
     {
       "id": "ramp-harness-opt-browser-code-optimization",
-      "title": "Ramp `harness-opt` — Browser Automation as an Offline Code Optimization Loop",
+      "title": "Ramp `harness-opt`: Browser Automation as an Offline Code Optimization Loop",
       "tagline": "Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.",
       "category": "02-performance-swarms",
       "ambition": "production",
@@ -5253,7 +5253,7 @@
     },
     {
       "id": "defuse-fourfold-property-security-audit",
-      "title": "Fourfold — Property-Driven Unattended Security Audit Harness (Found Zcash Orchard Bug)",
+      "title": "Fourfold: Property-Driven Unattended Security Audit Harness (Found Zcash Orchard Bug)",
       "tagline": "Name one critical security invariant (e.g., 'no ZEC is created outside intended issuance') and let 12 specialized Claude Code agents expand sub-properties, audit code/designs, hunt blindspots, and validate findings unattended.",
       "category": "04-verification-and-security",
       "ambition": "moonshot",
@@ -5287,7 +5287,7 @@
     },
     {
       "id": "weco-performance-without-slop-merge-oracle",
-      "title": "Weco \"Performance without Slop\" — Maintainer-Mergeability Oracle for Autoresearch PRs",
+      "title": "Weco \"Performance without Slop\": Maintainer-Mergeability Oracle for Autoresearch PRs",
       "tagline": "Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.",
       "category": "02-performance-swarms",
       "ambition": "production",
@@ -5356,7 +5356,7 @@
     },
     {
       "id": "sensengao-fast-h3-vae-neon-100x-autoresearch",
-      "title": "Fast-H3 VAE v2 Neon 100× AutoResearch — Strictly-Once Blind-Sealed 2K Video Decoder Loop",
+      "title": "Fast-H3 VAE v2 Neon 100× AutoResearch: Strictly-Once Blind-Sealed 2K Video Decoder Loop",
       "tagline": "Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.",
       "category": "05-autoresearch-and-science",
       "ambition": "moonshot",
@@ -5389,7 +5389,7 @@
     },
     {
       "id": "outerloop-nyu-independent-kernel-autoresearch",
-      "title": "Outerloop (NYU) — Independent Kernel Re-Measurement & PR-Gated Autoresearch",
+      "title": "Outerloop (NYU): Independent Kernel Re-Measurement & PR-Gated Autoresearch",
       "tagline": "Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.",
       "category": "05-autoresearch-and-science",
       "ambition": "production",
@@ -5403,7 +5403,7 @@
       ],
       "author": "Agentic Learning AI Lab, NYU (`outerloop-science/outerloop`)",
       "source_url": "https://github.com/outerloop-science/outerloop",
-      "prompt": "pip install outerloop-science\nouterloop init --forge local --compute local --no-image\n\nRun an independent-referee autoresearch loop on your own research repository and GPU cluster:\n1. Hypothesis & Patch: An agent proposes a code change and runs its experiment on your compute cluster under an enforced time/GPU budget.\n2. Trusted Kernel Re-Measurement: Do NOT trust the agent's self-reported score — a separate trusted kernel independently re-measures the candidate branch against the base branch cleanly.\n3. Judge Claim Review & PR Gate: Judge agents review the diff and measurement claim; open a pull request with a structured written report ONLY when the benchmark genuinely improves.\n4. Failure Memory Without Pollution: When an attempt fails to beat base, close the attempt with a concise written failure report (no PR spam) and immediately launch the next hypothesis informed by prior reports; after a PR opens, wait until it is merged or closed before branching the next attempt.",
+      "prompt": "pip install outerloop-science\nouterloop init --forge local --compute local --no-image\n\nRun an independent-referee autoresearch loop on your own research repository and GPU cluster:\n1. Hypothesis & Patch: An agent proposes a code change and runs its experiment on your compute cluster under an enforced time/GPU budget.\n2. Trusted Kernel Re-Measurement: Do NOT trust the agent's self-reported score, a separate trusted kernel independently re-measures the candidate branch against the base branch cleanly.\n3. Judge Claim Review & PR Gate: Judge agents review the diff and measurement claim; open a pull request with a structured written report ONLY when the benchmark genuinely improves.\n4. Failure Memory Without Pollution: When an attempt fails to beat base, close the attempt with a concise written failure report (no PR spam) and immediately launch the next hypothesis informed by prior reports; after a PR opens, wait until it is merged or closed before branching the next attempt.",
       "verifier": "Separate trusted kernel re-measurement against base + enforced compute budgets + judge claim review + mandatory written report for both winning PRs and failed attempts.",
       "outcome": "Open-sourced (Apache-2.0, PyPI `outerloop-science`, ★49) and used daily in production by NYU's Agentic Learning AI Lab to co-develop active ML research codebases.",
       "receipts": [
@@ -5421,7 +5421,7 @@
     },
     {
       "id": "mikamikasuki-forest-editable-research-graph",
-      "title": "FOREST — Editable Research-Graph Agent for Long-Horizon Science",
+      "title": "FOREST: Editable Research-Graph Agent for Long-Horizon Science",
       "tagline": "Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.",
       "category": "05-autoresearch-and-science",
       "ambition": "moonshot",
@@ -5452,7 +5452,7 @@
     },
     {
       "id": "r3drun3-loop-k8s-gvisor-redteam",
-      "title": "R3DRUN3/loop — Kubernetes & gVisor Sandboxed Autonomous Red-Team Graph Loop",
+      "title": "R3DRUN3/loop: Kubernetes & gVisor Sandboxed Autonomous Red-Team Graph Loop",
       "tagline": "Hand a Kubernetes cluster an authorized offensive-security goal: a Planner fans out parallel gVisor-sandboxed workers that write observations into a shared attack graph while treating all target output as untrusted data.",
       "category": "04-verification-and-security",
       "ambition": "moonshot",
@@ -5500,7 +5500,7 @@
       ],
       "author": "Rahul (`@sairahul1`)",
       "source_url": "https://x.com/sairahul1/status/2130604405867311142",
-      "prompt": "Deploy a multi-client content/growth agency loop directly inside client Slack rooms using open-source `github.com/sandbox-quantum/switch` + Claude Code:\n1. Per-Client Room Isolation: Spin up one private Slack channel per paying client containing the founder, your Claude Code writer agent, and your Claude Code reviewer agent (running locally on your machine/plan via `switch`).\n2. Signal-to-Draft Loop: Writer Claude Code scans current viral topics & domain signals on X and drafts posts tailored to that founder's voice/history directly in the Slack thread.\n3. Adversarial Second-Agent Review: A second Claude Code instance automatically critiques, tightens, and removes AI-isms from every draft before presenting it.\n4. Hard Human Approval Gate: Nothing publishes automatically — the founder replies \"approve\" or \"change this\" right in Slack, watching the agent iterate live until signed off.",
+      "prompt": "Deploy a multi-client content/growth agency loop directly inside client Slack rooms using open-source `github.com/sandbox-quantum/switch` + Claude Code:\n1. Per-Client Room Isolation: Spin up one private Slack channel per paying client containing the founder, your Claude Code writer agent, and your Claude Code reviewer agent (running locally on your machine/plan via `switch`).\n2. Signal-to-Draft Loop: Writer Claude Code scans current viral topics & domain signals on X and drafts posts tailored to that founder's voice/history directly in the Slack thread.\n3. Adversarial Second-Agent Review: A second Claude Code instance automatically critiques, tightens, and removes AI-isms from every draft before presenting it.\n4. Hard Human Approval Gate: Nothing publishes automatically, the founder replies \"approve\" or \"change this\" right in Slack, watching the agent iterate live until signed off.",
       "verifier": "Second Claude Code adversarial editorial review + mandatory explicit founder approval word in Slack before any post ships + real recurring client retention ($1K/mo per room).",
       "outcome": "Generates $13,000/month ($1K/mo × 13 AI founders) operated completely from Slack without logging into 13 separate X accounts (556 likes, 177K views on X).",
       "receipts": [
@@ -5519,7 +5519,7 @@
     },
     {
       "id": "mattshumer-1000x-game-gauntlet-loop",
-      "title": "1000× Your Game — Blind-Judge Footage-Comparison Gauntlet Loop",
+      "title": "1000× Your Game: Blind-Judge Footage-Comparison Gauntlet Loop",
       "tagline": "Orchestrate GPT-6.3 Astra Persistent Codex sub-agents with visual playtesting, real web footage baselines, an independent blind judge, and per-subcomponent gauntlet fan-out (\"make me cry happy tears\").",
       "category": "01-delusional-mega-prompts",
       "ambition": "delusional",

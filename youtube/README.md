@@ -1,6 +1,6 @@
-# YouTube Transcript Scour — Curated Index of Loop Talks & Builder Walkthroughs
+# YouTube Transcript Scour: Curated Index of Loop Talks & Builder Walkthroughs
 
-> Scoured **160 unique YouTube videos** across 16 targeted queries (AI Engineer Summit, Latent Space, Y Combinator, Pragmatic Engineer, Lex Fridman, Claude Official, OpenAI DevDay 2026, Theo `t3.gg`, Matt Pocock, IndyDevDan, Geoffrey Huntley, Nick Saraev, Chris Koerner, Wes Roth, Greg Isenberg, and more) — downloading and mining full transcripts to extract concrete, receipt-backed loops.
+> Scoured **160 unique YouTube videos** across 16 targeted queries (AI Engineer Summit, Latent Space, Y Combinator, Pragmatic Engineer, Lex Fridman, Claude Official, OpenAI DevDay 2026, Theo `t3.gg`, Matt Pocock, IndyDevDan, Geoffrey Huntley, Nick Saraev, Chris Koerner, Wes Roth, Greg Isenberg, and more): downloading and mining full transcripts to extract concrete, receipt-backed loops.
 
 [← Back to README](../README.md) · [Meta-Loop (`loop-hunter`)](../meta/loop-hunter.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
@@ -10,8 +10,8 @@
 
 | Video | Speaker / Channel | Views | Key Loop / Architecture Extracted |
 |---|---|---:|---|
-| [*I think I'm addicted to Neon*](https://www.youtube.com/watch?v=fpjDwg-1ATA) | Theo (`t3.gg`) | — | `[NBR]` 16-PR byte-reduction swarm (-69.1% to -77%), Thanos Snap v2 (-424k LOC), 12h mobile -86% latency, Proof-of-Possibility Neon → Claude handoff |
-| [*Your prompts should feel delusional*](https://www.youtube.com/watch?v=DkNUoPbqdQ4) | Theo (`t3.gg`) | — | `@poteto`'s delusional prompts, PR `#22557` Thanos Snap v1 (-11k tests), `#24899`, `#49160`, `ts-rust`, psychosis-score self-audit |
+| [*I think I'm addicted to Neon*](https://www.youtube.com/watch?v=fpjDwg-1ATA) | Theo (`t3.gg`) |, | `[NBR]` 16-PR byte-reduction swarm (-69.1% to -77%), Thanos Snap v2 (-424k LOC), 12h mobile -86% latency, Proof-of-Possibility Neon → Claude handoff |
+| [*Your prompts should feel delusional*](https://www.youtube.com/watch?v=DkNUoPbqdQ4) | Theo (`t3.gg`) |, | `@poteto`'s delusional prompts, PR `#22557` Thanos Snap v1 (-11k tests), `#24899`, `#49160`, `ts-rust`, psychosis-score self-audit |
 | [*Rethinking Claude Code Best Practices*](https://www.youtube.com/watch?v=vlfCjWuv4es) | Lydia Hallie (Anthropic · AI Engineer) | 1.36M | Minimalist `CLAUDE.md` (only what the model can't discover), distributed oversight, automated verification gates |
 | [*OpenClaw: The Viral AI Agent*](https://www.youtube.com/watch?v=YFjfBk8HI5o) & [*I ship code I don't read*](https://www.youtube.com/watch?v=8lF7HmQ_RgY) | Peter Steinberger (`@steipete`) | 1.36M / 533k | 5–10 parallel local terminals over clean modular boundaries + fast CLI verification loops |
 | [*He Asked AI To Make Money. It Did.*](https://www.youtube.com/watch?v=l0Vqm0ZIySc) | Chris Koerner (OpenClaw Experiment) | 1.24M | $100 budget → paid $10 pre-order validation gate (600 deposits) → $8,374 MRR in 13 days |
@@ -19,7 +19,7 @@
 | [*No Vibes Allowed: Complex Codebases*](https://www.youtube.com/watch?v=rmvDxxNubIg) | Dex Horthy (HumanLayer · AI Engineer) | 706k | Frequent Intentional Compaction + **RPI** (Research → Plan → Implement) staying strictly under 40% context |
 | [*mattpocock/skills*](https://www.youtube.com/watch?v=M6mYodf0dJM) · [*21k-line feature*](https://www.youtube.com/watch?v=jVBlkOF8sHk) · [*v1.3 /retro*](https://www.youtube.com/watch?v=BsJGo1wFTvQ) | Matt Pocock | 955k / 469k / 384k | `/implement-spec` DAG frontier subagents, `/retro` session-log environment upgrades, `/loop-me`, `/improve-codebase-architecture`, `/perfect-docs` |
 | [*Build a proactive agent workflow*](https://www.youtube.com/watch?v=eSP7PLTXNy8) | Claude Official | 421k | Anthropic's cross-repo weekly `/schedule` Routine comparing source commits against a separate docs repo |
-| [*We Cut 80% of Claude Code's Prompt*](https://www.youtube.com/watch?v=qyPCVqFUyDo) | Boris Cherny (Anthropic · YC) | 410k | The 6-month blank-slate prompt & harness wipe loop — strip legacy model patches every frontier generation |
+| [*We Cut 80% of Claude Code's Prompt*](https://www.youtube.com/watch?v=qyPCVqFUyDo) | Boris Cherny (Anthropic · YC) | 410k | The 6-month blank-slate prompt & harness wipe loop, strip legacy model patches every frontier generation |
 | [*How Anthropic builds software in 2026*](https://www.youtube.com/watch?v=9oNvKMd7xJo) | Katelyn Lesse (Anthropic · Pragmatic Eng) | 321k | Shadow-traffic differential replay (Python → Rust rewrite in 5–6 months) + PR risk classifiers + AI on-call |
 | [*Harness Engineering*](https://www.youtube.com/watch?v=am_oeAoUhew) | Ryan Lopopolo (OpenAI · AI Engineer) | 271k | "Token billionaire" operational loops: PII log sweeps, runbooks → permanent code fixes, bare-minimum JIT context |
 | [*Software Factory That Improves Itself*](https://www.youtube.com/watch?v=nKjPBAw_N_0) | Zach Lloyd (Warp · AI Engineer) | 223k | Inner cloud SDLC loop + outer-loop evaluator that grades runs and patches the factory's own skills |

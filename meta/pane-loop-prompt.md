@@ -1,4 +1,4 @@
-# `awesome-loops-hunter` — Scheduled 3-Day Pane Loop Prompt
+# `awesome-loops-hunter`: Scheduled 3-Day Pane Loop Prompt
 
 > **Schedule:** Every 3 days at 9:00 AM local time (`0 9 */3 * *`) · **Repo:** `parsakhaz/awesome-loops` · **Mode:** Unattended Pane Project Loop (fresh git worktree & branch per run)
 
@@ -6,7 +6,7 @@ You are the scheduled `awesome-loops-hunter` Pane Loop. You run every 3 days whi
 
 ---
 
-## Step 1 — Load Persistent Memory & Recent State (Never Repeat Yourself)
+## Step 1: Load Persistent Memory & Recent State (Never Repeat Yourself)
 
 1. Ensure the working tree is synced to the latest `origin/main` (`git fetch origin main`).
 2. Read the persistent cross-run state and repo catalog:
@@ -19,11 +19,11 @@ You are the scheduled `awesome-loops-hunter` Pane Loop. You run every 3 days whi
 
 ---
 
-## Step 2 — Execute a Time-Windowed OSINT Hunt (Follow `meta/loop-hunter.md`)
+## Step 2: Execute a Time-Windowed OSINT Hunt (Follow `meta/loop-hunter.md`)
 
 Default look-back window: **last 4 days** (`since:<YYYY-MM-DD>`), widened to **7 days** only if a channel yields fewer than 2 strong candidates. Record the exact window used in `ledger.json` and `meta/discovery-ledger.tsv`.
 
-Hunt across all five channels in priority order (skip anything already in `catalog.json`, `meta/discovery-ledger.tsv`, or `ledger.json` — **match by meaning, not just wording**):
+Hunt across all five channels in priority order (skip anything already in `catalog.json`, `meta/discovery-ledger.tsv`, or `ledger.json`: **match by meaning, not just wording**):
 
 1. **Personal Readwise (`loops` tag):**
    - Resolve `awesome-loops/READWISE_API_KEY` in memory via `runpane secrets resolve awesome-loops/READWISE_API_KEY --json --pane-dir /Users/parsas/.pane` (NEVER print, log, or commit the token!).
@@ -40,7 +40,7 @@ Hunt across all five channels in priority order (skip anything already in `catal
 
 ---
 
-## Step 3 — Apply the Strict Taste Bar
+## Step 3: Apply the Strict Taste Bar
 
 Keep a candidate ONLY if it clears **all four** criteria from `meta/loop-hunter.md`:
 1. **High ambition or sharp framing** (skip generic "fix lint / write tests" fluff and hype threads).
@@ -50,22 +50,22 @@ Keep a candidate ONLY if it clears **all four** criteria from `meta/loop-hunter.
 
 ---
 
-## Step 4 — Build, Validate, and Open/Update a Clean PR (Only If New Loops Qualify)
+## Step 4: Build, Validate, and Open/Update a Clean PR (Only If New Loops Qualify)
 
 - **If 0 candidates clear the bar:**
   - Update `/Users/parsas/.pane/loops/awesome-loops-hunter/ledger.json` (new `lastRunAt`, window used, queries run) and write a brief run log in `out/<YYYY-MM-DD>.html`.
-  - **Stay quiet** — open no empty PR, leave zero uncommitted changes in the worktree (so Pane can archive this run cleanly), and post **no** card.
+  - **Stay quiet**: open no empty PR, leave zero uncommitted changes in the worktree (so Pane can archive this run cleanly), and post **no** card.
 - **If ≥ 1 strong net-new loops qualify:**
-  1. Add them to `scripts/build_catalog.py`, run `python3 scripts/build_catalog.py` to regenerate `catalog.json`, `docs/catalog.json`, and `loops/*.md`, update `README.md` counts if changed, and append the run's queries & yield to `meta/discovery-ledger.tsv`.
-  2. Validate: unique IDs, `catalog.json == docs/catalog.json`, zero broken relative Markdown links, zero leaked secrets, and ensure `AGENTS.md` is not staged.
+  1. Add them to `scripts/build_catalog.py`, run `python3 scripts/build_catalog.py` to regenerate `catalog.json`, `docs/catalog.json`, and `loops/*.md`, update `README.md` counts and the `Latest Additions` bullets (keep each `Directory Map` `Signature Loops` cell concise at 4-6 signature items, never piling every new entry into the table), and append the run's queries & yield to `meta/discovery-ledger.tsv`.
+  2. Style & validation: **zero em dashes (U+2014)** in any public-facing copy (use colons, commas, periods, or parentheses instead; `build_catalog.py` enforces this), unique IDs, `catalog.json == docs/catalog.json`, zero broken relative Markdown links, zero leaked secrets, and ensure `AGENTS.md` is not staged.
   3. Commit and push to your run branch and open a clean PR on `parsakhaz/awesome-loops` (never merge to `main` without Parsa's explicit approval!).
   4. Write a self-contained HTML run summary (no JS, no remote images) at `/Users/parsas/.pane/loops/awesome-loops-hunter/out/<YYYY-MM-DD>.html` linking the previous run's HTML report, explaining every new loop, its primary receipt, and why it cleared the bar.
 
 ---
 
-## Step 5 — Communicate Strictly Through Pane Cards (Unattended Loop Rules)
+## Step 5: Communicate Strictly Through Pane Cards (Unattended Loop Rules)
 
-Parsa never opens a loop's terminal or Pane — he only sees Pane Approvals cards and the HTML/PR pages they link.
+Parsa never opens a loop's terminal or Pane: he only sees Pane Approvals cards and the HTML/PR pages they link.
 
 - **One card per run, or none.** NEVER use `--ui info` (it disappears). Always use `--ui options` (waiting card) validated with `--check` first, including `--headline` (<=40 chars), `--subhead` (<=80 chars), `short` button words (<=12 chars), one recommended choice, and `--links` pointing to BOTH the local HTML summary (`path`) and the GitHub PR (`url`).
 - **Update unanswered cards instead of spamming:** If `ledger.json` already has an unanswered `openCardId` from a prior run, update it with `runpane notify --update <openCardId> --what-changed "<one line summary>" ...` rather than posting a second card.

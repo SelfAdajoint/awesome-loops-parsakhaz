@@ -6,25 +6,25 @@
 
 ## Quick Index
 
-- [Find All Implicit State Machines in My App](#implicit-state-machines-one-liner) — The legendary 9-word prompt that exposes hidden boolean soup and triggers entire bug-killing releases.
-- [Explicit State-Machine Transition Table & Concurrency Bug Loop](#expanded-state-machine-audit-fix) — Document every explicit/implicit state machine, find reachable invalid states under retries & concurrency, and fix with regression tests.
-- [Implicit State Machines → Explicit + TLA+ Verification](#state-machines-tla-plus) — Turn messy app state into explicit state machines and mathematically model-check them with TLA+.
-- [Thanos Snap — Multi-Pass Swarm Test-Suite Purge (-43% to -55% Tests)](#theo-thanos-snap-test-purge) — Fan out 165+ parallel subagents with a strict rubric + over-cut security reviewers + AST deletion to delete 424k LOC of low-signal tests.
-- [Nanolize — Rewrite a Whole Repository Into Half the Tokens](#nanolize-whole-repo-rewrite) — Don't trim — rewrite an entire repo from scratch into a minimal nano version while proving every selected behavior passes.
-- [Bug-History Retrospective: 'Start Over to Obviate All Bugs'](#post-mortem-start-over-architecture) — Feed the last week of bugfixes to a frontier model and ask what architectural shift eliminates the entire bug class.
-- [Comment Triage, ADR Extraction & Ratchet-Delete Loop](#matt-pocock-comment-ratchet-delete) — Classify every comment (Tautology / Excuse / Stale / Decision Record), delete junk, turn excuses into issues, and add a lint ratchet.
-- [Delete Everything Not Pulling Its Weight](#pontus-dead-weight-purge) — Purge dead code, unused dependencies, finished feature flags, and duplicate helpers with a clean before/after report.
-- [Cut Branches & LOC by 2–4x With Discriminated Unions](#gabriel-vibecode-2x4x-loc-cut) — Make a vibecoded repo comprehensible to AI again by collapsing branches into strict types and discriminated unions.
-- [/untangle-codebase — Strip Leaky Abstractions & Wrappers](#untangle-codebase-skill) — Systematically unwind copy-paste drift, temporary workarounds, and useless pass-through wrappers.
-- [Fewer, Deeper Modules & Smaller Interfaces (Ousterhout Loop)](#fewer-deeper-modules) — Collapse shallow wrappers, validate data once at the boundary, inline one-off helpers, and strip defensive try/catch noise.
-- [De-Sloppify Pass (Post-Agent Diff Polish)](#de-sloppify-pass) — Strip debug statements, dead branches, and awkward names from an agent-written diff in <=4 bounded turns.
-- [Proof-First Legacy Code & Obsolete Test Purge](#emanuele-deep-test-legacy-purge) — Fan out subagents to prove code and tests are genuinely obsolete before deleting, while fixing real bugs instead of hiding them.
-- [Deepening-Opportunities Architecture Loop (/improve-codebase-architecture)](#matt-pocock-deepen-architecture-report) — Scan a codebase for shallow wrappers and leaky seams, render an interactive HTML report of deepening refactors, then grill & execute your pick.
-- [The 6-Month Blank-Slate Prompt & Harness Wipe Loop](#boris-6month-blank-slate-prompt-wipe) — Every time a new frontier model lands, wipe 80%+ of your legacy system prompts, CLAUDE.md band-aids, and scaffolding — re-adding rules ONLY when the new model demonstrably fails.
-- [Amp Trestle — Extract → Resolve → Survey Graph-Driven Migration Loop](#ampcode-trestle-extract-resolve-survey) — Sourcegraph Amp's checked-in migration skill: materialize your codebase into a disposable Cypher graph and let the ranked unresolved-population survey choose every iteration.
-- [Weekly Codebase Gardener — PR-Scoped Weed Patrol That Converts Fixes Into Loud Rules](#paarangat-weekly-codebase-gardener) — Run once a week on only newly merged PRs: identify dead code & repeated AI mistakes, fix approved weeds, and turn every fix into a loud automated rule so it never returns.
-- [Microsoft `Freehand` — The Bitter-Lesson 200-Word Single-Bash Agent Harness (9.6k★)](#microsoft-freehand-bitter-lesson-harness) — Strip preset workflows and tool wrappers down to ~200 words, one `bash` tool, self-managed context, and a cost/time/context meter — beating every first-party harness on score, cost, and speed.
-- [Anthropic `harness-audit` & `prompt-audit` — Unhobbling Stale Agent Scaffolding](#anthropic-unhobbling-harness-prompt-audit) — Treat every harness guard and prompt rule as a per-model expiring artifact: produce a file:line audit report and a measurement-backed diff stripping obsolete scaffolding.
+- [Find All Implicit State Machines in My App](#implicit-state-machines-one-liner): The legendary 9-word prompt that exposes hidden boolean soup and triggers entire bug-killing releases.
+- [Explicit State-Machine Transition Table & Concurrency Bug Loop](#expanded-state-machine-audit-fix): Document every explicit/implicit state machine, find reachable invalid states under retries & concurrency, and fix with regression tests.
+- [Implicit State Machines → Explicit + TLA+ Verification](#state-machines-tla-plus): Turn messy app state into explicit state machines and mathematically model-check them with TLA+.
+- [Thanos Snap: Multi-Pass Swarm Test-Suite Purge (-43% to -55% Tests)](#theo-thanos-snap-test-purge): Fan out 165+ parallel subagents with a strict rubric + over-cut security reviewers + AST deletion to delete 424k LOC of low-signal tests.
+- [Nanolize: Rewrite a Whole Repository Into Half the Tokens](#nanolize-whole-repo-rewrite): Don't trim, rewrite an entire repo from scratch into a minimal nano version while proving every selected behavior passes.
+- [Bug-History Retrospective: 'Start Over to Obviate All Bugs'](#post-mortem-start-over-architecture): Feed the last week of bugfixes to a frontier model and ask what architectural shift eliminates the entire bug class.
+- [Comment Triage, ADR Extraction & Ratchet-Delete Loop](#matt-pocock-comment-ratchet-delete): Classify every comment (Tautology / Excuse / Stale / Decision Record), delete junk, turn excuses into issues, and add a lint ratchet.
+- [Delete Everything Not Pulling Its Weight](#pontus-dead-weight-purge): Purge dead code, unused dependencies, finished feature flags, and duplicate helpers with a clean before/after report.
+- [Cut Branches & LOC by 2–4x With Discriminated Unions](#gabriel-vibecode-2x4x-loc-cut): Make a vibecoded repo comprehensible to AI again by collapsing branches into strict types and discriminated unions.
+- [/untangle-codebase: Strip Leaky Abstractions & Wrappers](#untangle-codebase-skill): Systematically unwind copy-paste drift, temporary workarounds, and useless pass-through wrappers.
+- [Fewer, Deeper Modules & Smaller Interfaces (Ousterhout Loop)](#fewer-deeper-modules): Collapse shallow wrappers, validate data once at the boundary, inline one-off helpers, and strip defensive try/catch noise.
+- [De-Sloppify Pass (Post-Agent Diff Polish)](#de-sloppify-pass): Strip debug statements, dead branches, and awkward names from an agent-written diff in <=4 bounded turns.
+- [Proof-First Legacy Code & Obsolete Test Purge](#emanuele-deep-test-legacy-purge): Fan out subagents to prove code and tests are genuinely obsolete before deleting, while fixing real bugs instead of hiding them.
+- [Deepening-Opportunities Architecture Loop (/improve-codebase-architecture)](#matt-pocock-deepen-architecture-report): Scan a codebase for shallow wrappers and leaky seams, render an interactive HTML report of deepening refactors, then grill & execute your pick.
+- [The 6-Month Blank-Slate Prompt & Harness Wipe Loop](#boris-6month-blank-slate-prompt-wipe): Every time a new frontier model lands, wipe 80%+ of your legacy system prompts, CLAUDE.md band-aids, and scaffolding, re-adding rules ONLY when the new model demonstrably fails.
+- [Amp Trestle: Extract → Resolve → Survey Graph-Driven Migration Loop](#ampcode-trestle-extract-resolve-survey): Sourcegraph Amp's checked-in migration skill: materialize your codebase into a disposable Cypher graph and let the ranked unresolved-population survey choose every iteration.
+- [Weekly Codebase Gardener: PR-Scoped Weed Patrol That Converts Fixes Into Loud Rules](#paarangat-weekly-codebase-gardener): Run once a week on only newly merged PRs: identify dead code & repeated AI mistakes, fix approved weeds, and turn every fix into a loud automated rule so it never returns.
+- [Microsoft `Freehand`: The Bitter-Lesson 200-Word Single-Bash Agent Harness (9.6k★)](#microsoft-freehand-bitter-lesson-harness): Strip preset workflows and tool wrappers down to ~200 words, one `bash` tool, self-managed context, and a cost/time/context meter, beating every first-party harness on score, cost, and speed.
+- [Anthropic `harness-audit` & `prompt-audit`: Unhobbling Stale Agent Scaffolding](#anthropic-unhobbling-harness-prompt-audit): Treat every harness guard and prompt rule as a per-model expiring artifact: produce a file:line audit report and a measurement-backed diff stripping obsolete scaffolding.
 
 ---
 
@@ -33,7 +33,7 @@
 
 *The legendary 9-word prompt that exposes hidden boolean soup and triggers entire bug-killing releases.*
 
-- **Author / Source:** @steveruizok (Steve Ruiz, tldraw) — [https://x.com/steveruizok/status/2116552016218710389](https://x.com/steveruizok/status/2116552016218710389)
+- **Author / Source:** @steveruizok (Steve Ruiz, tldraw) · [https://x.com/steveruizok/status/2116552016218710389](https://x.com/steveruizok/status/2116552016218710389)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Claude Code`, `Neon Swarm`, `Codex` · **Discovery Channels:** `readwise`, `x-grok`
 
 ```text
@@ -50,7 +50,7 @@ Find all of the implicit state machines in my app.
 
 *Document every explicit/implicit state machine, find reachable invalid states under retries & concurrency, and fix with regression tests.*
 
-- **Author / Source:** @trevin (Trevin Chow) — [https://x.com/trevin/status/2118690987153186845](https://x.com/trevin/status/2118690987153186845)
+- **Author / Source:** @trevin (Trevin Chow) · [https://x.com/trevin/status/2118690987153186845](https://x.com/trevin/status/2118690987153186845)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Neon Swarm`, `Codex` · **Discovery Channels:** `readwise`, `x-grok`
 
 ```text
@@ -67,7 +67,7 @@ Find the app's explicit and implicit state machines and document their states, i
 
 *Turn messy app state into explicit state machines and mathematically model-check them with TLA+.*
 
-- **Author / Source:** @elianiva_ — [https://x.com/elianiva_/status/2123796526434767197](https://x.com/elianiva_/status/2123796526434767197)
+- **Author / Source:** @elianiva_ · [https://x.com/elianiva_/status/2123796526434767197](https://x.com/elianiva_/status/2123796526434767197)
 - **Ambition:** `delusional` · **Runtimes:** `Claude Code`, `Neon Swarm`, `Codex` · **Discovery Channels:** `readwise`
 
 ```text
@@ -80,11 +80,11 @@ Find all implicit state machines in this codebase, make them explicit discrimina
 ---
 
 <a id="theo-thanos-snap-test-purge"></a>
-## Thanos Snap — Multi-Pass Swarm Test-Suite Purge (-43% to -55% Tests)
+## Thanos Snap: Multi-Pass Swarm Test-Suite Purge (-43% to -55% Tests)
 
 *Fan out 165+ parallel subagents with a strict rubric + over-cut security reviewers + AST deletion to delete 424k LOC of low-signal tests.*
 
-- **Author / Source:** @theo (pingdotgg/t3code) — [https://github.com/pingdotgg/t3code/pull/49319](https://github.com/pingdotgg/t3code/pull/49319)
+- **Author / Source:** @theo (pingdotgg/t3code) · [https://github.com/pingdotgg/t3code/pull/49319](https://github.com/pingdotgg/t3code/pull/49319)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Claude Code`, `Multi-Model` · **Discovery Channels:** `theo-t3`, `oss-forensics`
 
 ```text
@@ -106,11 +106,11 @@ Execution:
 ---
 
 <a id="nanolize-whole-repo-rewrite"></a>
-## Nanolize — Rewrite a Whole Repository Into Half the Tokens
+## Nanolize: Rewrite a Whole Repository Into Half the Tokens
 
-*Don't trim — rewrite an entire repo from scratch into a minimal nano version while proving every selected behavior passes.*
+*Don't trim, rewrite an entire repo from scratch into a minimal nano version while proving every selected behavior passes.*
 
-- **Author / Source:** @yukangchen_ (NVIDIA Labs · NVlabs/nanolize) — [https://github.com/NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+- **Author / Source:** @yukangchen_ (NVIDIA Labs · NVlabs/nanolize) · [https://github.com/NVlabs/nanolize](https://github.com/NVlabs/nanolize)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Codex`, `Neon Swarm` · **Discovery Channels:** `readwise`, `oss-forensics`
 
 ```text
@@ -134,7 +134,7 @@ Select the exact behaviors of this repository to preserve, build a behavioral ve
 
 *Feed the last week of bugfixes to a frontier model and ask what architectural shift eliminates the entire bug class.*
 
-- **Author / Source:** @steveruizok (Steve Ruiz, tldraw) — [https://x.com/steveruizok/status/2124233664326467953](https://x.com/steveruizok/status/2124233664326467953)
+- **Author / Source:** @steveruizok (Steve Ruiz, tldraw) · [https://x.com/steveruizok/status/2124233664326467953](https://x.com/steveruizok/status/2124233664326467953)
 - **Ambition:** `production` · **Runtimes:** `Any Agent`, `Claude Code`, `Neon Swarm` · **Discovery Channels:** `readwise`
 
 ```text
@@ -151,7 +151,7 @@ Look at the last week of bugfixes (git log + closed PRs/issues). If we were to s
 
 *Classify every comment (Tautology / Excuse / Stale / Decision Record), delete junk, turn excuses into issues, and add a lint ratchet.*
 
-- **Author / Source:** @mattpocockuk (Matt Pocock) — [https://x.com/mattpocockuk/status/2123798388227403983](https://x.com/mattpocockuk/status/2123798388227403983)
+- **Author / Source:** @mattpocockuk (Matt Pocock) · [https://x.com/mattpocockuk/status/2123798388227403983](https://x.com/mattpocockuk/status/2123798388227403983)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex`, `Any Agent` · **Discovery Channels:** `readwise`
 
 ```text
@@ -183,7 +183,7 @@ Once this is done:
 
 *Purge dead code, unused dependencies, finished feature flags, and duplicate helpers with a clean before/after report.*
 
-- **Author / Source:** @pontusab (Pontus Abrahamsson) — [https://x.com/pontusab/status/2129602086052761849](https://x.com/pontusab/status/2129602086052761849)
+- **Author / Source:** @pontusab (Pontus Abrahamsson) · [https://x.com/pontusab/status/2129602086052761849](https://x.com/pontusab/status/2129602086052761849)
 - **Ambition:** `everyday` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex`, `Neon Swarm` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -200,7 +200,7 @@ Delete everything in this codebase that isn't pulling its weight (dead code, unu
 
 *Make a vibecoded repo comprehensible to AI again by collapsing branches into strict types and discriminated unions.*
 
-- **Author / Source:** @gabriel1 — [https://x.com/gabriel1/status/2129588890600423774](https://x.com/gabriel1/status/2129588890600423774)
+- **Author / Source:** @gabriel1 · [https://x.com/gabriel1/status/2129588890600423774](https://x.com/gabriel1/status/2129588890600423774)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `readwise`
 
 ```text
@@ -213,11 +213,11 @@ Question every single big-picture abstraction, and ruthlessly cut the number of 
 ---
 
 <a id="untangle-codebase-skill"></a>
-## /untangle-codebase — Strip Leaky Abstractions & Wrappers
+## /untangle-codebase: Strip Leaky Abstractions & Wrappers
 
 *Systematically unwind copy-paste drift, temporary workarounds, and useless pass-through wrappers.*
 
-- **Author / Source:** @mazeincoding (caldoai/skills) — [https://x.com/mazeincoding/status/2118378945557004477](https://x.com/mazeincoding/status/2118378945557004477)
+- **Author / Source:** @mazeincoding (caldoai/skills) · [https://x.com/mazeincoding/status/2118378945557004477](https://x.com/mazeincoding/status/2118378945557004477)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex` · **Discovery Channels:** `readwise`, `oss-forensics`
 
 ```text
@@ -234,7 +234,7 @@ Run /untangle-codebase (or audit this module): hunt down leaky abstractions, cop
 
 *Collapse shallow wrappers, validate data once at the boundary, inline one-off helpers, and strip defensive try/catch noise.*
 
-- **Author / Source:** @Voxyz_ai — [https://x.com/search?q=%22Fewer%2C%20deeper%20modules%2C%20smaller%20interfaces%22](https://x.com/search?q=%22Fewer%2C%20deeper%20modules%2C%20smaller%20interfaces%22)
+- **Author / Source:** @Voxyz_ai · [https://x.com/search?q=%22Fewer%2C%20deeper%20modules%2C%20smaller%20interfaces%22](https://x.com/search?q=%22Fewer%2C%20deeper%20modules%2C%20smaller%20interfaces%22)
 - **Ambition:** `production` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -251,11 +251,11 @@ Refactor this module following one rule: Fewer, deeper modules, smaller interfac
 
 *Strip debug statements, dead branches, and awkward names from an agent-written diff in <=4 bounded turns.*
 
-- **Author / Source:** loops.elorm.xyz · serenakeyitan/awesome-agent-loops — [https://loops.elorm.xyz/loops](https://loops.elorm.xyz/loops)
+- **Author / Source:** loops.elorm.xyz · serenakeyitan/awesome-agent-loops · [https://loops.elorm.xyz/loops](https://loops.elorm.xyz/loops)
 - **Ambition:** `everyday` · **Runtimes:** `Claude Code`, `Codex`, `Cursor` · **Discovery Channels:** `existing-directory`
 
 ```text
-/goal the recent diff is clean and convention-aligned — review git diff against main for debug code, dead branches, unnecessary casts, and bad names; fix with minimal edits until `npm run lint && npm test` passes; stop after 4 turns.
+/goal the recent diff is clean and convention-aligned, review git diff against main for debug code, dead branches, unnecessary casts, and bad names; fix with minimal edits until `npm run lint && npm test` passes; stop after 4 turns.
 ```
 
 - **Verifier / Stop Signal:** `npm run lint && npm test` exits 0 + minimal focused diff.
@@ -268,7 +268,7 @@ Refactor this module following one rule: Fewer, deeper modules, smaller interfac
 
 *Fan out subagents to prove code and tests are genuinely obsolete before deleting, while fixing real bugs instead of hiding them.*
 
-- **Author / Source:** @emanueledpt — [https://x.com/emanueledpt/status/2111457244311347691](https://x.com/emanueledpt/status/2111457244311347691)
+- **Author / Source:** @emanueledpt · [https://x.com/emanueledpt/status/2111457244311347691](https://x.com/emanueledpt/status/2111457244311347691)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -285,11 +285,11 @@ Run a deep test audit to find unused legacy code, using subagents where helpful.
 
 *Scan a codebase for shallow wrappers and leaky seams, render an interactive HTML report of deepening refactors, then grill & execute your pick.*
 
-- **Author / Source:** Matt Pocock (mattpocock/skills) — [https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md)
+- **Author / Source:** Matt Pocock (mattpocock/skills) · [https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex` · **Discovery Channels:** `youtube`, `oss-forensics`
 
 ```text
-Scan this codebase for architectural friction and propose "deepening opportunities" — refactors that collapse shallow pass-through modules into deep, testable, AI-navigable modules.
+Scan this codebase for architectural friction and propose "deepening opportunities", refactors that collapse shallow pass-through modules into deep, testable, AI-navigable modules.
 Apply strict criteria:
 - The deletion test & "the interface is the test surface"
 - "One adapter = hypothetical seam (inline it); two = real seam (keep it)"
@@ -306,9 +306,9 @@ Output a visual HTML report ranking the top deepening refactors by leverage, the
 <a id="boris-6month-blank-slate-prompt-wipe"></a>
 ## The 6-Month Blank-Slate Prompt & Harness Wipe Loop
 
-*Every time a new frontier model lands, wipe 80%+ of your legacy system prompts, CLAUDE.md band-aids, and scaffolding — re-adding rules ONLY when the new model demonstrably fails.*
+*Every time a new frontier model lands, wipe 80%+ of your legacy system prompts, CLAUDE.md band-aids, and scaffolding, re-adding rules ONLY when the new model demonstrably fails.*
 
-- **Author / Source:** Boris Cherny & Lydia Hallie (Anthropic · YC & AI Engineer) — [https://www.youtube.com/watch?v=qyPCVqFUyDo](https://www.youtube.com/watch?v=qyPCVqFUyDo)
+- **Author / Source:** Boris Cherny & Lydia Hallie (Anthropic · YC & AI Engineer) · [https://www.youtube.com/watch?v=qyPCVqFUyDo](https://www.youtube.com/watch?v=qyPCVqFUyDo)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Codex`, `Any Agent` · **Discovery Channels:** `youtube`, `anthropic`
 
 ```text
@@ -325,11 +325,11 @@ Output a visual HTML report ranking the top deepening refactors by leverage, the
 ---
 
 <a id="ampcode-trestle-extract-resolve-survey"></a>
-## Amp Trestle — Extract → Resolve → Survey Graph-Driven Migration Loop
+## Amp Trestle: Extract → Resolve → Survey Graph-Driven Migration Loop
 
 *Sourcegraph Amp's checked-in migration skill: materialize your codebase into a disposable Cypher graph and let the ranked unresolved-population survey choose every iteration.*
 
-- **Author / Source:** Amp / Sourcegraph (ampcode/trestle) — [https://github.com/ampcode/trestle/blob/main/.agents/skills/loop/SKILL.md](https://github.com/ampcode/trestle/blob/main/.agents/skills/loop/SKILL.md)
+- **Author / Source:** Amp / Sourcegraph (ampcode/trestle) · [https://github.com/ampcode/trestle/blob/main/.agents/skills/loop/SKILL.md](https://github.com/ampcode/trestle/blob/main/.agents/skills/loop/SKILL.md)
 - **Ambition:** `production` · **Runtimes:** `Amp`, `Any Agent` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -340,7 +340,7 @@ trestle resolve   # facts -> nodes/edges/evidence/claims (idempotent)
 trestle survey    # rank the unresolved population by impact
 trestle project build && trestle project query 'MATCH ...'
 ```
-Let `trestle survey` — never guesswork — pick the highest-leverage unresolved cluster next, migrate it, re-extract/resolve, and repeat until open claims and stub nodes hit zero.
+Let `trestle survey` (never guesswork) pick the highest-leverage unresolved cluster next, migrate it, re-extract/resolve, and repeat until open claims and stub nodes hit zero.
 ```
 
 - **Verifier / Stop Signal:** Idempotent fact extraction + ranked unresolved-population survey counts converging to zero.
@@ -350,11 +350,11 @@ Let `trestle survey` — never guesswork — pick the highest-leverage unresolve
 ---
 
 <a id="paarangat-weekly-codebase-gardener"></a>
-## Weekly Codebase Gardener — PR-Scoped Weed Patrol That Converts Fixes Into Loud Rules
+## Weekly Codebase Gardener: PR-Scoped Weed Patrol That Converts Fixes Into Loud Rules
 
 *Run once a week on only newly merged PRs: identify dead code & repeated AI mistakes, fix approved weeds, and turn every fix into a loud automated rule so it never returns.*
 
-- **Author / Source:** Paarangat (@paarangatrai) — [https://x.com/paarangatrai/status/2129329894807236856](https://x.com/paarangatrai/status/2129329894807236856)
+- **Author / Source:** Paarangat (@paarangatrai) · [https://x.com/paarangatrai/status/2129329894807236856](https://x.com/paarangatrai/status/2129329894807236856)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Cursor`, `Any Agent` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -362,7 +362,7 @@ You're my codebase gardener. Run weekly on newly merged PRs:
 1. Read this repo and any new PRs since last week. Don't change anything yet.
 2. List the weeds: dead code, duplicated logic, sloppy patterns, and mistakes AI agents keep repeating.
 3. Wait for my ok before fixing, then fix them in a clean PR for me to review.
-4. Turn EVERY fix into a rule so it can't come back: a lint rule, a test, a stricter type, or a line in `AGENTS.md` — prefer rules that fail loudly over prose docs.
+4. Turn EVERY fix into a rule so it can't come back: a lint rule, a test, a stricter type, or a line in `AGENTS.md`, prefer rules that fail loudly over prose docs.
 5. Next week, check ONLY the new PRs. If nothing's new, say so.
 ```
 
@@ -373,15 +373,15 @@ You're my codebase gardener. Run weekly on newly merged PRs:
 ---
 
 <a id="microsoft-freehand-bitter-lesson-harness"></a>
-## Microsoft `Freehand` — The Bitter-Lesson 200-Word Single-Bash Agent Harness (9.6k★)
+## Microsoft `Freehand`: The Bitter-Lesson 200-Word Single-Bash Agent Harness (9.6k★)
 
-*Strip preset workflows and tool wrappers down to ~200 words, one `bash` tool, self-managed context, and a cost/time/context meter — beating every first-party harness on score, cost, and speed.*
+*Strip preset workflows and tool wrappers down to ~200 words, one `bash` tool, self-managed context, and a cost/time/context meter, beating every first-party harness on score, cost, and speed.*
 
-- **Author / Source:** Microsoft Research AgentOpt (microsoft/FreeHand · arXiv:2612.02442) — [https://github.com/microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+- **Author / Source:** Microsoft Research AgentOpt (microsoft/FreeHand · arXiv:2612.02442) · [https://github.com/microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 - **Ambition:** `delusional` · **Runtimes:** `Freehand`, `GPT-6 Astra`, `Claude Opus 5.5`, `Frontier Models` · **Discovery Channels:** `x-dorks`, `github-dork`
 
 ```text
-Apply the Bitter Lesson directly to your agent harness (for frontier models only — run inside an isolated container/VM):
+Apply the Bitter Lesson directly to your agent harness (for frontier models only, run inside an isolated container/VM):
 1. Delete preset multi-stage workflows, rigid tool catalogs, and defensive orchestration scaffolding that were patches for weaker models.
 2. Give the model ONLY:
    - A ~200-word runtime description
@@ -398,11 +398,11 @@ Apply the Bitter Lesson directly to your agent harness (for frontier models only
 ---
 
 <a id="anthropic-unhobbling-harness-prompt-audit"></a>
-## Anthropic `harness-audit` & `prompt-audit` — Unhobbling Stale Agent Scaffolding
+## Anthropic `harness-audit` & `prompt-audit`: Unhobbling Stale Agent Scaffolding
 
 *Treat every harness guard and prompt rule as a per-model expiring artifact: produce a file:line audit report and a measurement-backed diff stripping obsolete scaffolding.*
 
-- **Author / Source:** Anthropic (Lance Martin · `anthropics/skills` `harness-audit` & `prompt-audit`) — [https://platform.claude.com/docs/en/build-with-claude/unhobbling-agent-harnesses](https://platform.claude.com/docs/en/build-with-claude/unhobbling-agent-harnesses)
+- **Author / Source:** Anthropic (Lance Martin · `anthropics/skills` `harness-audit` & `prompt-audit`) · [https://platform.claude.com/docs/en/build-with-claude/unhobbling-agent-harnesses](https://platform.claude.com/docs/en/build-with-claude/unhobbling-agent-harnesses)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Claude API`, `Any Agent` · **Discovery Channels:** `anthropic`, `x-dorks`, `github-dork`
 
 ```text
@@ -411,7 +411,7 @@ Run `/claude-api harness-audit` and `/claude-api prompt-audit` against your agen
 Prime directive: a harness setting is a per-model artifact. A component that is dead weight on today's model may have been load-bearing on the previous generation.
 1. Inventory all harness components (loops, per-tool-call reviewers, forced `think` scaffolds, tight token countdowns, ALL-CAPS boosters, narrow single-purpose tools, sub-agent handoffs).
 2. For each finding, record `file:line`, the anti-pattern family it matches, the older model generation it was tuned for, and confidence level.
-3. Never delete effort, `max_tokens`, caps, timeouts, budgets, or compaction thresholds blindly — turn every removal into a falsifiable A/B hypothesis to measure against your eval suite.
+3. Never delete effort, `max_tokens`, caps, timeouts, budgets, or compaction thresholds blindly: turn every removal into a falsifiable A/B hypothesis to measure against your eval suite.
 4. Deliver two artifacts: (a) the full Audit Report, and (b) a Proposed Diff (never auto-applied without user consent). Frame: "Every token earns its place", not "make it short".
 ```
 

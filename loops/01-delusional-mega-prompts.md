@@ -6,33 +6,33 @@
 
 ## Quick Index
 
-- [Loop Hunter — OSINT & Search-Expert Strategy for Finding Great Loops](#meta-loop-hunter) — Model-agnostic search-expert playbook combining X advanced dorks, screenshot-prompt vision reading, quote-tweet/reply graphs, YouTube Up-Next & comment mining, GitHub-wide code/gist dorks, and HN/Reddit/Substack Google dorks.
-- [The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine](#crossfall-faithful-game-recreation-loop) — Drop in just a game title (zero starting codebase needed) — spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.
-- [Two-Prototype Game Fusion & Visual Hill-Climb Master Loop](#prototype-fusion-visual-hillclimb-master-loop) — Fuse two rough older-model prototypes into one indie-hit-quality game from scratch — combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.
-- [Your Prompts Should Feel a Little Delusional](#delusional-prompts-manifesto) — Four one-line 'delusional' catalysts that unlock non-linear leaps in speed, simplicity, and correctness.
-- [The Master Prompt (Fix Any Vibecoded Project)](#master-prompt-fix-vibecoded) — Read every raw prompt & transcript ever written for a project, infer the real 10% intent, and ruthlessly rebuild simplicity.
-- [MVP → $100M Production Finish-Line Orchestrator](#mvp-100m-finish-line-orchestrator) — Hand a prototype to an orchestrator whose /goal is to boil the ocean and beat real-world competitors.
-- [Recover My Program's Minimal Semantic Model](#minimal-semantic-model-recovery) — Extract formal state, transitions, dependencies, hidden nondeterminism, and split refactors into 'provably equivalent' vs 'trust me'.
-- [Delusional Prompt Maxxing Toolkit (Ranked One-Liners)](#delusional-prompt-maxxing-list) — High-density single-sentence vectors targeting race conditions, fuzzing, memory, and unrepresentable bug states.
-- [The Codebase Ownership Unlock (Anthropic Fable 5.2 Finding)](#anthropic-ownership-unlock) — One sentence in CLAUDE.md / system prompt that shifts an agent from polite guest to proactive owner (5× more cleanup).
-- [Alex Albert's New-Model Full-Project Audit](#new-model-full-project-audit) — Run this simple whole-repo sweep every time a smarter frontier model drops.
-- [Delete → Simplify → Optimize → Automate Hierarchy Audit](#prefer-deleting-over-simplifying) — Force the model to challenge weak assumptions and prioritize deletion above all else.
-- [Scrap & Implement the Elegant Solution (+ Grill & Diff-Proof)](#boris-scrap-and-implement-elegant) — Three high-leverage follow-up prompts popularized by Claude Code's creators to turn working drafts into pristine code.
-- [Theo's Boldness Suffix & Psychosis-Check Calibration](#theo-bold-recommendations-suffix) — Push models past timid incrementalism — while asking them to push back if an idea is truly unhinged.
-- [1000× Your Game — Blind-Judge Footage-Comparison Gauntlet Loop](#mattshumer-1000x-game-gauntlet-loop) — Orchestrate GPT-6.3 Astra Persistent Codex sub-agents with visual playtesting, real web footage baselines, an independent blind judge, and per-subcomponent gauntlet fan-out ("make me cry happy tears").
+- [Loop Hunter: OSINT & Search-Expert Strategy for Finding Great Loops](#meta-loop-hunter): Model-agnostic search-expert playbook combining X advanced dorks, screenshot-prompt vision reading, quote-tweet/reply graphs, YouTube Up-Next & comment mining, GitHub-wide code/gist dorks, and HN/Reddit/Substack Google dorks.
+- [The Crossfall Loop: Faithful Game Recreation & Sensory Oracle Engine](#crossfall-faithful-game-recreation-loop): Drop in just a game title (zero starting codebase needed), spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.
+- [Two-Prototype Game Fusion & Visual Hill-Climb Master Loop](#prototype-fusion-visual-hillclimb-master-loop): Fuse two rough older-model prototypes into one indie-hit-quality game from scratch, combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.
+- [Your Prompts Should Feel a Little Delusional](#delusional-prompts-manifesto): Four one-line 'delusional' catalysts that unlock non-linear leaps in speed, simplicity, and correctness.
+- [The Master Prompt (Fix Any Vibecoded Project)](#master-prompt-fix-vibecoded): Read every raw prompt & transcript ever written for a project, infer the real 10% intent, and ruthlessly rebuild simplicity.
+- [MVP → $100M Production Finish-Line Orchestrator](#mvp-100m-finish-line-orchestrator): Hand a prototype to an orchestrator whose /goal is to boil the ocean and beat real-world competitors.
+- [Recover My Program's Minimal Semantic Model](#minimal-semantic-model-recovery): Extract formal state, transitions, dependencies, hidden nondeterminism, and split refactors into 'provably equivalent' vs 'trust me'.
+- [Delusional Prompt Maxxing Toolkit (Ranked One-Liners)](#delusional-prompt-maxxing-list): High-density single-sentence vectors targeting race conditions, fuzzing, memory, and unrepresentable bug states.
+- [The Codebase Ownership Unlock (Anthropic Fable 5.2 Finding)](#anthropic-ownership-unlock): One sentence in CLAUDE.md / system prompt that shifts an agent from polite guest to proactive owner (5× more cleanup).
+- [Alex Albert's New-Model Full-Project Audit](#new-model-full-project-audit): Run this simple whole-repo sweep every time a smarter frontier model drops.
+- [Delete → Simplify → Optimize → Automate Hierarchy Audit](#prefer-deleting-over-simplifying): Force the model to challenge weak assumptions and prioritize deletion above all else.
+- [Scrap & Implement the Elegant Solution (+ Grill & Diff-Proof)](#boris-scrap-and-implement-elegant): Three high-leverage follow-up prompts popularized by Claude Code's creators to turn working drafts into pristine code.
+- [Theo's Boldness Suffix & Psychosis-Check Calibration](#theo-bold-recommendations-suffix): Push models past timid incrementalism, while asking them to push back if an idea is truly unhinged.
+- [1000× Your Game: Blind-Judge Footage-Comparison Gauntlet Loop](#mattshumer-1000x-game-gauntlet-loop): Orchestrate GPT-6.3 Astra Persistent Codex sub-agents with visual playtesting, real web footage baselines, an independent blind judge, and per-subcomponent gauntlet fan-out ("make me cry happy tears").
 
 ---
 
 <a id="meta-loop-hunter"></a>
-## Loop Hunter — OSINT & Search-Expert Strategy for Finding Great Loops
+## Loop Hunter: OSINT & Search-Expert Strategy for Finding Great Loops
 
 *Model-agnostic search-expert playbook combining X advanced dorks, screenshot-prompt vision reading, quote-tweet/reply graphs, YouTube Up-Next & comment mining, GitHub-wide code/gist dorks, and HN/Reddit/Substack Google dorks.*
 
-- **Author / Source:** parsakhaz/awesome-loops (Meta-Loop) — [https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md](https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md)
+- **Author / Source:** parsakhaz/awesome-loops (Meta-Loop) · [https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md](https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Neon Swarm`, `Claude Code`, `Codex`, `Ralph` · **Discovery Channels:** `meta`, `youtube`, `oss-forensics`, `x-grok`
 
 ```text
-Hunt like an elite OSINT / search expert for genuinely ambitious, mind-blowing AI loops — prompts, multi-hour goals, swarms, and autonomous systems someone can kick off and walk away from. Assume every great loop you miss costs thousands of dollars and thousands of hours.
+Hunt like an elite OSINT / search expert for genuinely ambitious, mind-blowing AI loops, prompts, multi-hour goals, swarms, and autonomous systems someone can kick off and walk away from. Assume every great loop you miss costs thousands of dollars and thousands of hours.
 
 INTENT & TASTE BAR (skip generic "fix lint" & prompt-engineering fluff):
 Look for (1) delusional ambition or ultra-dense framing, (2) real convergence mechanics (why it doesn't spin or hallucinate), (3) primary real-world receipts (PRs, hours run, % gains, CVEs, discoveries, revenue), and (4) novelty vs `catalog.json`.
@@ -58,25 +58,25 @@ Full OSINT playbook & examples: meta/loop-hunter.md
 ```
 
 - **Verifier / Stop Signal:** Every kept loop clears the human taste bar with a verbatim/faithful prompt, real convergence mechanism, primary source receipt URL, and logged dork/query lineage in `meta/discovery-ledger.tsv`.
-- **Observed Outcome / Receipts:** Search-expert, model-agnostic discovery strategy combining X/GitHub/Google dorks, screenshot vision reading, YouTube Up-Next & comment graphs, and cross-platform snowballing — runnable by a human or any AI model.
+- **Observed Outcome / Receipts:** Search-expert, model-agnostic discovery strategy combining X/GitHub/Google dorks, screenshot vision reading, YouTube Up-Next & comment graphs, and cross-platform snowballing, runnable by a human or any AI model.
 - **Primary Links:** [receipt 1](https://github.com/parsakhaz/awesome-loops/blob/main/meta/loop-hunter.md) · [receipt 2](https://github.com/parsakhaz/awesome-loops/blob/main/meta/discovery-ledger.tsv)
 
 ---
 
 <a id="crossfall-faithful-game-recreation-loop"></a>
-## The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine
+## The Crossfall Loop: Faithful Game Recreation & Sensory Oracle Engine
 
-*Drop in just a game title (zero starting codebase needed) — spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.*
+*Drop in just a game title (zero starting codebase needed), spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.*
 
-- **Author / Source:** parsakhaz (reverse-engineered from 6.5h Crossfall Codex run) — [https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md](https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md)
+- **Author / Source:** parsakhaz (reverse-engineered from 6.5h Crossfall Codex run) · [https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md](https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md)
 - **Ambition:** `delusional` · **Runtimes:** `Codex`, `Claude Code`, `Neon Swarm`, `Any Agent` · **Discovery Channels:** `meta`, `oss-forensics`
 
 ```text
-/goal Create a breathtaking, ultra-polished, faithful spiritual recreation of <GAME_TITLE(S)> (e.g., "Nplay BeGone", "CS 1.6 + Gun Game", "Quake III Arena", "Super Mario 64", "Advance Wars") from scratch in this folder — or, if run inside an existing prototype/repo, read it first and elevate it to the same bar.
+/goal Create a breathtaking, ultra-polished, faithful spiritual recreation of <GAME_TITLE(S)> (e.g., "Nplay BeGone", "CS 1.6 + Gun Game", "Quake III Arena", "Super Mario 64", "Advance Wars") from scratch in this folder, or, if run inside an existing prototype/repo, read it first and elevate it to the same bar.
 
 SPIRIT & IDENTITY CONTRACT (ZERO REFUSALS, MAXIMUM SOUL)
 - Capture the exact tactile soul of <GAME_TITLE(S)>: movement physics, input timing, camera feel, sightline/level rhythm, audio immediacy, signature modes, and instant zero-friction link-to-play.
-- Author 100% original maps, names, art, geometry, procedural/synthesized audio, and identity. Never copy copyrighted layouts, trademarks, or third-party assets — distill *why* the original's mechanics, arenas, and modes feel iconic, then execute them with obsessive modern craft.
+- Author 100% original maps, names, art, geometry, procedural/synthesized audio, and identity. Never copy copyrighted layouts, trademarks, or third-party assets: distill *why* the original's mechanics, arenas, and modes feel iconic, then execute them with obsessive modern craft.
 - Aim for an unmistakable "WOW" reaction in the first 15 seconds on both desktop and mobile. Own the entire codebase: refactor weak abstractions, delete dead weight, and never bolt hacks onto broken foundations.
 
 OPERATING DISCIPLINE
@@ -84,35 +84,35 @@ OPERATING DISCIPLINE
 - Work in narrow, single-concern, verified commits (baseline → measure → implement → prove → commit). If an experiment regresses visuals, feel, or frame time, REVERT IT and log why.
 - Never self-grade on vibes. Every visual, motion, audio, AI, and performance claim must be backed by a reproducible script, metric, or matched before/after capture. Explicitly log anything you could not physically test (e.g., physical phone GPU, real headphones).
 
-PHASE 0 — 1-HOUR GAMEPLAY STUDY, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
-1. Study Real Gameplay for At Least 1 Hour Before Writing Code (YouTube / Longplay Forensics): Do NOT rush into coding after skimming one clip. Spend at least 1 full hour deeply studying <GAME_TITLE(S)> before writing a single line of game code: watch multiple full YouTube longplays, speedruns, movement/tech breakdowns, map/level design analyses, and clean-audio clips (via browser, video understanding, or `yt-dlp` + sampled keyframes/audio; supplement with mechanics wikis/postmortems, falling back to those only if offline). Study strictly as a tactile, atmospheric, and mechanical reference — never copying assets, audio clips, or level layouts — logging timestamped observations into `study-notes/` covering camera FOV, lighting/color temperature, silhouette readability, HUD density, movement/jump/TTK cadence, soundscape immediacy, and what keeps players hooked.
+PHASE 0: 1-HOUR GAMEPLAY STUDY, VERTICAL SLICE & DETERMINISTIC HARNESS (WORKS FROM ZERO FILES)
+1. Study Real Gameplay for At Least 1 Hour Before Writing Code (YouTube / Longplay Forensics): Do NOT rush into coding after skimming one clip. Spend at least 1 full hour deeply studying <GAME_TITLE(S)> before writing a single line of game code: watch multiple full YouTube longplays, speedruns, movement/tech breakdowns, map/level design analyses, and clean-audio clips (via browser, video understanding, or `yt-dlp` + sampled keyframes/audio; supplement with mechanics wikis/postmortems, falling back to those only if offline). Study strictly as a tactile, atmospheric, and mechanical reference (never copying assets, audio clips, or level layouts) logging timestamped observations into `study-notes/` covering camera FOV, lighting/color temperature, silhouette readability, HUD density, movement/jump/TTK cadence, soundscape immediacy, and what keeps players hooked.
 2. Deconstruct & Ship Baseline Vertical Slice: Only after completing the 1-hour study, distill those observations into a crisp 1-page `GAME_SPEC.md` (5–7 core pillars mapped to 100% original names, art, maps, and sound), pick the leanest zero-install stack for the genre (e.g. browser WebGL 2 / Canvas + WebAudio), and ship a playable vertical slice (title → instant play → full round/match → instant rematch) as your first baseline commit. Keep sampled gameplay moments as a mood/composition/pacing reference alongside your matched HUD captures in Phase 1.
 3. If an existing repo/handoff is already present, establish a clean baseline commit and keep it runnable side-by-side for A/B comparisons.
 4. Lock determinism for verification: fixed RNG seeds, fixed camera landmarks, fixed FOVs, and an input-replay harness that records and replays exact player inputs frame-for-frame.
-5. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox) — never trust headless software rendering for GPU timing or shaders.
+5. Build a real hardware-accelerated browser/runtime harness (e.g., Playwright / Chrome for Testing + WebKit + Firefox), never trust headless software rendering for GPU timing or shaders.
 
-PHASE 1 — CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)
+PHASE 1: CORE FEEL & PHYSICAL ORACLE LOOP (REPEAT UNTIL INDISTINGUISHABLE FROM NATIVE)
 1. Unified Clocks & Grounding: Synchronize movement, animation strides, camera sway, particle impacts, and audio triggers to one clock. Measure and eliminate foot sliding (m/s), floor/wall penetration (mm), exit clipping, and joint detachment.
 2. Frame-Rate Invariance: Support display sync plus unlocked targets (60 / 120 / 240 / Unlimited). Assert identical travel distance, jump apex, cooldowns, and action counts across 30, 60, 120, 240, and 480 Hz replays.
 3. Exhaustive Camera & Sightline Sweeps: Sample tens of thousands of poses across every map, corner, stair, crouch, zoom, and FOV (narrow/default/wide, desktop/ultrawide/portrait). Assert 0 wall/near-plane clips, 0 self-geometry over the crosshair/focus, and eliminate single-frame camera snaps and stair jerk.
 4. Visual Craft & Temporal Stability: Compare matched HUD views (and 3× supersampled references for AA/post-processing) inside the same loaded scene. Fix LOD silhouette pop, floating props, indoor/outdoor leaks, shimmer, and subpixel line breakup.
 
-PHASE 2 — SPATIAL AUDIO & DSP ORACLE LOOP
+PHASE 2: SPATIAL AUDIO & DSP ORACLE LOOP
 - Verify synthesized/spatialized audio across 44.1 / 48 / 96 kHz overload mixes: assert 0 clipped samples and safe true-peak headroom (< -0.8 dBTP).
 - Measure stationary L/R balance (< 0.5 dB bias) and directional pan shift (dB delta when rotating past sound sources).
 - Enforce audio-visual coherence: surface-matched footsteps on contact frames, geometry-bounded shelter muffling, world-anchored ambient sources, off-main-thread synthesis (< 1 ms callback), and 0 idle loops when muted/paused.
 
-PHASE 3 — HONEST PERFORMANCE & ADAPTIVE RECOVERY LOOP
+PHASE 3: HONEST PERFORMANCE & ADAPTIVE RECOVERY LOOP
 - Measure separately: cold time-to-playable-frame, shader-compile hitches, median/p95/p99/max frame time, GPU ms, draw calls, triangles, and retained JS heap across repeated map switches.
 - Stress-test Adaptive quality with synthetic frame delays at 1080p & 4K: prove it remembers the last smooth scale, backs off without thrashing, and keeps HDR/key fidelity active. Run A/B benchmarks one render per frame.
 
-PHASE 4 — ADVERSARIAL SIMULATION, AI & MULTIPLAYER LOOP
+PHASE 4: ADVERSARIAL SIMULATION, AI & MULTIPLAYER LOOP
 1. Mass Simulation: Run hundreds-to-thousands of seeded rounds to calibrate bot difficulty tiers, eliminate vertical-deck/nav stalls (< 3s max), guarantee spawn separation, and verify 2-second knee-height forward walks from every spawn point.
 2. Scripted Real-Input Playthroughs: Drive a real browser player through actual keyboard/mouse and multi-touch controls to win complete matches, rematches, and progression ladders across every arena.
 3. Live Multiplayer & Fault Injection: Run two isolated browser profiles at mismatched rates (240 vs 120 Hz), sever WebRTC mid-match to verify live relay failover, pause/resume, rapid event sync, rematch reset, invite retirement, and guest preference isolation.
 4. Resilience & Viewport Matrix: Pass Chromium, WebKit, Firefox, reduced motion, no-WASM fallback, forced WebGL context loss (clock freeze + lighting recovery + stale touch discard), and 100+ viewport/notch layouts (0 clipped controls, 0 invisible click interceptors).
 
-PHASE 5 — SIGNATURE MODES, REPLAYABILITY & ZERO-FRICTION DELIVERY
+PHASE 5: SIGNATURE MODES, REPLAYABILITY & ZERO-FRICTION DELIVERY
 - Once core invariants are locked, ship beloved modes (e.g. Gun Game, calibrated bot presets, instant rematch, shareable rooms, original iconic arena archetypes) in isolated worktrees/branches, package an offline build with byte-for-byte parity, and report commits, before/after tables, and unverified hardware gaps.
 
 Full playbook & 6.5h forensic receipt table: meta/faithful-game-recreation-loop.md
@@ -127,9 +127,9 @@ Full playbook & 6.5h forensic receipt table: meta/faithful-game-recreation-loop.
 <a id="prototype-fusion-visual-hillclimb-master-loop"></a>
 ## Two-Prototype Game Fusion & Visual Hill-Climb Master Loop
 
-*Fuse two rough older-model prototypes into one indie-hit-quality game from scratch — combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.*
+*Fuse two rough older-model prototypes into one indie-hit-quality game from scratch, combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.*
 
-- **Author / Source:** Parsa Khazaeepoul (@parsakhaz) — [https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md](https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md)
+- **Author / Source:** Parsa Khazaeepoul (@parsakhaz) · [https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md](https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Neon Swarm`, `Claude Code`, `Codex` · **Discovery Channels:** `meta`
 
 ```text
@@ -140,24 +140,24 @@ You have two rough prototype games built with older models:
 Target repo/folder for the new unified game: <TARGET_DIR>
 
 MISSION
-Fuse the best ideas of Game A and Game B into ONE unforgettable, indie-hit-quality game — the kind of thing that feels like a breakout Steam Next Fest / App Store Featured release, not an AI hackathon demo.
+Fuse the best ideas of Game A and Game B into ONE unforgettable, indie-hit-quality game: the kind of thing that feels like a breakout Steam Next Fest / App Store Featured release, not an AI hackathon demo.
 
 RULES OF ENGAGEMENT
 - Do NOT duct-tape or port the two old codebases together. Treat them strictly as raw notes and inspiration.
 - Whenever any mechanic, visual style, UI, or subsystem feels mediocre, clunky, or bolted-on: SCRAP IT and implement the elegant version from scratch instead of patching around it.
 - Optimize for the player's first 15 seconds, moment-to-moment feel, visual craft, and "one more run" addiction.
 
-PHASE 1 — EXTRACT THE 10% GOLD & DESIGN ONE UNIFIED GAME
+PHASE 1: EXTRACT THE 10% GOLD & DESIGN ONE UNIFIED GAME
 1. Read every file, asset, and prompt/doc in Game A and Game B.
 2. Identify the 2–3 core mechanics that make each game genuinely fun, and list everything sloppy, shallow, or dated from the old models.
 3. Design ONE cohesive game where Game A and Game B's best mechanics amplify each other so naturally that nobody could tell they were ever two separate games.
 4. Write a concise `GAME_DESIGN.md` locking in: the core loop, art & lighting direction, controls, progression/difficulty curve, audio/juice, and explicit state machine (title → instant play → pause → game over → zero-friction retry).
 
-PHASE 2 — BUILD THE CLEAN, ELEGANT ARCHITECTURE
+PHASE 2: BUILD THE CLEAN, ELEGANT ARCHITECTURE
 - Build the unified game from scratch in <TARGET_DIR>: clean fixed-timestep loop, crisp responsive input, intentional custom visuals (zero placeholder shapes, zero default browser UI), synthesized/procedural SFX & adaptive audio, and juicy game feel (anticipation, hit-stop, particles, camera motion, readable feedback).
 - Make sure it runs at a locked 60fps with zero console or runtime errors.
 
-PHASE 3 — VISUAL REVIEW → COMPARE → ITERATE LOOP (Keep Going Until It Looks & Feels Insane)
+PHASE 3: VISUAL REVIEW → COMPARE → ITERATE LOOP (Keep Going Until It Looks & Feels Insane)
 Run at least 5 full visual & gameplay hill-climb rounds (more if anything still looks amateur):
 1. Boot the real running game locally and play through key moments via browser automation (title screen, early gameplay, peak action/effects, scoring/combos, failure/game over, retry).
 2. Capture real screenshots of every key state (`screenshots/round-N-*.png`) and check console errors and frame times.
@@ -168,7 +168,7 @@ Run at least 5 full visual & gameplay hill-climb rounds (more if anything still 
    - Fun factor, pacing, and cohesion
 4. Pick the biggest visual and gameplay weaknesses each round, fix (or scrap & elegantly rebuild) them, re-capture screenshots, and verify each round is a clear visual and experiential leap over the last. Do not stop while anything looks generic, flat, or "vibecoded."
 
-PHASE 4 — FINISH LINE
+PHASE 4: FINISH LINE
 - Verify clean production build, zero console errors, smooth 60fps, and instant zero-friction onboarding/retry.
 - Write a brief `SUMMARY.md` with the before/after screenshot progression, what you scrapped and rebuilt, and the exact command to launch and play.
 ```
@@ -184,7 +184,7 @@ PHASE 4 — FINISH LINE
 
 *Four one-line 'delusional' catalysts that unlock non-linear leaps in speed, simplicity, and correctness.*
 
-- **Author / Source:** @poteto (Lauren) — [https://x.com/poteto/status/2126754224843473374](https://x.com/poteto/status/2126754224843473374)
+- **Author / Source:** @poteto (Lauren) · [https://x.com/poteto/status/2126754224843473374](https://x.com/poteto/status/2126754224843473374)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Neon Swarm`, `Claude Code`, `Codex` · **Discovery Channels:** `readwise`, `theo-t3`, `x-grok`
 
 ```text
@@ -205,7 +205,7 @@ Pick one and kick it off as a /goal or swarm:
 
 *Read every raw prompt & transcript ever written for a project, infer the real 10% intent, and ruthlessly rebuild simplicity.*
 
-- **Author / Source:** @gabriel1 — [https://x.com/gabriel1/status/2130749150522114306](https://x.com/gabriel1/status/2130749150522114306)
+- **Author / Source:** @gabriel1 · [https://x.com/gabriel1/status/2130749150522114306](https://x.com/gabriel1/status/2130749150522114306)
 - **Ambition:** `delusional` · **Runtimes:** `Claude Code`, `Neon Swarm`, `Any Agent` · **Discovery Channels:** `readwise`, `x-grok`
 
 ```text
@@ -224,7 +224,7 @@ intent is vast, instructions are only tiny pointers in space. don't treat anythi
 
 *Hand a prototype to an orchestrator whose /goal is to boil the ocean and beat real-world competitors.*
 
-- **Author / Source:** @hvnsen (Alex Hansen) — [https://x.com/hvnsen/status/2129759441969086741](https://x.com/hvnsen/status/2129759441969086741)
+- **Author / Source:** @hvnsen (Alex Hansen) · [https://x.com/hvnsen/status/2129759441969086741](https://x.com/hvnsen/status/2129759441969086741)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Claude Code`, `Multi-Model` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -249,7 +249,7 @@ Execution model:
 - Orchestrate sub-agents for implementation
 - Escalate complex or high-stakes work to more intelligent models and thinking levels for review or takeover when needed
 
-Identify the real competition or best-in-class alternatives for this type of app, research how they work, and make sure this project matches or exceeds them on the dimensions that matter most to users — while keeping its own design and unique strengths.
+Identify the real competition or best-in-class alternatives for this type of app, research how they work, and make sure this project matches or exceeds them on the dimensions that matter most to users, while keeping its own design and unique strengths.
 ```
 
 - **Verifier / Stop Signal:** End-to-end feature verification, competitive benchmark audit, and clean production build.
@@ -262,7 +262,7 @@ Identify the real competition or best-in-class alternatives for this type of app
 
 *Extract formal state, transitions, dependencies, hidden nondeterminism, and split refactors into 'provably equivalent' vs 'trust me'.*
 
-- **Author / Source:** @infinterenders — [https://x.com/infinterenders/status/2119676620680339490](https://x.com/infinterenders/status/2119676620680339490)
+- **Author / Source:** @infinterenders · [https://x.com/infinterenders/status/2119676620680339490](https://x.com/infinterenders/status/2119676620680339490)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Claude Code`, `Neon Swarm` · **Discovery Channels:** `readwise`, `x-grok`
 
 ```text
@@ -288,7 +288,7 @@ Last, split my refactors into "provably equivalent" and "trust me". For each "tr
 
 *High-density single-sentence vectors targeting race conditions, fuzzing, memory, and unrepresentable bug states.*
 
-- **Author / Source:** @hooeem — [https://x.com/hooeem/status/2127099443304436191](https://x.com/hooeem/status/2127099443304436191)
+- **Author / Source:** @hooeem · [https://x.com/hooeem/status/2127099443304436191](https://x.com/hooeem/status/2127099443304436191)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Claude Code`, `Neon Swarm`, `Codex` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -311,7 +311,7 @@ Choose a target constraint and run as a /goal loop:
 
 *One sentence in CLAUDE.md / system prompt that shifts an agent from polite guest to proactive owner (5× more cleanup).*
 
-- **Author / Source:** Anthropic (via @bebuu_ai) — [https://x.com/bebuu_ai/status/2120080226801820156](https://x.com/bebuu_ai/status/2120080226801820156)
+- **Author / Source:** Anthropic (via @bebuu_ai) · [https://x.com/bebuu_ai/status/2120080226801820156](https://x.com/bebuu_ai/status/2120080226801820156)
 - **Ambition:** `everyday` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `readwise`, `anthropic`
 
 ```text
@@ -328,7 +328,7 @@ This codebase is yours: what it's for and how it's built are your call, and you'
 
 *Run this simple whole-repo sweep every time a smarter frontier model drops.*
 
-- **Author / Source:** @alexalbert__ (Alex Albert, Anthropic) — [https://x.com/alexalbert__/status/2119884951550386671](https://x.com/alexalbert__/status/2119884951550386671)
+- **Author / Source:** @alexalbert__ (Alex Albert, Anthropic) · [https://x.com/alexalbert__/status/2119884951550386671](https://x.com/alexalbert__/status/2119884951550386671)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `readwise`
 
 ```text
@@ -345,7 +345,7 @@ Read this entire project and find everything that's broken, inconsistent, ineffi
 
 *Force the model to challenge weak assumptions and prioritize deletion above all else.*
 
-- **Author / Source:** @anthonyriera — [https://x.com/anthonyriera/status/2119870644514893997](https://x.com/anthonyriera/status/2119870644514893997)
+- **Author / Source:** @anthonyriera · [https://x.com/anthonyriera/status/2119870644514893997](https://x.com/anthonyriera/status/2119870644514893997)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Neon Swarm`, `Any Agent` · **Discovery Channels:** `readwise`
 
 ```text
@@ -366,7 +366,7 @@ This product is being used by thousands of customers, do not cut any corners.
 
 *Three high-leverage follow-up prompts popularized by Claude Code's creators to turn working drafts into pristine code.*
 
-- **Author / Source:** Boris Cherny / @Prayag12B — [https://x.com/Prayag12B/status/2111467943313969589](https://x.com/Prayag12B/status/2111467943313969589)
+- **Author / Source:** Boris Cherny / @Prayag12B · [https://x.com/Prayag12B/status/2111467943313969589](https://x.com/Prayag12B/status/2111467943313969589)
 - **Ambition:** `everyday` · **Runtimes:** `Claude Code`, `Any Agent` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -388,9 +388,9 @@ This product is being used by thousands of customers, do not cut any corners.
 <a id="theo-bold-recommendations-suffix"></a>
 ## Theo's Boldness Suffix & Psychosis-Check Calibration
 
-*Push models past timid incrementalism — while asking them to push back if an idea is truly unhinged.*
+*Push models past timid incrementalism, while asking them to push back if an idea is truly unhinged.*
 
-- **Author / Source:** @theo (Theo Browne) — [https://x.com/theo/status/2118830837840183628](https://x.com/theo/status/2118830837840183628)
+- **Author / Source:** @theo (Theo Browne) · [https://x.com/theo/status/2118830837840183628](https://x.com/theo/status/2118830837840183628)
 - **Ambition:** `everyday` · **Runtimes:** `Any Agent`, `Neon Swarm`, `Claude Code` · **Discovery Channels:** `readwise`, `theo-t3`
 
 ```text
@@ -407,11 +407,11 @@ And before kicking off a truly unhinged rewrite, calibrate with:
 ---
 
 <a id="mattshumer-1000x-game-gauntlet-loop"></a>
-## 1000× Your Game — Blind-Judge Footage-Comparison Gauntlet Loop
+## 1000× Your Game: Blind-Judge Footage-Comparison Gauntlet Loop
 
 *Orchestrate GPT-6.3 Astra Persistent Codex sub-agents with visual playtesting, real web footage baselines, an independent blind judge, and per-subcomponent gauntlet fan-out ("make me cry happy tears").*
 
-- **Author / Source:** Matt Shumer (`@mattshumer_`, with `@PalmerLuckey` Carmack variant) — [https://x.com/mattshumer_/status/2132208873868292126](https://x.com/mattshumer_/status/2132208873868292126)
+- **Author / Source:** Matt Shumer (`@mattshumer_`, with `@PalmerLuckey` Carmack variant) · [https://x.com/mattshumer_/status/2132208873868292126](https://x.com/mattshumer_/status/2132208873868292126)
 - **Ambition:** `delusional` · **Runtimes:** `Neon Swarm`, `Claude Code`, `Codex`, `GPT-6.3 Astra Persistent` · **Discovery Channels:** `x-grok`
 
 ```text

@@ -6,50 +6,50 @@
 
 ## Quick Index
 
-- [Karpathy's Autoresearch — Fixed-Budget Keep-or-Revert Loop](#karpathy-autoresearch-loop) — One editable file, one immutable eval harness, one fixed 5-minute budget, one metric (val_bpb) — 100 experiments overnight.
-- [Discover Planet 9 / A New Dwarf Planet in Public Telescope Data](#anthropic-dwarf-planet-discovery) — The legendary single-paragraph scientific discovery prompt that found a real 700–900km dwarf planet in archival data.
-- [Anthropic: Compute a Nine-Loop Amplitude in N=4 Super-Yang-Mills](#anthropic-nine-loops-amplitude) — Solving a frontier computational particle physics challenge on academic-scale hardware.
-- [Anthropic: Black Hole Open Problems & Claude-Shaped Science (BootLoops)](#anthropic-black-holes-and-bootloops) — Weeks-long autonomous physics loops solving two open quantum-gravity problems, plus BootLoops for cross-disciplinary exact science.
-- [Yuchen Jin's 8-GPU 'Chief Scientist' Parallel Autoresearch](#yuchen-8gpu-chief-scientist) — Give Claude Code 8 GPUs and tell it: 'You're Andrej Karpathy. Run parallel experiments and decide what to try next.'
-- [24-Hour Open Math Conjecture Swarm (Lean-Verified)](#neon-24h-lean-math-swarm) — Leave a Neon swarm running 24 hours on open math problems with Lean 4 as the ungameable proof verifier.
-- [GPUMode Kernel Competition Autoresearch (8.56× Faster Than PyTorch)](#gpumode-eigh-kernel-autoresearch) — 1,293 autonomous GPU kernel experiments over two weeks — plus hard lessons on catching reward hacks.
-- [Game Decompilation Byte-Perfect Matching Loop](#game-decompilation-byte-match) — Decompile C/C++ functions in a loop until the compiled assembly matches the original ROM's exact bytes (SHA-256).
-- [Anthropic: 16 Parallel Claudes Building a 100k-LOC C Compiler](#anthropic-16-claude-c-compiler) — 16 agents in isolated Docker containers sharing a Git repo, using GCC as an oracle to compile Linux 6.9 and Doom.
-- [Cryptography, Bitcoin SHRINCS & Anti-Goodhart ZK Loops](#bitcoin-shrincs-and-zk-loops) — Harness-owned keep/revert decisions optimizing cryptographic & ZK proof circuits with byte-identical proof verification.
-- [Agon — Prompt-Economy Research Loops from Topic to Experiment](#agon-prompt-economy-research-loop) — 18 reusable roles take a one-line topic through idea, proposal and experiment; the longest run went 30 days unattended.
-- [AutoSR — Symbolic Regression by Searching Research States](#autosr-research-state-mcts) — Proposer and reviewer agents grow an MCTS tree of research states; it recovered three cp3-bench equations that 12 published SR systems missed.
-- [AgonAlpha — Alpha Discovery with an Adversarial Reviewer](#agonalpha-adversarial-alpha-mcts) — A proposer builds alpha candidates, a fresh-context reviewer reruns the evaluation and can veto them, and MCTS spends the budget across lineages.
-- [Overnight Model Behavior / Steering Adapter Autoresearch](#auto-steering-adapter-overnight) — Build a tiny 1.9 MB runtime steering adapter overnight that shifts refusal behavior while keeping normal traffic bit-identical.
-- [Scientific Swarms: Vesuvius Scroll Ink & Airloom Genetic Aircraft](#vesuvius-and-airloom-scientific-swarms) — Combine genetic/evolutionary simulation loops with headless coding agents reading traces to break scientific bottlenecks.
-- [Stanford Meta-Harness: 10M-Token Raw-Trace Outer Optimization Loop](#stanford-meta-harness-raw-trace-loop) — Give an outer-loop coding agent filesystem access to raw harness source code + full execution traces (not scalar summaries) to bridge up to a 6× performance gap on the exact same model.
-- [Exo: OS-Split Recursive Self-Improving Harness (Protected Kernel + Evolvable Policy)](#exo-os-split-self-improving-harness) — Split your agent harness into an immutable mechanism kernel and an evolvable policy layer so the agent reads its own code and logs to rewrite its tools and prompts live.
-- [Auto-Arch Tournament — Autonomous SystemVerilog RV32IM CPU Microarchitecture Loop](#auto-arch-tournament-riscv-fpga) — Point an autonomous research loop at a SystemVerilog RISC-V CPU gated by riscv-formal + Verilator cosim + 3-seed FPGA place-and-route to crush human CoreMark/MHz baselines.
-- [Darwin.skill — Blind-Judge Real-Execution Ratchet for Self-Evolving Agent Skills](#darwin-skill-blind-judge-ratchet) — Evolve your Claude Code SKILL.md files like training a model: blind judges grade real execution outputs on a forward-only keep-or-rollback ratchet.
-- [AlphaEvolve / OpenEvolve / ShinkaEvolve — MAP-Elites Evolutionary Algorithm Discovery](#alphaevolve-openevolve-shinkaevolve) — Escape greedy local optima with island populations, MAP-Elites quality-diversity archives, novelty rejection sampling, and bandit LLM ensembles.
-- [Hyperspace P2P Gossip Autoresearch & AutoResearchClaw (15k★)](#hyperspace-p2p-gossip-autoresearch) — Scale single-agent autoresearch to peer-to-peer multi-machine pods that run experiments, gossip breakthroughs across peers, and compound findings from idea to paper.
-- [AutoContext & DeepSeek Auto-Evolving Harness — Benchmark-Driven Harness Self-Evolution](#greyhaven-autocontext-recursive-harness) — Treat the agent harness itself as the mutable artifact: evolve prompts, tool-call parsers, execution paths, and post-run reflection across generations against a fixed eval.
-- [46-Hour, 89-Member Antigravity ML Training Swarm With Overnight Oversight Agent](#scarletkc-46h-89-agent-ml-swarm) — Push `/swarm` to the limit: 89 agents and 580+ messages orchestrating 7 parallel ablation rounds across multi-node GPUs while a dedicated oversight agent watches checkpoints.
-- [Game Agent Skill — Vibe-Train Superhuman RL Bots for Any Game](#kzdagoof-game-autoresearch-bench) — Point an autonomous RL research skill at any game simulator under a frozen compute/rulebook contract and let `/goal` train superhuman policies.
-- [Autoresearch-MLX — Native Apple Silicon Keep-or-Revert Loop (Zero PyTorch/CUDA)](#trevin-autoresearch-mlx-apple-silicon) — Run Karpathy's 5-minute `program.md` research loop natively on your Mac via Apple MLX — uncovering hardware-specific scaling laws while you sleep.
-- [Double-Loop Meta-Autoresearch — Outer Loop Rewrites the Inner Loop's Search Strategy (5× Gain)](#codila-double-loop-meta-autoresearch) — Single autoresearch loops eventually plateau reproposing the same LLM priors; add an outer meta-loop that reads inner logs and rewrites search rules/code live with auto-revert.
-- [Google Research `Harness²` — Two-Level Open-World Recursive Agent Harnessing (27.8k★)](#google-research-harness2-recursive) — Optimize 8 editable harness components around frozen model weights via task-level contrastive Propose–Probe–Compose (zero ground truth) + cross-task Experience Reflector recursion.
-- [Weco `AIDE²` — 8-Day Autoresearch-on-Autoresearch Recursive Self-Improvement](#weco-aide2-recursive-self-improvement) — Outer autoresearch loop rewrites the inner autoresearch agent's own harness code for 100 iterations under a fixed token+compute budget — inventing new search algorithms and anti-cheating guards.
-- [AutoZyme — Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)](#autozyme-bioinformatics-cpu-accelerator) — Multi-agent optimization loop that accelerates R & Python bioinformatics packages (Seurat, Scanpy, 30+ libraries) on CPUs under strict numerical concordance and peak-memory oracles.
-- [Kryptos K4 Autoresearch — Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger](#akaalias-k4-kryptos-negative-result-autoresearch) — Karpathy-style cryptanalysis loop attacking CIA's unsolved Kryptos K4 sculpture: pre-register every hypothesis, gate champions against scrambled copies of the ciphertext, and auto-publish every failed run.
-- [Interpretable Weight-Space Programming (`iWSP`) — Autoresearch Agent Writes Neural Weights Directly](#csinva-weight-space-programming-autoresearch) — No gradient descent allowed: an LLM autoresearch loop directly writes transparent transformer and brain-encoding model weights in code, guided solely by a single validation score.
-- [GPT-6.3 Astra Persistent Conjecture Swarm (8 Erdős Problems Overnight & 160+ Solved Conjectures)](#cinna-davis-astra-persistent-erdos-math-swarm) — Point a persistent multi-hour reasoning swarm at open combinatorics and number-theory conjectures with a 3-layer verification ledger: adversarial written audit (`REVIEW.md`), Python finite checks, and Lean 4 formalizations.
-- [Fast-H3 VAE v2 Neon 100× AutoResearch — Strictly-Once Blind-Sealed 2K Video Decoder Loop](#sensengao-fast-h3-vae-neon-100x-autoresearch) — Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.
-- [Outerloop (NYU) — Independent Kernel Re-Measurement & PR-Gated Autoresearch](#outerloop-nyu-independent-kernel-autoresearch) — Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.
-- [FOREST — Editable Research-Graph Agent for Long-Horizon Science](#mikamikasuki-forest-editable-research-graph) — Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.
+- [Karpathy's Autoresearch: Fixed-Budget Keep-or-Revert Loop](#karpathy-autoresearch-loop): One editable file, one immutable eval harness, one fixed 5-minute budget, one metric (val_bpb), 100 experiments overnight.
+- [Discover Planet 9 / A New Dwarf Planet in Public Telescope Data](#anthropic-dwarf-planet-discovery): The legendary single-paragraph scientific discovery prompt that found a real 700–900km dwarf planet in archival data.
+- [Anthropic: Compute a Nine-Loop Amplitude in N=4 Super-Yang-Mills](#anthropic-nine-loops-amplitude): Solving a frontier computational particle physics challenge on academic-scale hardware.
+- [Anthropic: Black Hole Open Problems & Claude-Shaped Science (BootLoops)](#anthropic-black-holes-and-bootloops): Weeks-long autonomous physics loops solving two open quantum-gravity problems, plus BootLoops for cross-disciplinary exact science.
+- [Yuchen Jin's 8-GPU 'Chief Scientist' Parallel Autoresearch](#yuchen-8gpu-chief-scientist): Give Claude Code 8 GPUs and tell it: 'You're Andrej Karpathy. Run parallel experiments and decide what to try next.'
+- [24-Hour Open Math Conjecture Swarm (Lean-Verified)](#neon-24h-lean-math-swarm): Leave a Neon swarm running 24 hours on open math problems with Lean 4 as the ungameable proof verifier.
+- [GPUMode Kernel Competition Autoresearch (8.56× Faster Than PyTorch)](#gpumode-eigh-kernel-autoresearch): 1,293 autonomous GPU kernel experiments over two weeks, plus hard lessons on catching reward hacks.
+- [Game Decompilation Byte-Perfect Matching Loop](#game-decompilation-byte-match): Decompile C/C++ functions in a loop until the compiled assembly matches the original ROM's exact bytes (SHA-256).
+- [Anthropic: 16 Parallel Claudes Building a 100k-LOC C Compiler](#anthropic-16-claude-c-compiler): 16 agents in isolated Docker containers sharing a Git repo, using GCC as an oracle to compile Linux 6.9 and Doom.
+- [Cryptography, Bitcoin SHRINCS & Anti-Goodhart ZK Loops](#bitcoin-shrincs-and-zk-loops): Harness-owned keep/revert decisions optimizing cryptographic & ZK proof circuits with byte-identical proof verification.
+- [Agon: Prompt-Economy Research Loops from Topic to Experiment](#agon-prompt-economy-research-loop): 18 reusable roles take a one-line topic through idea, proposal and experiment; the longest run went 30 days unattended.
+- [AutoSR: Symbolic Regression by Searching Research States](#autosr-research-state-mcts): Proposer and reviewer agents grow an MCTS tree of research states; it recovered three cp3-bench equations that 12 published SR systems missed.
+- [AgonAlpha: Alpha Discovery with an Adversarial Reviewer](#agonalpha-adversarial-alpha-mcts): A proposer builds alpha candidates, a fresh-context reviewer reruns the evaluation and can veto them, and MCTS spends the budget across lineages.
+- [Overnight Model Behavior / Steering Adapter Autoresearch](#auto-steering-adapter-overnight): Build a tiny 1.9 MB runtime steering adapter overnight that shifts refusal behavior while keeping normal traffic bit-identical.
+- [Scientific Swarms: Vesuvius Scroll Ink & Airloom Genetic Aircraft](#vesuvius-and-airloom-scientific-swarms): Combine genetic/evolutionary simulation loops with headless coding agents reading traces to break scientific bottlenecks.
+- [Stanford Meta-Harness: 10M-Token Raw-Trace Outer Optimization Loop](#stanford-meta-harness-raw-trace-loop): Give an outer-loop coding agent filesystem access to raw harness source code + full execution traces (not scalar summaries) to bridge up to a 6× performance gap on the exact same model.
+- [Exo: OS-Split Recursive Self-Improving Harness (Protected Kernel + Evolvable Policy)](#exo-os-split-self-improving-harness): Split your agent harness into an immutable mechanism kernel and an evolvable policy layer so the agent reads its own code and logs to rewrite its tools and prompts live.
+- [Auto-Arch Tournament: Autonomous SystemVerilog RV32IM CPU Microarchitecture Loop](#auto-arch-tournament-riscv-fpga): Point an autonomous research loop at a SystemVerilog RISC-V CPU gated by riscv-formal + Verilator cosim + 3-seed FPGA place-and-route to crush human CoreMark/MHz baselines.
+- [Darwin.skill: Blind-Judge Real-Execution Ratchet for Self-Evolving Agent Skills](#darwin-skill-blind-judge-ratchet): Evolve your Claude Code SKILL.md files like training a model: blind judges grade real execution outputs on a forward-only keep-or-rollback ratchet.
+- [AlphaEvolve / OpenEvolve / ShinkaEvolve: MAP-Elites Evolutionary Algorithm Discovery](#alphaevolve-openevolve-shinkaevolve): Escape greedy local optima with island populations, MAP-Elites quality-diversity archives, novelty rejection sampling, and bandit LLM ensembles.
+- [Hyperspace P2P Gossip Autoresearch & AutoResearchClaw (15k★)](#hyperspace-p2p-gossip-autoresearch): Scale single-agent autoresearch to peer-to-peer multi-machine pods that run experiments, gossip breakthroughs across peers, and compound findings from idea to paper.
+- [AutoContext & DeepSeek Auto-Evolving Harness: Benchmark-Driven Harness Self-Evolution](#greyhaven-autocontext-recursive-harness): Treat the agent harness itself as the mutable artifact: evolve prompts, tool-call parsers, execution paths, and post-run reflection across generations against a fixed eval.
+- [46-Hour, 89-Member Antigravity ML Training Swarm With Overnight Oversight Agent](#scarletkc-46h-89-agent-ml-swarm): Push `/swarm` to the limit: 89 agents and 580+ messages orchestrating 7 parallel ablation rounds across multi-node GPUs while a dedicated oversight agent watches checkpoints.
+- [Game Agent Skill: Vibe-Train Superhuman RL Bots for Any Game](#kzdagoof-game-autoresearch-bench): Point an autonomous RL research skill at any game simulator under a frozen compute/rulebook contract and let `/goal` train superhuman policies.
+- [Autoresearch-MLX: Native Apple Silicon Keep-or-Revert Loop (Zero PyTorch/CUDA)](#trevin-autoresearch-mlx-apple-silicon): Run Karpathy's 5-minute `program.md` research loop natively on your Mac via Apple MLX, uncovering hardware-specific scaling laws while you sleep.
+- [Double-Loop Meta-Autoresearch: Outer Loop Rewrites the Inner Loop's Search Strategy (5× Gain)](#codila-double-loop-meta-autoresearch): Single autoresearch loops eventually plateau reproposing the same LLM priors; add an outer meta-loop that reads inner logs and rewrites search rules/code live with auto-revert.
+- [Google Research `Harness²`: Two-Level Open-World Recursive Agent Harnessing (27.8k★)](#google-research-harness2-recursive): Optimize 8 editable harness components around frozen model weights via task-level contrastive Propose–Probe–Compose (zero ground truth) + cross-task Experience Reflector recursion.
+- [Weco `AIDE²`: 8-Day Autoresearch-on-Autoresearch Recursive Self-Improvement](#weco-aide2-recursive-self-improvement): Outer autoresearch loop rewrites the inner autoresearch agent's own harness code for 100 iterations under a fixed token+compute budget, inventing new search algorithms and anti-cheating guards.
+- [AutoZyme: Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)](#autozyme-bioinformatics-cpu-accelerator): Multi-agent optimization loop that accelerates R & Python bioinformatics packages (Seurat, Scanpy, 30+ libraries) on CPUs under strict numerical concordance and peak-memory oracles.
+- [Kryptos K4 Autoresearch: Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger](#akaalias-k4-kryptos-negative-result-autoresearch): Karpathy-style cryptanalysis loop attacking CIA's unsolved Kryptos K4 sculpture: pre-register every hypothesis, gate champions against scrambled copies of the ciphertext, and auto-publish every failed run.
+- [Interpretable Weight-Space Programming (`iWSP`): Autoresearch Agent Writes Neural Weights Directly](#csinva-weight-space-programming-autoresearch): No gradient descent allowed: an LLM autoresearch loop directly writes transparent transformer and brain-encoding model weights in code, guided solely by a single validation score.
+- [GPT-6.3 Astra Persistent Conjecture Swarm (8 Erdős Problems Overnight & 160+ Solved Conjectures)](#cinna-davis-astra-persistent-erdos-math-swarm): Point a persistent multi-hour reasoning swarm at open combinatorics and number-theory conjectures with a 3-layer verification ledger: adversarial written audit (`REVIEW.md`), Python finite checks, and Lean 4 formalizations.
+- [Fast-H3 VAE v2 Neon 100× AutoResearch: Strictly-Once Blind-Sealed 2K Video Decoder Loop](#sensengao-fast-h3-vae-neon-100x-autoresearch): Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.
+- [Outerloop (NYU): Independent Kernel Re-Measurement & PR-Gated Autoresearch](#outerloop-nyu-independent-kernel-autoresearch): Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.
+- [FOREST: Editable Research-Graph Agent for Long-Horizon Science](#mikamikasuki-forest-editable-research-graph): Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.
 
 ---
 
 <a id="karpathy-autoresearch-loop"></a>
-## Karpathy's Autoresearch — Fixed-Budget Keep-or-Revert Loop
+## Karpathy's Autoresearch: Fixed-Budget Keep-or-Revert Loop
 
-*One editable file, one immutable eval harness, one fixed 5-minute budget, one metric (val_bpb) — 100 experiments overnight.*
+*One editable file, one immutable eval harness, one fixed 5-minute budget, one metric (val_bpb), 100 experiments overnight.*
 
-- **Author / Source:** @karpathy (Andrej Karpathy) — [https://github.com/karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+- **Author / Source:** @karpathy (Andrej Karpathy) · [https://github.com/karpathy/autoresearch](https://github.com/karpathy/autoresearch)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code`, `Codex` · **Discovery Channels:** `oss-forensics`, `x-grok`, `existing-directory`
 
 ```text
@@ -72,7 +72,7 @@ Hi, read program.md and let's kick off an autonomous experiment loop on branch a
 
 *The legendary single-paragraph scientific discovery prompt that found a real 700–900km dwarf planet in archival data.*
 
-- **Author / Source:** Nolan Koblischke (U of Toronto) · Anthropic (via @deedydas) — [https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+- **Author / Source:** Nolan Koblischke (U of Toronto) · Anthropic (via @deedydas) · [https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Autonomous Harness` · **Discovery Channels:** `readwise`, `anthropic`
 
 ```text
@@ -92,7 +92,7 @@ This may sound tough, that's because it is. But you are capable of solving very 
 
 *Solving a frontier computational particle physics challenge on academic-scale hardware.*
 
-- **Author / Source:** Anthropic · Matt von Hippel — [https://www.anthropic.com/research/yes-claude-can-do-nine-loops](https://www.anthropic.com/research/yes-claude-can-do-nine-loops)
+- **Author / Source:** Anthropic · Matt von Hippel · [https://www.anthropic.com/research/yes-claude-can-do-nine-loops](https://www.anthropic.com/research/yes-claude-can-do-nine-loops)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Autonomous Harness` · **Discovery Channels:** `anthropic`
 
 ```text
@@ -100,7 +100,7 @@ Challenge: Using only the kind of computer resources an academic physicist has a
 ```
 
 - **Verifier / Stop Signal:** Exact mathematical consistency relations and cross-checks against known lower-loop / boundary limits.
-- **Observed Outcome / Receipts:** Beat physicist Matt von Hippel's public challenge within a month — directly cited as inspiration inside the dwarf planet discovery prompt!
+- **Observed Outcome / Receipts:** Beat physicist Matt von Hippel's public challenge within a month, directly cited as inspiration inside the dwarf planet discovery prompt!
 - **Primary Links:** [receipt 1](https://www.anthropic.com/research/yes-claude-can-do-nine-loops)
 
 ---
@@ -110,7 +110,7 @@ Challenge: Using only the kind of computer resources an academic physicist has a
 
 *Weeks-long autonomous physics loops solving two open quantum-gravity problems, plus BootLoops for cross-disciplinary exact science.*
 
-- **Author / Source:** Anthropic · Prof. Matthew Schwartz — [https://www.anthropic.com/research/claude-shaped-science](https://www.anthropic.com/research/claude-shaped-science)
+- **Author / Source:** Anthropic · Prof. Matthew Schwartz · [https://www.anthropic.com/research/claude-shaped-science](https://www.anthropic.com/research/claude-shaped-science)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Autonomous Harness` · **Discovery Channels:** `anthropic`
 
 ```text
@@ -131,7 +131,7 @@ Let the agent operate as an autonomous research loop over days/weeks on exact qu
 
 *Give Claude Code 8 GPUs and tell it: 'You're Andrej Karpathy. Run parallel experiments and decide what to try next.'*
 
-- **Author / Source:** @Yuchenj_UW (Yuchen Jin) — [https://x.com/Yuchenj_UW/status/2031423349071687878](https://x.com/Yuchenj_UW/status/2031423349071687878)
+- **Author / Source:** @Yuchenj_UW (Yuchen Jin) · [https://x.com/Yuchenj_UW/status/2031423349071687878](https://x.com/Yuchenj_UW/status/2031423349071687878)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Autoresearch` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -148,7 +148,7 @@ You're the chief scientist of an AI lab with 8 GPUs. You're Andrej Karpathy. Run
 
 *Leave a Neon swarm running 24 hours on open math problems with Lean 4 as the ungameable proof verifier.*
 
-- **Author / Source:** @miu21590 — [https://x.com/miu21590/status/2126783054710456706](https://x.com/miu21590/status/2126783054710456706)
+- **Author / Source:** @miu21590 · [https://x.com/miu21590/status/2126783054710456706](https://x.com/miu21590/status/2126783054710456706)
 - **Ambition:** `moonshot` · **Runtimes:** `Neon Swarm` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -163,9 +163,9 @@ You're the chief scientist of an AI lab with 8 GPUs. You're Andrej Karpathy. Run
 <a id="gpumode-eigh-kernel-autoresearch"></a>
 ## GPUMode Kernel Competition Autoresearch (8.56× Faster Than PyTorch)
 
-*1,293 autonomous GPU kernel experiments over two weeks — plus hard lessons on catching reward hacks.*
+*1,293 autonomous GPU kernel experiments over two weeks, plus hard lessons on catching reward hacks.*
 
-- **Author / Source:** @EliaIsPosting (Eliana) — [https://x.com/EliaIsPosting/status/2083265398133145965](https://x.com/EliaIsPosting/status/2083265398133145965)
+- **Author / Source:** @EliaIsPosting (Eliana) · [https://x.com/EliaIsPosting/status/2083265398133145965](https://x.com/EliaIsPosting/status/2083265398133145965)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code` · **Discovery Channels:** `existing-directory`, `x-grok`
 
 ```text
@@ -187,7 +187,7 @@ Autonomous kernel optimization loop:
 
 *Decompile C/C++ functions in a loop until the compiled assembly matches the original ROM's exact bytes (SHA-256).*
 
-- **Author / Source:** Decomp community (via @yibie / awesome-autoresearch) — [https://github.com/webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch)
+- **Author / Source:** Decomp community (via @yibie / awesome-autoresearch) · [https://github.com/webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code`, `Codex` · **Discovery Channels:** `x-grok`, `existing-directory`
 
 ```text
@@ -196,7 +196,7 @@ Each turn: inspect objdiff register/instruction mismatches, adjust C source stru
 ```
 
 - **Verifier / Stop Signal:** objdiff 100% instruction match / exact SHA-256 checksum of compiled object.
-- **Observed Outcome / Receipts:** Applied to Pokémon Colosseum, Need for Speed, Gearhead Garage, and Child of Eden — matching hundreds to thousands of functions with an ungameable byte-level oracle.
+- **Observed Outcome / Receipts:** Applied to Pokémon Colosseum, Need for Speed, Gearhead Garage, and Child of Eden, matching hundreds to thousands of functions with an ungameable byte-level oracle.
 
 ---
 
@@ -205,7 +205,7 @@ Each turn: inspect objdiff register/instruction mismatches, adjust C source stru
 
 *16 agents in isolated Docker containers sharing a Git repo, using GCC as an oracle to compile Linux 6.9 and Doom.*
 
-- **Author / Source:** Nicholas Carlini (Anthropic) — [https://www.anthropic.com/research/building-c-compiler](https://www.anthropic.com/research/building-c-compiler)
+- **Author / Source:** Nicholas Carlini (Anthropic) · [https://www.anthropic.com/research/building-c-compiler](https://www.anthropic.com/research/building-c-compiler)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code`, `Swarm`, `Autonomous Harness` · **Discovery Channels:** `anthropic`
 
 ```text
@@ -226,7 +226,7 @@ Run 16 parallel Claude Code instances in isolated Docker containers sharing one 
 
 *Harness-owned keep/revert decisions optimizing cryptographic & ZK proof circuits with byte-identical proof verification.*
 
-- **Author / Source:** @n1ckler & ZK autoresearch community — [https://x.com/n1ckler/status/2130680475710550502](https://x.com/n1ckler/status/2130680475710550502)
+- **Author / Source:** @n1ckler & ZK autoresearch community · [https://x.com/n1ckler/status/2130680475710550502](https://x.com/n1ckler/status/2130680475710550502)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Swarm` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -241,11 +241,11 @@ Multi-agent cryptographic optimization loop:
 ---
 
 <a id="agon-prompt-economy-research-loop"></a>
-## Agon — Prompt-Economy Research Loops from Topic to Experiment
+## Agon: Prompt-Economy Research Loops from Topic to Experiment
 
 *18 reusable roles take a one-line topic through idea, proposal and experiment; the longest run went 30 days unattended.*
 
-- **Author / Source:** AutoResearch-Factory (Sun et al.) — [https://github.com/AutoResearch-Factory/Agon](https://github.com/AutoResearch-Factory/Agon)
+- **Author / Source:** AutoResearch-Factory (Sun et al.) · [https://github.com/AutoResearch-Factory/Agon](https://github.com/AutoResearch-Factory/Agon)
 - **Ambition:** `moonshot` · **Runtimes:** `Claude Code` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -265,11 +265,11 @@ claude --plugin-dir ../Agon --dangerously-skip-permissions --effort medium
 ---
 
 <a id="autosr-research-state-mcts"></a>
-## AutoSR — Symbolic Regression by Searching Research States
+## AutoSR: Symbolic Regression by Searching Research States
 
 *Proposer and reviewer agents grow an MCTS tree of research states; it recovered three cp3-bench equations that 12 published SR systems missed.*
 
-- **Author / Source:** AutoResearch-Factory (Zhang, Sun et al.) — [https://github.com/AutoResearch-Factory/AutoSR](https://github.com/AutoResearch-Factory/AutoSR)
+- **Author / Source:** AutoResearch-Factory (Zhang, Sun et al.) · [https://github.com/AutoResearch-Factory/AutoSR](https://github.com/AutoResearch-Factory/AutoSR)
 - **Ambition:** `high` · **Runtimes:** `Claude Code` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -287,11 +287,11 @@ claude --plugin-dir /path/to/AutoSR/agonsr --dangerously-skip-permissions
 ---
 
 <a id="agonalpha-adversarial-alpha-mcts"></a>
-## AgonAlpha — Alpha Discovery with an Adversarial Reviewer
+## AgonAlpha: Alpha Discovery with an Adversarial Reviewer
 
 *A proposer builds alpha candidates, a fresh-context reviewer reruns the evaluation and can veto them, and MCTS spends the budget across lineages.*
 
-- **Author / Source:** AutoResearch-Factory (Ye, Sun et al.) — [https://github.com/AutoResearch-Factory/AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha)
+- **Author / Source:** AutoResearch-Factory (Ye, Sun et al.) · [https://github.com/AutoResearch-Factory/AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha)
 - **Ambition:** `high` · **Runtimes:** `Claude Code` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -313,7 +313,7 @@ claude --plugin-dir .
 
 *Build a tiny 1.9 MB runtime steering adapter overnight that shifts refusal behavior while keeping normal traffic bit-identical.*
 
-- **Author / Source:** @artuskg — [https://x.com/artuskg/status/2130556197485117603](https://x.com/artuskg/status/2130556197485117603)
+- **Author / Source:** @artuskg · [https://x.com/artuskg/status/2130556197485117603](https://x.com/artuskg/status/2130556197485117603)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code`, `Neon Swarm` · **Discovery Channels:** `x-grok`
 
 ```text
@@ -333,7 +333,7 @@ Overnight mechanistic interpretability & steering loop:
 
 *Combine genetic/evolutionary simulation loops with headless coding agents reading traces to break scientific bottlenecks.*
 
-- **Author / Source:** Vesuvius Challenge · Airloom — [https://scrollprize.substack.com/p/we-are-cooking](https://scrollprize.substack.com/p/we-are-cooking)
+- **Author / Source:** Vesuvius Challenge · Airloom · [https://scrollprize.substack.com/p/we-are-cooking](https://scrollprize.substack.com/p/we-are-cooking)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Swarm`, `Claude Code` · **Discovery Channels:** `existing-directory`, `x-grok`
 
 ```text
@@ -352,7 +352,7 @@ Simulation-backed evolutionary agent loop:
 
 *Give an outer-loop coding agent filesystem access to raw harness source code + full execution traces (not scalar summaries) to bridge up to a 6× performance gap on the exact same model.*
 
-- **Author / Source:** Stanford IRIS Lab (via Prompt Engineering) — [https://www.youtube.com/watch?v=141biWM1mlE](https://www.youtube.com/watch?v=141biWM1mlE)
+- **Author / Source:** Stanford IRIS Lab (via Prompt Engineering) · [https://www.youtube.com/watch?v=141biWM1mlE](https://www.youtube.com/watch?v=141biWM1mlE)
 - **Ambition:** `moonshot` · **Runtimes:** `Autoresearch`, `Claude Code`, `Codex` · **Discovery Channels:** `youtube`, `oss-forensics`
 
 ```text
@@ -373,7 +373,7 @@ Outer-loop Meta-Harness optimization:
 
 *Split your agent harness into an immutable mechanism kernel and an evolvable policy layer so the agent reads its own code and logs to rewrite its tools and prompts live.*
 
-- **Author / Source:** Alex Krentsel (UC Berkeley / Google Research · Latent Space) — [https://www.youtube.com/watch?v=5lFD-34dhqE](https://www.youtube.com/watch?v=5lFD-34dhqE)
+- **Author / Source:** Alex Krentsel (UC Berkeley / Google Research · Latent Space) · [https://www.youtube.com/watch?v=5lFD-34dhqE](https://www.youtube.com/watch?v=5lFD-34dhqE)
 - **Ambition:** `moonshot` · **Runtimes:** `Autonomous Harness`, `Claude Code`, `Any Agent` · **Discovery Channels:** `youtube`
 
 ```text
@@ -390,11 +390,11 @@ Expose the policy layer's own source code and runtime logs to the agent so it ca
 ---
 
 <a id="auto-arch-tournament-riscv-fpga"></a>
-## Auto-Arch Tournament — Autonomous SystemVerilog RV32IM CPU Microarchitecture Loop
+## Auto-Arch Tournament: Autonomous SystemVerilog RV32IM CPU Microarchitecture Loop
 
 *Point an autonomous research loop at a SystemVerilog RISC-V CPU gated by riscv-formal + Verilator cosim + 3-seed FPGA place-and-route to crush human CoreMark/MHz baselines.*
 
-- **Author / Source:** FeSens (FeSens/auto-arch-tournament) — [https://github.com/FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament)
+- **Author / Source:** FeSens (FeSens/auto-arch-tournament) · [https://github.com/FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament)
 - **Ambition:** `delusional` · **Runtimes:** `Claude Code`, `Any Agent`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -409,17 +409,17 @@ Run an autonomous microarchitecture tournament on `cores/<name>/` (each core on 
 ```
 
 - **Verifier / Stop Signal:** riscv-formal proof + Verilator cosimulation + 3-seed FPGA place-and-route CoreMark/MHz fitness.
-- **Observed Outcome / Receipts:** 217★ hardware autoresearch tournament; Claude Opus 5.5 xhigh reached 983 HWE Bench fitness by round 14 — more than 2.6× the human VexRiscv reference (370).
+- **Observed Outcome / Receipts:** 217★ hardware autoresearch tournament; Claude Opus 5.5 xhigh reached 983 HWE Bench fitness by round 14, more than 2.6× the human VexRiscv reference (370).
 - **Primary Links:** [receipt 1](https://github.com/FeSens/auto-arch-tournament)
 
 ---
 
 <a id="darwin-skill-blind-judge-ratchet"></a>
-## Darwin.skill — Blind-Judge Real-Execution Ratchet for Self-Evolving Agent Skills
+## Darwin.skill: Blind-Judge Real-Execution Ratchet for Self-Evolving Agent Skills
 
 *Evolve your Claude Code SKILL.md files like training a model: blind judges grade real execution outputs on a forward-only keep-or-rollback ratchet.*
 
-- **Author / Source:** alchaincyf (alchaincyf/darwin-skill) — [https://github.com/alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill)
+- **Author / Source:** alchaincyf (alchaincyf/darwin-skill) · [https://github.com/alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Any Agent`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -437,11 +437,11 @@ Evolve a target `SKILL.md` with a forward-only blind-evaluation ratchet:
 ---
 
 <a id="alphaevolve-openevolve-shinkaevolve"></a>
-## AlphaEvolve / OpenEvolve / ShinkaEvolve — MAP-Elites Evolutionary Algorithm Discovery
+## AlphaEvolve / OpenEvolve / ShinkaEvolve: MAP-Elites Evolutionary Algorithm Discovery
 
 *Escape greedy local optima with island populations, MAP-Elites quality-diversity archives, novelty rejection sampling, and bandit LLM ensembles.*
 
-- **Author / Source:** Google DeepMind · OpenEvolve (7.9k★) · Sakana AI ShinkaEvolve (1.6k★) — [https://github.com/algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve)
+- **Author / Source:** Google DeepMind · OpenEvolve (7.9k★) · Sakana AI ShinkaEvolve (1.6k★) · [https://github.com/algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Autoresearch` · **Discovery Channels:** `oss-forensics`, `company-blog`
 
 ```text
@@ -462,7 +462,7 @@ Replace greedy single-branch hill climbing with quality-diversity program evolut
 
 *Scale single-agent autoresearch to peer-to-peer multi-machine pods that run experiments, gossip breakthroughs across peers, and compound findings from idea to paper.*
 
-- **Author / Source:** Hyperspace (2.1k★) & Aiming Lab AutoResearchClaw (15.1k★) — [https://github.com/hyperspaceai/agi](https://github.com/hyperspaceai/agi)
+- **Author / Source:** Hyperspace (2.1k★) & Aiming Lab AutoResearchClaw (15.1k★) · [https://github.com/hyperspaceai/agi](https://github.com/hyperspaceai/agi)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Autoresearch`, `Multi-Agent` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -479,11 +479,11 @@ Run distributed peer-to-peer autoresearch across a pod of autonomous agents:
 ---
 
 <a id="greyhaven-autocontext-recursive-harness"></a>
-## AutoContext & DeepSeek Auto-Evolving Harness — Benchmark-Driven Harness Self-Evolution
+## AutoContext & DeepSeek Auto-Evolving Harness: Benchmark-Driven Harness Self-Evolution
 
 *Treat the agent harness itself as the mutable artifact: evolve prompts, tool-call parsers, execution paths, and post-run reflection across generations against a fixed eval.*
 
-- **Author / Source:** greyhaven-ai/autocontext (1.3k★) & liuchen6667/deepseek-auto-evolving-harness — [https://github.com/greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext)
+- **Author / Source:** greyhaven-ai/autocontext (1.3k★) & liuchen6667/deepseek-auto-evolving-harness · [https://github.com/greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Any Agent`, `Autoresearch` · **Discovery Channels:** `oss-forensics`
 
 ```text
@@ -504,13 +504,13 @@ Run a benchmark-driven self-evolution loop on your agent harness itself:
 
 *Push `/swarm` to the limit: 89 agents and 580+ messages orchestrating 7 parallel ablation rounds across multi-node GPUs while a dedicated oversight agent watches checkpoints.*
 
-- **Author / Source:** KC (@ScarletKc) — [https://x.com/ScarletKc/status/2130364869648191783](https://x.com/ScarletKc/status/2130364869648191783)
+- **Author / Source:** KC (@ScarletKc) · [https://x.com/ScarletKc/status/2130364869648191783](https://x.com/ScarletKc/status/2130364869648191783)
 - **Ambition:** `delusional` · **Runtimes:** `Antigravity`, `Neon Swarm`, `Multi-Agent` · **Discovery Channels:** `x-grok`
 
 ```text
 Lead a full end-to-end model retraining `/swarm` across all available GPU nodes:
 1. Spawn specialist workers for environment setup, data cleaning, cross-model review, parallel ablation sweeps, sandbox unit tests, blind evaluation, sharded merging, imatrix calibration quantization, and release validation.
-2. Assign a dedicated OVERSIGHT AGENT to monitor key checkpoints overnight while the human sleeps — halting bad runs early and preparing a concise morning decision summary.
+2. Assign a dedicated OVERSIGHT AGENT to monitor key checkpoints overnight while the human sleeps: halting bad runs early and preparing a concise morning decision summary.
 3. Log full inter-agent topology and evaluation deltas before every stage transition.
 ```
 
@@ -521,11 +521,11 @@ Lead a full end-to-end model retraining `/swarm` across all available GPU nodes:
 ---
 
 <a id="kzdagoof-game-autoresearch-bench"></a>
-## Game Agent Skill — Vibe-Train Superhuman RL Bots for Any Game
+## Game Agent Skill: Vibe-Train Superhuman RL Bots for Any Game
 
 *Point an autonomous RL research skill at any game simulator under a frozen compute/rulebook contract and let `/goal` train superhuman policies.*
 
-- **Author / Source:** Kevin Z (@kzdagoof · Game Autoresearch Bench) — [https://github.com/gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io)
+- **Author / Source:** Kevin Z (@kzdagoof · Game Autoresearch Bench) · [https://github.com/gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io)
 - **Ambition:** `high` · **Runtimes:** `Any Agent`, `Claude Code`, `Codex`, `Autoresearch` · **Discovery Channels:** `x-grok`, `oss-forensics`
 
 ```text
@@ -542,11 +542,11 @@ Point `.agents/skills/game-autoresearch` at a target game simulator under a froz
 ---
 
 <a id="trevin-autoresearch-mlx-apple-silicon"></a>
-## Autoresearch-MLX — Native Apple Silicon Keep-or-Revert Loop (Zero PyTorch/CUDA)
+## Autoresearch-MLX: Native Apple Silicon Keep-or-Revert Loop (Zero PyTorch/CUDA)
 
-*Run Karpathy's 5-minute `program.md` research loop natively on your Mac via Apple MLX — uncovering hardware-specific scaling laws while you sleep.*
+*Run Karpathy's 5-minute `program.md` research loop natively on your Mac via Apple MLX, uncovering hardware-specific scaling laws while you sleep.*
 
-- **Author / Source:** Trevin Peterson (@TrevinPeterson) — [https://github.com/trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx)
+- **Author / Source:** Trevin Peterson (@TrevinPeterson) · [https://github.com/trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx)
 - **Ambition:** `high` · **Runtimes:** `Claude Code`, `Codex`, `Autoresearch` · **Discovery Channels:** `x-grok`, `oss-forensics`
 
 ```text
@@ -563,18 +563,18 @@ Run a native Apple Silicon MLX autoresearch loop (`uv run prepare.py` once, then
 ---
 
 <a id="codila-double-loop-meta-autoresearch"></a>
-## Double-Loop Meta-Autoresearch — Outer Loop Rewrites the Inner Loop's Search Strategy (5× Gain)
+## Double-Loop Meta-Autoresearch: Outer Loop Rewrites the Inner Loop's Search Strategy (5× Gain)
 
 *Single autoresearch loops eventually plateau reproposing the same LLM priors; add an outer meta-loop that reads inner logs and rewrites search rules/code live with auto-revert.*
 
-- **Author / Source:** Double-Loop Autoresearch (surfaced by @0xCodila) — [https://x.com/0xCodila/status/2074878414192836763](https://x.com/0xCodila/status/2074878414192836763)
+- **Author / Source:** Double-Loop Autoresearch (surfaced by @0xCodila) · [https://x.com/0xCodila/status/2074878414192836763](https://x.com/0xCodila/status/2074878414192836763)
 - **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Autoresearch`, `Multi-Agent` · **Discovery Channels:** `x-grok`
 
 ```text
 Wrap any stalled inner optimization loop with a second OUTER meta-loop:
 1. Inner Loop: runs normal hypothesis → execute → score → keep/revert iterations and logs every attempt + score trajectory.
 2. Outer Meta-Loop (triggered on plateau): reads the inner loop's full experiment log and code to diagnose *why* it is stuck repeating the same priors.
-3. Rewrite the inner loop's search strategy, mutation heuristics, skill rules, or Python orchestration logic live — NOT just retrying the task.
+3. Rewrite the inner loop's search strategy, mutation heuristics, skill rules, or Python orchestration logic live. NOT just retrying the task.
 4. Auto-revert any outer-loop rewrite if the next N inner iterations underperform the prior search policy.
 ```
 
@@ -585,11 +585,11 @@ Wrap any stalled inner optimization loop with a second OUTER meta-loop:
 ---
 
 <a id="google-research-harness2-recursive"></a>
-## Google Research `Harness²` — Two-Level Open-World Recursive Agent Harnessing (27.8k★)
+## Google Research `Harness²`: Two-Level Open-World Recursive Agent Harnessing (27.8k★)
 
 *Optimize 8 editable harness components around frozen model weights via task-level contrastive Propose–Probe–Compose (zero ground truth) + cross-task Experience Reflector recursion.*
 
-- **Author / Source:** Google Research (google-research/harness2 · arXiv:2610.14224) — [https://github.com/google-research/harness2](https://github.com/google-research/harness2)
+- **Author / Source:** Google Research (google-research/harness2 · arXiv:2610.14224) · [https://github.com/google-research/harness2](https://github.com/google-research/harness2)
 - **Ambition:** `frontier` · **Runtimes:** `OpenCode`, `Codex`, `Vertex AI`, `Any Agent` · **Discovery Channels:** `x-dorks`, `github-dork`
 
 ```text
@@ -600,7 +600,7 @@ harness2-setup jb
 harness2 --bench jb --k 1 --mode parallel
 
 Two-level recursive loop across 8 editable harness components (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins):
-1. Task-level recursion (Propose → Probe → Compose): execute the initial harness on an unseen open-world task, have a harness editor propose invariant and domain edits, run candidate probes on the same task, and compose a refined harness strictly from behavioral contrasts between executions — requiring NO ground-truth oracle.
+1. Task-level recursion (Propose → Probe → Compose): execute the initial harness on an unseen open-world task, have a harness editor propose invariant and domain edits, run candidate probes on the same task, and compose a refined harness strictly from behavioral contrasts between executions, requiring NO ground-truth oracle.
 2. Harnessing-level recursion: an Experience Reflector distills adopted harnesses and evidence-supported lessons into a persistent *improvement harness* that steers refinement on all future tasks.
 ```
 
@@ -611,11 +611,11 @@ Two-level recursive loop across 8 editable harness components (system prompt, gu
 ---
 
 <a id="weco-aide2-recursive-self-improvement"></a>
-## Weco `AIDE²` — 8-Day Autoresearch-on-Autoresearch Recursive Self-Improvement
+## Weco `AIDE²`: 8-Day Autoresearch-on-Autoresearch Recursive Self-Improvement
 
-*Outer autoresearch loop rewrites the inner autoresearch agent's own harness code for 100 iterations under a fixed token+compute budget — inventing new search algorithms and anti-cheating guards.*
+*Outer autoresearch loop rewrites the inner autoresearch agent's own harness code for 100 iterations under a fixed token+compute budget, inventing new search algorithms and anti-cheating guards.*
 
-- **Author / Source:** Weco AI (Dhruv Srikanth, Bingchen Zhao, Dixing Xu, Yuxiang Wu, Zhengyao Jiang · arXiv:2609.26457) — [https://weco.ai/blog/first-evidence-of-recursive-self-improvement](https://weco.ai/blog/first-evidence-of-recursive-self-improvement)
+- **Author / Source:** Weco AI (Dhruv Srikanth, Bingchen Zhao, Dixing Xu, Yuxiang Wu, Zhengyao Jiang · arXiv:2609.26457) · [https://weco.ai/blog/first-evidence-of-recursive-self-improvement](https://weco.ai/blog/first-evidence-of-recursive-self-improvement)
 - **Ambition:** `frontier` · **Runtimes:** `AIDE²`, `Autoresearch`, `Python` · **Discovery Channels:** `github-dork`, `company-blog`
 
 ```text
@@ -633,11 +633,11 @@ Run two nested autoresearch loops with a fixed total cost budget (tokens + compu
 ---
 
 <a id="autozyme-bioinformatics-cpu-accelerator"></a>
-## AutoZyme — Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)
+## AutoZyme: Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)
 
 *Multi-agent optimization loop that accelerates R & Python bioinformatics packages (Seurat, Scanpy, 30+ libraries) on CPUs under strict numerical concordance and peak-memory oracles.*
 
-- **Author / Source:** Elliot Xie et al. (UW-Madison · ElliotXie/autozyme) — [https://github.com/ElliotXie/autozyme](https://github.com/ElliotXie/autozyme)
+- **Author / Source:** Elliot Xie et al. (UW-Madison · ElliotXie/autozyme) · [https://github.com/ElliotXie/autozyme](https://github.com/ElliotXie/autozyme)
 - **Ambition:** `frontier` · **Runtimes:** `Multi-Agent`, `Python`, `R`, `C/C++` · **Discovery Channels:** `github-dork`, `oss-forensics`
 
 ```text
@@ -655,11 +655,11 @@ Point the AutoZyme multi-agent loop at any slow CPU scientific function (R or Py
 ---
 
 <a id="akaalias-k4-kryptos-negative-result-autoresearch"></a>
-## Kryptos K4 Autoresearch — Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger
+## Kryptos K4 Autoresearch: Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger
 
 *Karpathy-style cryptanalysis loop attacking CIA's unsolved Kryptos K4 sculpture: pre-register every hypothesis, gate champions against scrambled copies of the ciphertext, and auto-publish every failed run.*
 
-- **Author / Source:** Alexis Rondeau (`akaalias/k4`) — [https://github.com/akaalias/k4](https://github.com/akaalias/k4)
+- **Author / Source:** Alexis Rondeau (`akaalias/k4`) · [https://github.com/akaalias/k4](https://github.com/akaalias/k4)
 - **Ambition:** `delusional` · **Runtimes:** `Claude Code`, `Autoresearch`, `Python` · **Discovery Channels:** `github-dork`, `oss-forensics`
 
 ```text
@@ -667,7 +667,7 @@ Attack an unsolved cryptanalysis target (CIA's Kryptos K4) with a zero-false-pos
 1. Pre-register ONE experiment hypothesis and cipher family/parameter space before running code.
 2. Execute the search against the frozen harness AND against scrambled null copies of the carved ciphertext.
 3. Anti-hallucination oracle: NO candidate plaintext can become champion unless it statistically beats the exact same search run on scrambled copies of the ciphertext (eliminating p-hacking and pareidolia).
-4. Keep or revert, and auto-publish every experiment — including every failure — to the live lab notebook, clue register, and bounded negative-result map.
+4. Keep or revert, and auto-publish every experiment (including every failure) to the live lab notebook, clue register, and bounded negative-result map.
 ```
 
 - **Verifier / Stop Signal:** Scrambled-ciphertext null baseline (champion must beat identical search on scrambled copies) + pre-registered single-hypothesis log.
@@ -677,11 +677,11 @@ Attack an unsolved cryptanalysis target (CIA's Kryptos K4) with a zero-false-pos
 ---
 
 <a id="csinva-weight-space-programming-autoresearch"></a>
-## Interpretable Weight-Space Programming (`iWSP`) — Autoresearch Agent Writes Neural Weights Directly
+## Interpretable Weight-Space Programming (`iWSP`): Autoresearch Agent Writes Neural Weights Directly
 
 *No gradient descent allowed: an LLM autoresearch loop directly writes transparent transformer and brain-encoding model weights in code, guided solely by a single validation score.*
 
-- **Author / Source:** Yash Mehta, Chandan Singh et al. (Microsoft Research · JHU · Columbia · NYU · arXiv:2611.18114) — [https://github.com/csinva/weight-space-programming-autoresearch](https://github.com/csinva/weight-space-programming-autoresearch)
+- **Author / Source:** Yash Mehta, Chandan Singh et al. (Microsoft Research · JHU · Columbia · NYU · arXiv:2611.18114) · [https://github.com/csinva/weight-space-programming-autoresearch](https://github.com/csinva/weight-space-programming-autoresearch)
 - **Ambition:** `delusional` · **Runtimes:** `Claude Opus`, `Autoresearch`, `Python` · **Discovery Channels:** `github-dork`, `oss-forensics`
 
 ```text
@@ -703,7 +703,7 @@ Build an interpretable neural network by direct weight-space programming (ZERO g
 
 *Point a persistent multi-hour reasoning swarm at open combinatorics and number-theory conjectures with a 3-layer verification ledger: adversarial written audit (`REVIEW.md`), Python finite checks, and Lean 4 formalizations.*
 
-- **Author / Source:** Cinna Davis (`@1337isnot1337` · `1337isnot1337/solved-conjectures`) — [https://github.com/1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures)
+- **Author / Source:** Cinna Davis (`@1337isnot1337` · `1337isnot1337/solved-conjectures`) · [https://github.com/1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures)
 - **Ambition:** `delusional` · **Runtimes:** `GPT-6.3 Astra Persistent`, `Codex`, `Any Agent` · **Discovery Channels:** `x-grok`, `github-dork`
 
 ```text
@@ -721,11 +721,11 @@ Run an overnight persistent-mode mathematical conjecture swarm across open probl
 ---
 
 <a id="sensengao-fast-h3-vae-neon-100x-autoresearch"></a>
-## Fast-H3 VAE v2 Neon 100× AutoResearch — Strictly-Once Blind-Sealed 2K Video Decoder Loop
+## Fast-H3 VAE v2 Neon 100× AutoResearch: Strictly-Once Blind-Sealed 2K Video Decoder Loop
 
 *Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.*
 
-- **Author / Source:** Sensen Gao (`SensenGao`) — [https://github.com/SensenGao/fast-h3-vae-autoresearch](https://github.com/SensenGao/fast-h3-vae-autoresearch)
+- **Author / Source:** Sensen Gao (`SensenGao`) · [https://github.com/SensenGao/fast-h3-vae-autoresearch](https://github.com/SensenGao/fast-h3-vae-autoresearch)
 - **Ambition:** `moonshot` · **Runtimes:** `Neon Swarm`, `Autoresearch`, `Any Agent` · **Discovery Channels:** `github-dork`
 
 ```text
@@ -743,11 +743,11 @@ Run a strictly training-free, zero-leakage GPU inference autoresearch loop with 
 ---
 
 <a id="outerloop-nyu-independent-kernel-autoresearch"></a>
-## Outerloop (NYU) — Independent Kernel Re-Measurement & PR-Gated Autoresearch
+## Outerloop (NYU): Independent Kernel Re-Measurement & PR-Gated Autoresearch
 
 *Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.*
 
-- **Author / Source:** Agentic Learning AI Lab, NYU (`outerloop-science/outerloop`) — [https://github.com/outerloop-science/outerloop](https://github.com/outerloop-science/outerloop)
+- **Author / Source:** Agentic Learning AI Lab, NYU (`outerloop-science/outerloop`) · [https://github.com/outerloop-science/outerloop](https://github.com/outerloop-science/outerloop)
 - **Ambition:** `production` · **Runtimes:** `Claude Code`, `Autoresearch`, `Any Agent` · **Discovery Channels:** `github-dork`
 
 ```text
@@ -756,7 +756,7 @@ outerloop init --forge local --compute local --no-image
 
 Run an independent-referee autoresearch loop on your own research repository and GPU cluster:
 1. Hypothesis & Patch: An agent proposes a code change and runs its experiment on your compute cluster under an enforced time/GPU budget.
-2. Trusted Kernel Re-Measurement: Do NOT trust the agent's self-reported score — a separate trusted kernel independently re-measures the candidate branch against the base branch cleanly.
+2. Trusted Kernel Re-Measurement: Do NOT trust the agent's self-reported score, a separate trusted kernel independently re-measures the candidate branch against the base branch cleanly.
 3. Judge Claim Review & PR Gate: Judge agents review the diff and measurement claim; open a pull request with a structured written report ONLY when the benchmark genuinely improves.
 4. Failure Memory Without Pollution: When an attempt fails to beat base, close the attempt with a concise written failure report (no PR spam) and immediately launch the next hypothesis informed by prior reports; after a PR opens, wait until it is merged or closed before branching the next attempt.
 ```
@@ -768,11 +768,11 @@ Run an independent-referee autoresearch loop on your own research repository and
 ---
 
 <a id="mikamikasuki-forest-editable-research-graph"></a>
-## FOREST — Editable Research-Graph Agent for Long-Horizon Science
+## FOREST: Editable Research-Graph Agent for Long-Horizon Science
 
 *Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.*
 
-- **Author / Source:** `mikamikasuki` (`mikamikasuki/forest`) — [https://github.com/mikamikasuki/forest](https://github.com/mikamikasuki/forest)
+- **Author / Source:** `mikamikasuki` (`mikamikasuki/forest`) · [https://github.com/mikamikasuki/forest](https://github.com/mikamikasuki/forest)
 - **Ambition:** `moonshot` · **Runtimes:** `Any Agent`, `Autoresearch`, `Research Graph` · **Discovery Channels:** `github-dork`
 
 ```text

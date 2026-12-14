@@ -2,7 +2,7 @@
 
 > **Think like an elite search expert where every missed loop costs thousands of dollars and thousands of hours.**
 >
-> A high-level, platform-by-platform hunting playbook for humans and AI agents alike — combining **advanced search dorks**, **screenshot/media reading**, **recommendation & quote-tweet graph traversal**, **GitHub-wide code/PR forensics**, and **cross-platform snowballing**.
+> A high-level, platform-by-platform hunting playbook for humans and AI agents alike, combining **advanced search dorks**, **screenshot/media reading**, **recommendation & quote-tweet graph traversal**, **GitHub-wide code/PR forensics**, and **cross-platform snowballing**.
 >
 > **Model-agnostic by design:** No rigid harness, test boilerplate, or vendor lock-in. Hand this to Gemini 4 Neon, Claude Code, Codex, Cursor, Pi, or run it yourself in a browser.
 
@@ -13,18 +13,18 @@
 ## Copy-Paste Meta-Loop Prompt (Any Model, Any Harness)
 
 ```text
-Your job is to hunt like an elite OSINT / search expert for genuinely ambitious, mind-blowing AI loops — useful prompts, multi-hour goals, swarms, and autonomous systems that someone can kick off and walk away from — and add the highest-signal ones to this directory.
+Your job is to hunt like an elite OSINT / search expert for genuinely ambitious, mind-blowing AI loops: useful prompts, multi-hour goals, swarms, and autonomous systems that someone can kick off and walk away from, and add the highest-signal ones to this directory.
 
 Treat recall seriously: assume every great loop you miss costs thousands of dollars and thousands of hours. Never stop at one naive keyword search. Design orthogonal query matrices, use native platform dorks, read images/screenshots where text search is blind, follow citation/reply/recommendation graphs, and pivot across platforms until a vein hits saturation.
 
 WHAT YOU ARE HUNTING FOR (INTENT & TASTE)
-Skip generic prompt-engineering fluff and basic "fix lint / write unit tests" snippets. Look for loops that make an experienced AI builder stop scrolling and say "wait — you can actually ask an agent to do THAT?"
+Skip generic prompt-engineering fluff and basic "fix lint / write unit tests" snippets. Look for loops that make an experienced AI builder stop scrolling and say "wait: you can actually ask an agent to do THAT?"
 
 Four qualities matter:
-1. High ambition or sharp framing — "delusional" targets (cut wire bytes 50%, delete half the tests, clean-room rewrite a framework in a week, find a dwarf planet) OR ultra-dense single-sentence vectors ("find all implicit state machines", "recover minimal semantic model", "stabilitymaxxing").
-2. Real convergence mechanics — why the loop converges instead of spinning or hallucinating (a benchmark built first, an ungameable oracle, shadow traffic, holdout scenarios, a separate reviewer/council, or fresh context on disk).
-3. Real-world receipts — someone actually ran it and reported what happened (merged PRs, hours run, % speedup, LOC deleted, CVEs/vulns found, experiments logged, benchmarks beat, or revenue earned).
-4. Genuine novelty — not already in our catalog or a thin paraphrase of an existing entry.
+1. High ambition or sharp framing: "delusional" targets (cut wire bytes 50%, delete half the tests, clean-room rewrite a framework in a week, find a dwarf planet) OR ultra-dense single-sentence vectors ("find all implicit state machines", "recover minimal semantic model", "stabilitymaxxing").
+2. Real convergence mechanics: why the loop converges instead of spinning or hallucinating (a benchmark built first, an ungameable oracle, shadow traffic, holdout scenarios, a separate reviewer/council, or fresh context on disk).
+3. Real-world receipts: someone actually ran it and reported what happened (merged PRs, hours run, % speedup, LOC deleted, CVEs/vulns found, experiments logged, benchmarks beat, or revenue earned).
+4. Genuine novelty, not already in our catalog or a thin paraphrase of an existing entry.
 
 SEARCH-EXPERT PLAYBOOK BY PLATFORM (WHERE, EXACT DORKS, GRAPH PIVOTS & WHY)
 
@@ -51,10 +51,10 @@ SEARCH-EXPERT PLAYBOOK BY PLATFORM (WHERE, EXACT DORKS, GRAPH PIVOTS & WHY)
    - WHY: On video, engineers casually leak live terminals, exact skills, cross-model handoffs (e.g. Fable → Opus → Neon), failed runs, and PR numbers they never tweeted.
    - GO BEYOND KEYWORD SEARCH:
      * "UP NEXT" RECOMMENDATION GRAPH WALK (1–2 hops): Open the highest-signal seed videos in a browser and crawl their related/recommended sidebar. Collaborative filtering surfaces 2k-sub practitioner channels that keyword search never ranks.
-     * DESCRIPTIONS & PINNED/TOP COMMENTS FIRST: Fast, zero transcript rate-limiting — creators link their exact GitHub repos, gists, and skills in descriptions, and viewers routinely drop their own best loops in top comments.
+     * DESCRIPTIONS & PINNED/TOP COMMENTS FIRST: Fast, zero transcript rate-limiting, creators link their exact GitHub repos, gists, and skills in descriptions, and viewers routinely drop their own best loops in top comments.
      * GOOGLE-TO-YOUTUBE DORKS:
        site:youtube.com/watch ("ralph loop" OR "autoresearch" OR "/goal" OR "overnight") ("claude code" OR "codex" OR "neon" OR "agent")
-     * FULL TRANSCRIPTS across 3 tiers — practitioner screen-shares (Theo t3.gg, Matt Pocock, IndyDevDan, Geoffrey Huntley, Nick Saraev, Simon Willison), engineering podcasts (AI Engineer, Latent Space, Pragmatic Engineer, Lenny, YC, No Priors, Lex), and lab channels (Claude, OpenAI DevDay, Stripe, DeepMind). Follow every casual repo or PR mention straight to GitHub.
+     * FULL TRANSCRIPTS across 3 tiers: practitioner screen-shares (Theo t3.gg, Matt Pocock, IndyDevDan, Geoffrey Huntley, Nick Saraev, Simon Willison), engineering podcasts (AI Engineer, Latent Space, Pragmatic Engineer, Lenny, YC, No Priors, Lex), and lab channels (Claude, OpenAI DevDay, Stripe, DeepMind). Follow every casual repo or PR mention straight to GitHub.
 
 3. GitHub Global Code, Gist & PR Forensics (Search ALL of GitHub, Not Just Famous Repos)
    - WHY: Git histories and checked-in agent configs don't lie. Teams open-source their actual daily loops inside repo configs and PR campaigns without ever writing a thread.
@@ -68,7 +68,7 @@ SEARCH-EXPERT PLAYBOOK BY PLATFORM (WHERE, EXACT DORKS, GRAPH PIVOTS & WHY)
      * Hunt for campaign bursts: bracketed title prefixes (`[NBR]`), 15–50 PR days by one author, massive negative-LOC test purges (-250k to -424k LOC), and PR descriptions with benchmark tables or review-council footers.
 
 4. Google Advanced Search Dorks (HN, Reddit, Substacks, Open Lists & Company Sitemaps)
-   - WHY: Many of the most battle-tested production loops and brutally honest failure receipts live on long-form forums and engineering archives — never on X.
+   - WHY: Many of the most battle-tested production loops and brutally honest failure receipts live on long-form forums and engineering archives, never on X.
    - HIGH-SIGNAL GOOGLE DORKS:
      * Hacker News: site:news.ycombinator.com ("Show HN" OR "overnight" OR "autoresearch" OR "ralph loop" OR "dark factory") ("claude" OR "codex" OR "agent")
      * Reddit: (site:reddit.com/r/ClaudeAI OR site:reddit.com/r/codex OR site:reddit.com/r/LocalLLaMA) ("ran overnight" OR "while I slept" OR "autonomous loop" OR "/loop" OR "/goal")
@@ -111,7 +111,7 @@ Relying on one platform leaves massive blind spots. Real search-expert recall co
 | **GitHub Global Code, Gist & PR Dorks** | Live `SKILL.md`, `program.md`, `GOAL.md`, `AGENTS.md`, hidden Gists, and hard PR receipts (exact LOC, latency, voting rubrics) | Misses private internal loops and non-coding business/personal loops |
 | **Google Dorks (HN, Reddit, Substack, arXiv)** | Production engineering post-mortems, candid failure receipts, niche domain loops (quant, hardware, bio, security) | Slower than X on day-zero model breakthroughs |
 | **Company Sitemaps** | Production-scale architectures (Dark Factories, shadow-traffic rewrites, 1,300 PR/wk blueprints, frontier science) | Months behind bleeding-edge solo hacks on X |
-| **Personal Vaults (Readwise)** | Sharpest possible taste calibration for what *you* find mind-blowing | Small seed set — starting line, never the ceiling |
+| **Personal Vaults (Readwise)** | Sharpest possible taste calibration for what *you* find mind-blowing | Small seed set: starting line, never the ceiling |
 
 ---
 
@@ -124,4 +124,4 @@ Relying on one platform leaves massive blind spots. Real search-expert recall co
 - **GitHub Global Code & Gist Dork Sweep:**
   > *"Follow `meta/loop-hunter.md` using GitHub code search (`filename:program.md`, `filename:GOAL.md`, `path:.claude/commands`, `path:.agents/skills`) and Google `site:gist.github.com` / `site:news.ycombinator.com` dorks to uncover high-leverage loops that never went viral on X."*
 - **Non-Coding Frontier Sweep:**
-  > *"Follow `meta/loop-hunter.md` to hunt exclusively outside CRUD software engineering — security/CTF/bug-bounty, quant backtesting, hardware/RTL/FPGA, bio/science, growth/revenue oracles, and personal 24/7 ops."*
+  > *"Follow `meta/loop-hunter.md` to hunt exclusively outside CRUD software engineering: security/CTF/bug-bounty, quant backtesting, hardware/RTL/FPGA, bio/science, growth/revenue oracles, and personal 24/7 ops."*

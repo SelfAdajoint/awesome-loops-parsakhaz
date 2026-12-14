@@ -1,8 +1,8 @@
 # Anatomy of an Effective AI Loop
 
-> *"I don't prompt Claude anymore. I create loops — and the loops do the work. My job is to create loops."* — **Boris Cherny**, creator of Claude Code
+> *"I don't prompt Claude anymore. I create loops, and the loops do the work. My job is to create loops."* - **Boris Cherny**, creator of Claude Code
 >
-> *"How prompt engineering has changed: February: You are a professional engineer... June: `/goal` Please read xx.md... December: I'm going to bed, Neon. I want to see results when I wake up tomorrow."* — **@Fei2411**
+> *"How prompt engineering has changed: February: You are a professional engineer... June: `/goal` Please read xx.md... December: I'm going to bed, Neon. I want to see results when I wake up tomorrow."* - **@Fei2411**
 
 [← Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
@@ -22,7 +22,7 @@
 1. **Build the scoreboard first** (wire bytes, p95 latency, binary size, allocations).
 2. **Fan out specialized auditors** across orthogonal layers in isolated git worktrees.
 3. **Tag every PR with a campaign prefix** (e.g. `[NBR]`) and attach before/after measurements.
-4. **Don't interrupt mid-run** — unrelated mid-flight steers cause premature stopping.
+4. **Don't interrupt mid-run**: unrelated mid-flight steers cause premature stopping.
 
 ### 3. The Karpathy Autoresearch Loop (Keep-or-Revert)
 ```text
@@ -43,7 +43,7 @@ while :; do cat PROMPT.md | claude -p --dangerously-skip-permissions; done
 - **Never let the author be the sole judge.**
 - **Anthropic's GAN-style harness**: Planner → Generator → read-only Evaluator.
 - **Theo's `sol-loop` & `council`**: Claude implements, GPT Sol adversarially reviews (budgeted 3–5 rounds), or a 3-provider council (Claude + GPT + Gemini) votes until consensus.
-- Empirical proof (Sentry 4-reviewer study over 146 PRs): **93.4% of bugs were caught by only one of four different reviewers** — heterogeneity beats running the same model 4 times.
+- Empirical proof (Sentry 4-reviewer study over 146 PRs): **93.4% of bugs were caught by only one of four different reviewers**, heterogeneity beats running the same model 4 times.
 
 ### 6. The Proof-of-Possibility Cross-Model Handoff
 1. Unleash a relentless explorer model (e.g., Gemini 4 Neon) for 3–12 hours to prove a "delusional" target is achievable (e.g., -86% mobile latency).
@@ -52,7 +52,7 @@ while :; do cat PROMPT.md | claude -p --dangerously-skip-permissions; done
 ### 7. The Hybrid Blueprint (Deterministic Rails + Bounded Agent Loops)
 Popularized by Stripe's **Minions** and OpenAI's **Harness Engineering**:
 - Wrap creative agent loops inside deterministic code nodes for setup, linting, security scans, and merge gates.
-- Convert every recurring agent mistake into a **linter, type check, or test** — never another paragraph of prose in `AGENTS.md`.
+- Convert every recurring agent mistake into a **linter, type check, or test**, never another paragraph of prose in `AGENTS.md`.
 
 ---
 
