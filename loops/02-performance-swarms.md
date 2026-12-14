@@ -2,7 +2,7 @@
 
 > Multi-hour autonomous optimization runs targeting wire bytes, binary size, cold start, SQL queries, async hot paths, and GPU/Metal kernels.
 
-**24 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
+**26 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
 ## Quick Index
 
@@ -30,6 +30,8 @@
 - [Uphill (`wevm/uphill`) — 'Applied Lighthouse' Continuous Metrics & Hill-Climbing Loop](#wevm-uphill-applied-lighthouse) — Turn vague AGENTS.md guidelines into continuous, historically tracked gauges (perf, CPU, memory, UI/UX, bundle size) published on `main` for agents to hill-climb.
 - [Agentic Algorithm Engineering (`$aae`) — Falsifiable-Hypothesis Patches + PDF Lab Report Loop](#chszlab-agentic-algorithm-engineering) — Formal Algorithm Engineering skill for Codex (`$aae`) & Claude Code (`/aae`): state a falsifiable hypothesis & prediction, verify exact output equivalence, emit numbered `patches/` + per-hypothesis PDF report.
 - [Full-SSH GPU VPS Loop — 'Make This 50% Faster' → 4.37× Production Transcription Throughput in <3h](#arvidkahl-ssh-gpu-vps-50pct-faster) — Hand Claude Code direct SSH access to a dedicated GPU-equipped VPS running your real audio transcription & diarization codebase and let it experiment end-to-end against live throughput.
+- [Ramp `harness-opt` — Browser Automation as an Offline Code Optimization Loop](#ramp-harness-opt-browser-code-optimization) — Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.
+- [Weco "Performance without Slop" — Maintainer-Mergeability Oracle for Autoresearch PRs](#weco-performance-without-slop-merge-oracle) — Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.
 
 ---
 
@@ -522,5 +524,52 @@ Give your coding agent full SSH access to a dedicated, isolated GPU-equipped VPS
 - **Verifier / Stop Signal:** Live GPU VPS throughput benchmark + transcription/diarization quality check before deploying to production.
 - **Observed Outcome / Receipts:** Posted Dec 9, 2026 with verified production metrics dashboard: in under 3 hours of autonomous GPU-VPS experimentation, production throughput jumped from an average of 2,986 to 13,046 (+337% / 4.37× faster) with higher output quality.
 - **Primary Links:** [receipt 1](https://x.com/arvidkahl/status/2130675065406497268)
+
+---
+
+<a id="ramp-harness-opt-browser-code-optimization"></a>
+## Ramp `harness-opt` — Browser Automation as an Offline Code Optimization Loop
+
+*Collapse 13 click/wait browser tools into one `RunCode` Playwright tool, then let offline optimization agents rewrite site playbooks under an alternating-trial RRSI statistical noise floor.*
+
+- **Author / Source:** Arun Patro, Jalen Xing, Junho Choi & Jeff Zheng / Ramp Builders — [https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
+- **Ambition:** `production` · **Runtimes:** `Any Agent`, `Codex`, `Claude Code`, `CI Loop` · **Discovery Channels:** `company-blog`
+
+```text
+Turn slow, brittle browser-clicking agents into an offline code-optimization loop:
+1. Replace granular browser-click tools (click/type/wait/extract) with a single `RunCode` tool that executes short Playwright/Node scripts directly against the browser so retries, waits, and DOM parsing stay out of the LLM context window.
+2. Persist successful site interactions as inspectable, versioned code playbooks/functions.
+3. Run an offline `harness-opt` campaign loop outside live user sessions:
+   - First measure baseline variance on the real target site with ZERO code changes to establish the noise floor.
+   - Let an optimization agent propose cleaner/faster playbook code targeting latency, token cost, and reliability.
+   - Evaluate candidate vs. incumbent playbooks in alternating sequences (up to 6× each) and promote a change ONLY when it clears the strict RRSI statistical noise threshold (preventing lucky single-run overfitting and slop).
+4. Package the verified browser workflow as a clean subagent-as-a-tool returning structured outcomes.
+```
+
+- **Verifier / Stop Signal:** Zero-change baseline variance measurement + alternating candidate-vs-incumbent execution (up to 6× each) + RRSI statistical noise threshold gate before promoting playbook code.
+- **Observed Outcome / Receipts:** Replacing 13 clicking tools with `RunCode` more than doubled eval pass rate; offline `harness-opt` campaigns cut median latency by 41% and median model cost by 65% across production vendor portals.
+- **Primary Links:** [receipt 1](https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem)
+
+---
+
+<a id="weco-performance-without-slop-merge-oracle"></a>
+## Weco "Performance without Slop" — Maintainer-Mergeability Oracle for Autoresearch PRs
+
+*Gate autonomous performance PRs behind a calibrated dual-LLM-judge + logistic-regression merge predictor trained on 522 real OSS PR outcomes so speedups never degrade into unmergeable slop.*
+
+- **Author / Source:** Zhengyao Jiang / Weco AI (`@zhengyaojiang`) — [https://www.weco.ai/blog/performance-without-slop](https://www.weco.ai/blog/performance-without-slop)
+- **Ambition:** `production` · **Runtimes:** `Any Agent`, `Codex`, `Claude Code`, `Autoresearch` · **Discovery Channels:** `x-grok`, `company-blog`
+
+```text
+Optimize an open-source repository for performance WITHOUT generating unmergeable slop:
+1. Bottleneck & Eval Synthesis: Profile the repository to find a real performance bottleneck, then build a reproducible benchmark & correctness eval from scratch.
+2. Keep-or-Revert Optimization: Iteratively optimize the hot path while keeping every test green and verifying measurable speedup.
+3. Maintainer-Mergeability Gate (Anti-Slop Oracle): Before opening a PR, run TWO independent LLM judges scoring the diff on four maintainer-focused criteria (readability, architectural/design fit, minimality/proportionality of complexity to gain, and idiomatic style), then combine ratings via a calibrated logistic-regression acceptance predictor.
+4. Simplify or Reject: If the predicted merge probability falls below threshold (even with a big benchmark gain), strip out marginal complexity and re-verify until the patch keeps the bulk of the speedup in a form human maintainers actually want to merge.
+```
+
+- **Verifier / Stop Signal:** Reproducible speedup benchmark + passing test suite + dual-LLM-judge & logistic-regression maintainer-mergeability oracle calibrated on real OSS merge/close decisions.
+- **Observed Outcome / Receipts:** Across 522 autonomous performance PRs opened on 274 OSS projects, human maintainers merged 286 PRs across 129 projects; on held-out repos, the acceptance predictor ranks merged PRs above closed ones 86% of the time (beating direct frontier-model judgment).
+- **Primary Links:** [receipt 1](https://www.weco.ai/blog/performance-without-slop) · [receipt 2](https://x.com/zhengyaojiang/status/2130733047108567192)
 
 ---

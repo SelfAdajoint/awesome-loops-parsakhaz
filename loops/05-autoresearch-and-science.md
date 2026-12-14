@@ -2,7 +2,7 @@
 
 > Karpathy keep-or-revert loops, frontier physics & astronomy discovery prompts, multi-GPU lab swarms, and Lean math proving.
 
-**28 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
+**32 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
 ## Quick Index
 
@@ -34,6 +34,10 @@
 - [AutoZyme — Autonomous Scientific Software Accelerator (Up to 1,482× CPU Speedup)](#autozyme-bioinformatics-cpu-accelerator) — Multi-agent optimization loop that accelerates R & Python bioinformatics packages (Seurat, Scanpy, 30+ libraries) on CPUs under strict numerical concordance and peak-memory oracles.
 - [Kryptos K4 Autoresearch — Scrambled-Ciphertext Null Oracle & Public Negative-Result Ledger](#akaalias-k4-kryptos-negative-result-autoresearch) — Karpathy-style cryptanalysis loop attacking CIA's unsolved Kryptos K4 sculpture: pre-register every hypothesis, gate champions against scrambled copies of the ciphertext, and auto-publish every failed run.
 - [Interpretable Weight-Space Programming (`iWSP`) — Autoresearch Agent Writes Neural Weights Directly](#csinva-weight-space-programming-autoresearch) — No gradient descent allowed: an LLM autoresearch loop directly writes transparent transformer and brain-encoding model weights in code, guided solely by a single validation score.
+- [GPT-6.3 Astra Persistent Conjecture Swarm (8 Erdős Problems Overnight & 160+ Solved Conjectures)](#cinna-davis-astra-persistent-erdos-math-swarm) — Point a persistent multi-hour reasoning swarm at open combinatorics and number-theory conjectures with a 3-layer verification ledger: adversarial written audit (`REVIEW.md`), Python finite checks, and Lean 4 formalizations.
+- [Fast-H3 VAE v2 Neon 100× AutoResearch — Strictly-Once Blind-Sealed 2K Video Decoder Loop](#sensengao-fast-h3-vae-neon-100x-autoresearch) — Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.
+- [Outerloop (NYU) — Independent Kernel Re-Measurement & PR-Gated Autoresearch](#outerloop-nyu-independent-kernel-autoresearch) — Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.
+- [FOREST — Editable Research-Graph Agent for Long-Horizon Science](#mikamikasuki-forest-editable-research-graph) — Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.
 
 ---
 
@@ -620,5 +624,96 @@ Build an interpretable neural network by direct weight-space programming (ZERO g
 - **Verifier / Stop Signal:** Frozen held-out validation score (plus zero-shot Neuropixels transfer test in neuroscience) with gradient-based training strictly forbidden.
 - **Observed Outcome / Receipts:** 160★ (`arXiv:2611.18114`). All 26 Opus runs reached 100% hidden-set accuracy on hand-written algorithmic transformers (addition, sorting, GCD); reached 87.3% on TREC NLP classification; and synthesized interpretable macaque visual-cortex encoding models that transferred zero-shot to Neuropixels.
 - **Primary Links:** [receipt 1](https://github.com/csinva/weight-space-programming-autoresearch) · [receipt 2](https://arxiv.org/abs/2611.18114)
+
+---
+
+<a id="cinna-davis-astra-persistent-erdos-math-swarm"></a>
+## GPT-6.3 Astra Persistent Conjecture Swarm (8 Erdős Problems Overnight & 160+ Solved Conjectures)
+
+*Point a persistent multi-hour reasoning swarm at open combinatorics and number-theory conjectures with a 3-layer verification ledger: adversarial written audit (`REVIEW.md`), Python finite checks, and Lean 4 formalizations.*
+
+- **Author / Source:** Cinna Davis (`@1337isnot1337` · `1337isnot1337/solved-conjectures`) — [https://github.com/1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures)
+- **Ambition:** `delusional` · **Runtimes:** `GPT-6.3 Astra Persistent`, `Codex`, `Any Agent` · **Discovery Channels:** `x-grok`, `github-dork`
+
+```text
+Run an overnight persistent-mode mathematical conjecture swarm across open problems in combinatorics, number theory, graph theory, and discrete geometry:
+1. Problem Dispatch: Assign candidate open conjectures (e.g., Erdős problem list) to parallel persistent search threads that explore both proof strategies and finite counterexamples.
+2. Computational Verification Scripts: For every analytic step, identity, inequality, or finite cutoff, emit a standalone standard-library Python checker (`check_*.py`) that verifies the concrete identities and edge bounds reproducibly from repo root.
+3. Adversarial Proof Audit (`REVIEW.md`): Spawn an independent auditor pass separating verified finite computations from analytic steps, flagging exact scope, gaps, and hidden assumptions before accepting any solution.
+4. Lean 4 Formalization Queue: Promote audited written proofs into a tracked Lean 4 formalization ledger (`docs/lean-status.md`) distinguishing audited written arguments from machine-checked Lean proofs.
+```
+
+- **Verifier / Stop Signal:** Reproducible standard-library Python identity/bound checkers (`check_*.py`) + adversarial scope audit (`REVIEW.md`) + tracked Lean 4 formalization verification ledger.
+- **Observed Outcome / Receipts:** Overnight GPT-6.3 Astra Persistent swarm solved 8 open Erdős problems (#66, #584, #611, #791, #819, #840, #1033, #1035) plus dozens of other open problems (519 likes on X); public repo `1337isnot1337/solved-conjectures` catalogs 160+ solved conjectures with verification scripts and Lean 4 statuses.
+- **Primary Links:** [receipt 1](https://x.com/1337isnot1337/status/2131797120118116416) · [receipt 2](https://github.com/1337isnot1337/solved-conjectures)
+
+---
+
+<a id="sensengao-fast-h3-vae-neon-100x-autoresearch"></a>
+## Fast-H3 VAE v2 Neon 100× AutoResearch — Strictly-Once Blind-Sealed 2K Video Decoder Loop
+
+*Training-free single-GPU autoresearch loop with git-frozen harness tags, AST static invariant verification, mirrored 6-pass ABBA thermal sweeps, and strictly-once blind evaluation on 24 unseen 2K video clips.*
+
+- **Author / Source:** Sensen Gao (`SensenGao`) — [https://github.com/SensenGao/fast-h3-vae-autoresearch](https://github.com/SensenGao/fast-h3-vae-autoresearch)
+- **Ambition:** `moonshot` · **Runtimes:** `Neon Swarm`, `Autoresearch`, `Any Agent` · **Discovery Channels:** `github-dork`
+
+```text
+Run a strictly training-free, zero-leakage GPU inference autoresearch loop with a sealed blind evaluation contract:
+1. Freeze Harness First: Tag the immutable benchmark & visual eval files (`git tag harness-frozen`) and assert 0-byte diff before every promotion.
+2. Automated Static Invariant Auditor (`verify_static_invariants.py`): Run AST/regex checks across all candidate method files verifying ZERO sealed-split references, ZERO training/gradient ops (`.backward(`, `torch.optim`, `requires_grad_(True)`), ZERO multi-GPU ops, and strict calibration-split isolation.
+3. Multi-Wave Exploration & Pareto Tracking: Iterate across algorithmic/kernel waves on dev clips, profiling CUDA waterfalls and per-layer sensitivity while logging both latency and peak VRAM.
+4. Mirrored ABBA Thermal Stability & Strictly-Once Blind Seal: Freeze champion commits (`git tag champions-frozen`), run mirrored 6-pass ABBA timing sweeps to eliminate GPU clock/thermal drift (<1% drift), and evaluate strictly ONCE on unseen blind test clips with 1:1 blind visual inspection.
+```
+
+- **Verifier / Stop Signal:** Frozen harness 0-byte git diff + AST static anti-leakage/training-free verifier (`18/18` CPU unit checks + 100% PASS `AUDIT_REPORT.md`) + mirrored 6-pass ABBA timing sweeps + strictly-once blind evaluation on 24 unseen 2K clips.
+- **Observed Outcome / Receipts:** Accelerated Open-H3-IC `Fast-H3 VAE v2` (24-layer 3D Video-Swin ViT, 2560×1440 @ 24fps) on 1× NVIDIA GB200 from 1.617s → 0.582s (2.78×, 12/12 blind 1:1 spotless), 0.518s (3.12×), and 0.461s (3.51×) while slashing peak VRAM by -23.5 to -30.9 GiB.
+- **Primary Links:** [receipt 1](https://github.com/SensenGao/fast-h3-vae-autoresearch) · [receipt 2](https://github.com/SensenGao/fast-h3-vae-autoresearch/blob/main/audits/AUDIT_REPORT.md)
+
+---
+
+<a id="outerloop-nyu-independent-kernel-autoresearch"></a>
+## Outerloop (NYU) — Independent Kernel Re-Measurement & PR-Gated Autoresearch
+
+*Self-hosted autoresearch harness where a trusted kernel independently re-measures every GPU experiment against base under enforced budgets, judges review the claim, and PRs open only on verified gains.*
+
+- **Author / Source:** Agentic Learning AI Lab, NYU (`outerloop-science/outerloop`) — [https://github.com/outerloop-science/outerloop](https://github.com/outerloop-science/outerloop)
+- **Ambition:** `production` · **Runtimes:** `Claude Code`, `Autoresearch`, `Any Agent` · **Discovery Channels:** `github-dork`
+
+```text
+pip install outerloop-science
+outerloop init --forge local --compute local --no-image
+
+Run an independent-referee autoresearch loop on your own research repository and GPU cluster:
+1. Hypothesis & Patch: An agent proposes a code change and runs its experiment on your compute cluster under an enforced time/GPU budget.
+2. Trusted Kernel Re-Measurement: Do NOT trust the agent's self-reported score — a separate trusted kernel independently re-measures the candidate branch against the base branch cleanly.
+3. Judge Claim Review & PR Gate: Judge agents review the diff and measurement claim; open a pull request with a structured written report ONLY when the benchmark genuinely improves.
+4. Failure Memory Without Pollution: When an attempt fails to beat base, close the attempt with a concise written failure report (no PR spam) and immediately launch the next hypothesis informed by prior reports; after a PR opens, wait until it is merged or closed before branching the next attempt.
+```
+
+- **Verifier / Stop Signal:** Separate trusted kernel re-measurement against base + enforced compute budgets + judge claim review + mandatory written report for both winning PRs and failed attempts.
+- **Observed Outcome / Receipts:** Open-sourced (Apache-2.0, PyPI `outerloop-science`, ★49) and used daily in production by NYU's Agentic Learning AI Lab to co-develop active ML research codebases.
+- **Primary Links:** [receipt 1](https://github.com/outerloop-science/outerloop) · [receipt 2](https://outerloop.science)
+
+---
+
+<a id="mikamikasuki-forest-editable-research-graph"></a>
+## FOREST — Editable Research-Graph Agent for Long-Horizon Science
+
+*Replace drifting linear chat history with an inspectable, branchable research graph linking ideas, literature, hypotheses, real compute experiments, ablations, figures, and paper claims directly to evidence.*
+
+- **Author / Source:** `mikamikasuki` (`mikamikasuki/forest`) — [https://github.com/mikamikasuki/forest](https://github.com/mikamikasuki/forest)
+- **Ambition:** `moonshot` · **Runtimes:** `Any Agent`, `Autoresearch`, `Research Graph` · **Discovery Channels:** `github-dork`
+
+```text
+Carry a scientific question from initial direction to finished manuscript inside an editable research graph (instead of a single drifting chat transcript):
+1. Graph-Backed Discovery Pipeline:
+   Idea discovery → literature review → hypothesis formation → experiment design → real execution on your compute → result analysis → research-path revision → baselines & ablations → figures & tables → full-paper generation.
+2. Evidence-Linked Nodes: Store every idea, hypothesis, code run, metric table, decision, and paper section as connected graph nodes so every claim and figure traces back to the exact experiment artifact that produced it.
+3. Branch, Prune & Redirect Without Restarting: When an experiment falsifies a direction or uncovers a stronger signal, prune the weak branch and fork from an earlier graph node while preserving all verified baselines and literature nodes.
+```
+
+- **Verifier / Stop Signal:** Real compute execution outputs + baseline/ablation nodes + strict claim-to-evidence graph edges linking manuscript prose and figures to raw experiment logs.
+- **Observed Outcome / Receipts:** ★361 on GitHub; open-source end-to-end long-horizon science harness preventing context loss, compounding errors, and goal drift across multi-day autonomous research runs.
+- **Primary Links:** [receipt 1](https://github.com/mikamikasuki/forest)
 
 ---
