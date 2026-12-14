@@ -2,12 +2,13 @@
 
 > High-leverage, single-shot or multi-hour audit prompts that challenge every assumption, recover formal semantics, and push models to do things that feel impossible.
 
-**13 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
+**14 curated loops** · [Back to README](../README.md) · [Interactive Directory](https://parsakhaz.github.io/awesome-loops/)
 
 ## Quick Index
 
 - [Loop Hunter — OSINT & Search-Expert Strategy for Finding Great Loops](#meta-loop-hunter) — Model-agnostic search-expert playbook combining X advanced dorks, screenshot-prompt vision reading, quote-tweet/reply graphs, YouTube Up-Next & comment mining, GitHub-wide code/gist dorks, and HN/Reddit/Substack Google dorks.
 - [The Crossfall Loop — Faithful Game Recreation & Sensory Oracle Engine](#crossfall-faithful-game-recreation-loop) — Drop in just a game title (zero starting codebase needed) — spends ≥1 hour studying YouTube gameplay footage before coding, then builds and hill-climbs a faithful spiritual recreation using physical, DSP audio, 200k-pose camera, 2,000-match AI, and WebRTC oracles.
+- [Two-Prototype Game Fusion & Visual Hill-Climb Master Loop](#prototype-fusion-visual-hillclimb-master-loop) — Fuse two rough older-model prototypes into one indie-hit-quality game from scratch — combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.
 - [Your Prompts Should Feel a Little Delusional](#delusional-prompts-manifesto) — Four one-line 'delusional' catalysts that unlock non-linear leaps in speed, simplicity, and correctness.
 - [The Master Prompt (Fix Any Vibecoded Project)](#master-prompt-fix-vibecoded) — Read every raw prompt & transcript ever written for a project, infer the real 10% intent, and ruthlessly rebuild simplicity.
 - [MVP → $100M Production Finish-Line Orchestrator](#mvp-100m-finish-line-orchestrator) — Hand a prototype to an orchestrator whose /goal is to boil the ocean and beat real-world competitors.
@@ -120,6 +121,61 @@ Full playbook & 6.5h forensic receipt table: meta/faithful-game-recreation-loop.
 - **Verifier / Stop Signal:** Physical feel oracles (foot slide m/s, 4,437-frame bit-exact movement parity, 217k-pose camera/reticle sweeps), headless DSP audio checks (< -0.8 dBTP, <0.5 dB L/R bias, directional pan delta), p95/p99 + heap + synthetic-load adaptive recovery benchmarks, 2,000-match AI & 208-spawn walk-clearance simulations, scripted real-input playthroughs, cross-engine + WebGL-loss + 230-viewport matrix, and two-browser WebRTC→relay failover duels.
 - **Observed Outcome / Receipts:** Reverse-engineered from a 6.5h unattended Codex run on Crossfall (1,856 exec calls, 226 iterations, 49 surgical commits): cut strafe foot-slide 3.08→0.55 m/s, stair camera jerk -73%/-85%, elimination floor clips 2,234→0, spectator snaps 436→0, LOD silhouette overlap 65%→97.8%, retained JS heap 35.9→8.1 MiB, thunder audio hitch 13.6→0.4 ms, Adaptive HDR uptime under load 2%→100%, bot nav stalls 70s→2s across 2,000 rounds, blocked spawns 38→0, plus 30–480 Hz frame-invariant uncapped FPS (485 FPS measured), 5 bot tiers, and a 10-stage Gun Game mode verified across WebRTC→relay failover.
 - **Primary Links:** [receipt 1](https://github.com/parsakhaz/awesome-loops/blob/main/meta/faithful-game-recreation-loop.md) · [receipt 2](https://crossfall-spillway.parsakhaz.chatgpt.site/)
+
+---
+
+<a id="prototype-fusion-visual-hillclimb-master-loop"></a>
+## Two-Prototype Game Fusion & Visual Hill-Climb Master Loop
+
+*Fuse two rough older-model prototypes into one indie-hit-quality game from scratch — combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.*
+
+- **Author / Source:** Parsa Khazaeepoul (@parsakhaz) — [https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md](https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md)
+- **Ambition:** `delusional` · **Runtimes:** `Any Agent`, `Neon Swarm`, `Claude Code`, `Codex` · **Discovery Channels:** `meta`
+
+```text
+You have two rough prototype games built with older models:
+- Game A: <PATH_TO_GAME_A>
+- Game B: <PATH_TO_GAME_B>
+
+Target repo/folder for the new unified game: <TARGET_DIR>
+
+MISSION
+Fuse the best ideas of Game A and Game B into ONE unforgettable, indie-hit-quality game — the kind of thing that feels like a breakout Steam Next Fest / App Store Featured release, not an AI hackathon demo.
+
+RULES OF ENGAGEMENT
+- Do NOT duct-tape or port the two old codebases together. Treat them strictly as raw notes and inspiration.
+- Whenever any mechanic, visual style, UI, or subsystem feels mediocre, clunky, or bolted-on: SCRAP IT and implement the elegant version from scratch instead of patching around it.
+- Optimize for the player's first 15 seconds, moment-to-moment feel, visual craft, and "one more run" addiction.
+
+PHASE 1 — EXTRACT THE 10% GOLD & DESIGN ONE UNIFIED GAME
+1. Read every file, asset, and prompt/doc in Game A and Game B.
+2. Identify the 2–3 core mechanics that make each game genuinely fun, and list everything sloppy, shallow, or dated from the old models.
+3. Design ONE cohesive game where Game A and Game B's best mechanics amplify each other so naturally that nobody could tell they were ever two separate games.
+4. Write a concise `GAME_DESIGN.md` locking in: the core loop, art & lighting direction, controls, progression/difficulty curve, audio/juice, and explicit state machine (title → instant play → pause → game over → zero-friction retry).
+
+PHASE 2 — BUILD THE CLEAN, ELEGANT ARCHITECTURE
+- Build the unified game from scratch in <TARGET_DIR>: clean fixed-timestep loop, crisp responsive input, intentional custom visuals (zero placeholder shapes, zero default browser UI), synthesized/procedural SFX & adaptive audio, and juicy game feel (anticipation, hit-stop, particles, camera motion, readable feedback).
+- Make sure it runs at a locked 60fps with zero console or runtime errors.
+
+PHASE 3 — VISUAL REVIEW → COMPARE → ITERATE LOOP (Keep Going Until It Looks & Feels Insane)
+Run at least 5 full visual & gameplay hill-climb rounds (more if anything still looks amateur):
+1. Boot the real running game locally and play through key moments via browser automation (title screen, early gameplay, peak action/effects, scoring/combos, failure/game over, retry).
+2. Capture real screenshots of every key state (`screenshots/round-N-*.png`) and check console errors and frame times.
+3. Inspect the screenshots with ruthless art-director & game-designer taste. Compare every round side-by-side against the previous round and grade:
+   - First-glance visual polish, palette, lighting/depth, and silhouette readability
+   - HUD clarity & zero clutter
+   - Game feel / juice, animation polish, and responsiveness
+   - Fun factor, pacing, and cohesion
+4. Pick the biggest visual and gameplay weaknesses each round, fix (or scrap & elegantly rebuild) them, re-capture screenshots, and verify each round is a clear visual and experiential leap over the last. Do not stop while anything looks generic, flat, or "vibecoded."
+
+PHASE 4 — FINISH LINE
+- Verify clean production build, zero console errors, smooth 60fps, and instant zero-friction onboarding/retry.
+- Write a brief `SUMMARY.md` with the before/after screenshot progression, what you scrapped and rebuilt, and the exact command to launch and play.
+```
+
+- **Verifier / Stop Signal:** 4-phase execution gate: (1) unified GAME_DESIGN.md distilling the core fun from both prototypes with zero legacy duct-tape; (2) clean fixed-timestep 60fps architecture with custom visuals, synthesized audio, and zero console/runtime errors; (3) >=5 live Playwright playthrough rounds capturing before/after screenshots across all game states with side-by-side art-director & game-feel critique; (4) clean production build + SUMMARY.md screenshot progression.
+- **Observed Outcome / Receipts:** Synthesizes three proven awesome-loops patterns (Master Prompt 10% distillation, $100M Finish-Line + Scrap & Rebuild Elegant, and multi-round Visual Review-Compare-Iterate hill-climbing) into one single drop-in prompt that turns rough older-model prototypes into cohesive, polished games on frontier models.
+- **Primary Links:** [receipt 1](https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md)
 
 ---
 

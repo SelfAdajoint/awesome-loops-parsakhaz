@@ -126,6 +126,61 @@ Full playbook & 6.5h forensic receipt table: meta/faithful-game-recreation-loop.
         ],
         "tags": ["game-dev", "faithful-recreation", "youtube-gameplay-study", "physical-oracles", "webgl", "dsp-audio", "simulation", "playtesting", "multi-hour-goal"]
     },
+    {
+        "id": "prototype-fusion-visual-hillclimb-master-loop",
+        "title": "Two-Prototype Game Fusion & Visual Hill-Climb Master Loop",
+        "tagline": "Fuse two rough older-model prototypes into one indie-hit-quality game from scratch — combining the Master Prompt (extract the 10% gold), $100M Finish-Line / Scrap-and-Rebuild, and a 5+ round Playwright visual review-compare-iterate loop.",
+        "category": "01-delusional-mega-prompts",
+        "ambition": "delusional",
+        "runtimes": ["Any Agent", "Neon Swarm", "Claude Code", "Codex"],
+        "channels": ["meta"],
+        "author": "Parsa Khazaeepoul (@parsakhaz)",
+        "source_url": "https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md",
+        "prompt": """You have two rough prototype games built with older models:
+- Game A: <PATH_TO_GAME_A>
+- Game B: <PATH_TO_GAME_B>
+
+Target repo/folder for the new unified game: <TARGET_DIR>
+
+MISSION
+Fuse the best ideas of Game A and Game B into ONE unforgettable, indie-hit-quality game — the kind of thing that feels like a breakout Steam Next Fest / App Store Featured release, not an AI hackathon demo.
+
+RULES OF ENGAGEMENT
+- Do NOT duct-tape or port the two old codebases together. Treat them strictly as raw notes and inspiration.
+- Whenever any mechanic, visual style, UI, or subsystem feels mediocre, clunky, or bolted-on: SCRAP IT and implement the elegant version from scratch instead of patching around it.
+- Optimize for the player's first 15 seconds, moment-to-moment feel, visual craft, and "one more run" addiction.
+
+PHASE 1 — EXTRACT THE 10% GOLD & DESIGN ONE UNIFIED GAME
+1. Read every file, asset, and prompt/doc in Game A and Game B.
+2. Identify the 2–3 core mechanics that make each game genuinely fun, and list everything sloppy, shallow, or dated from the old models.
+3. Design ONE cohesive game where Game A and Game B's best mechanics amplify each other so naturally that nobody could tell they were ever two separate games.
+4. Write a concise `GAME_DESIGN.md` locking in: the core loop, art & lighting direction, controls, progression/difficulty curve, audio/juice, and explicit state machine (title → instant play → pause → game over → zero-friction retry).
+
+PHASE 2 — BUILD THE CLEAN, ELEGANT ARCHITECTURE
+- Build the unified game from scratch in <TARGET_DIR>: clean fixed-timestep loop, crisp responsive input, intentional custom visuals (zero placeholder shapes, zero default browser UI), synthesized/procedural SFX & adaptive audio, and juicy game feel (anticipation, hit-stop, particles, camera motion, readable feedback).
+- Make sure it runs at a locked 60fps with zero console or runtime errors.
+
+PHASE 3 — VISUAL REVIEW → COMPARE → ITERATE LOOP (Keep Going Until It Looks & Feels Insane)
+Run at least 5 full visual & gameplay hill-climb rounds (more if anything still looks amateur):
+1. Boot the real running game locally and play through key moments via browser automation (title screen, early gameplay, peak action/effects, scoring/combos, failure/game over, retry).
+2. Capture real screenshots of every key state (`screenshots/round-N-*.png`) and check console errors and frame times.
+3. Inspect the screenshots with ruthless art-director & game-designer taste. Compare every round side-by-side against the previous round and grade:
+   - First-glance visual polish, palette, lighting/depth, and silhouette readability
+   - HUD clarity & zero clutter
+   - Game feel / juice, animation polish, and responsiveness
+   - Fun factor, pacing, and cohesion
+4. Pick the biggest visual and gameplay weaknesses each round, fix (or scrap & elegantly rebuild) them, re-capture screenshots, and verify each round is a clear visual and experiential leap over the last. Do not stop while anything looks generic, flat, or "vibecoded."
+
+PHASE 4 — FINISH LINE
+- Verify clean production build, zero console errors, smooth 60fps, and instant zero-friction onboarding/retry.
+- Write a brief `SUMMARY.md` with the before/after screenshot progression, what you scrapped and rebuilt, and the exact command to launch and play.""",
+        "verifier": "4-phase execution gate: (1) unified GAME_DESIGN.md distilling the core fun from both prototypes with zero legacy duct-tape; (2) clean fixed-timestep 60fps architecture with custom visuals, synthesized audio, and zero console/runtime errors; (3) >=5 live Playwright playthrough rounds capturing before/after screenshots across all game states with side-by-side art-director & game-feel critique; (4) clean production build + SUMMARY.md screenshot progression.",
+        "outcome": "Synthesizes three proven awesome-loops patterns (Master Prompt 10% distillation, $100M Finish-Line + Scrap & Rebuild Elegant, and multi-round Visual Review-Compare-Iterate hill-climbing) into one single drop-in prompt that turns rough older-model prototypes into cohesive, polished games on frontier models.",
+        "receipts": [
+            "https://github.com/parsakhaz/awesome-loops/blob/main/loops/01-delusional-mega-prompts.md"
+        ],
+        "tags": ["game-dev", "master-prompt", "prototype-fusion", "visual-critique", "playwright", "scrap-and-rebuild", "polish-loop", "model-agnostic"]
+    },
 
     # =========================================================================
     # 01 — DELUSIONAL & GOD-TIER MEGA-PROMPTS
